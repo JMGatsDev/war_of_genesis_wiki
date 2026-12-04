@@ -1,13 +1,13 @@
 ---
 import Base from '../layouts/Base.astro';
 import DataTable from '../components/DataTable.astro';
-import items from '../data/items.json';
+import { items } from '../items';
 
 const tier = (r: { tier: number }) => `tier-${r.tier}`;
 ---
 <Base title="Itens">
   <h1>Itens</h1>
-  <p class="lead">Moedas, materiais, caixas, joias e ingressos, com a descrição do jogo e onde conseguir (quando o jogo informa).</p>
+  <p class="lead">Moedas, materiais, caixas e joias, com a descrição do jogo e onde conseguir (quando o jogo informa).</p>
   <DataTable
     rows={items}
     noun="itens"

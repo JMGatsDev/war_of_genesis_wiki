@@ -1,4 +1,5 @@
 ---
+import { url } from '../../url';
 import Base from '../../layouts/Base.astro';
 import stages from '../../data/stages.json';
 import pools from '../../data/droppools.json';
@@ -18,7 +19,7 @@ const data = {
 const items = [...new Set(Object.values(pools).flatMap((p) => p.itens.map((i) => i.nome)))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
 ---
 <Base title="Calculadora de farm">
-  <p><a href="/calculadoras">← Calculadoras</a></p>
+  <p><a href={url('/calculadoras')}>← Calculadoras</a></p>
   <h1>Calculadora de farm</h1>
   <p class="lead">
     Chance de um item cair num estágio e quanto tempo leva, em média, para conseguir.
@@ -58,6 +59,7 @@ const items = [...new Set(Object.values(pools).flatMap((p) => p.itens.map((i) =>
 </Base>
 
 <script>
+  import { url } from '../../url';
   import { atLeastOne, perKill, type Pools, type Roll } from '../../calc';
 
   type Stage = { id: number; nome: string; abates: number; ouro: number; exp: number; normal: Roll[]; chefe: Roll[] };
@@ -109,7 +111,7 @@ const items = [...new Set(Object.values(pools).flatMap((p) => p.itens.map((i) =>
     const top = stages.map((x) => ({ x, m: perVolta(x, item, classe).media })).filter((t) => t.m > 0).sort((a, b) => b.m - a.m).slice(0, 8);
     best.replaceChildren(...(top.length ? top.map(({ x, m }) => {
       const li = document.createElement('li');
-      const a = document.createElement('a'); a.href = `/estagios/${x.id}`; a.textContent = x.nome;
+      const a = document.createElement('a'); a.href = url(`/estagios/${x.id}`); a.textContent = x.nome;
       li.append(a, ` · ${sig.format(m)} por volta${m < 1 ? ` · 1 a cada ${nf.format(1 / m)} voltas` : ""}`);
       return li;
     }) : [Object.assign(document.createElement('li'), { textContent: 'Nenhum estágio dropa esse item (confira o nome).' })]));

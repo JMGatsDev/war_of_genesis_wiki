@@ -1,4 +1,5 @@
 ---
+import { url } from '../url';
 import Base from '../layouts/Base.astro';
 import { nav } from '../nav';
 import LevelPicker from '../components/LevelPicker.astro';
@@ -17,7 +18,7 @@ const sections = nav.flatMap((g) => g.items).filter((i) => i.count !== undefined
   <h2>Seções</h2>
   <div class="cards">
     {sections.map((s) => (
-      <a class="card" href={s.href}>
+      <a class="card" href={url(s.href)}>
         <strong>{s.count!.toLocaleString('pt-BR')}</strong>
         <span>{s.label}</span>
         <p>{s.description}</p>

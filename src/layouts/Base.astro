@@ -1,9 +1,10 @@
 ---
+import { url } from '../url';
 import '../styles/global.css';
 import { nav } from '../nav';
 
 const { title } = Astro.props;
-const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+const path = Astro.url.pathname.replace(/\/$/, '');
 ---
 <!doctype html>
 <html lang="pt-BR">
@@ -14,13 +15,13 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
   </head>
   <body>
     <aside class="sidebar">
-      <a href="/" class="logo">War of Genesis<span>Wiki</span></a>
+      <a href={url('/')} class="logo">War of Genesis<span>Wiki</span></a>
       <nav aria-label="Menu principal">
         {nav.filter((g) => g.items.length).map((g) => (
           <div class="nav-group">
             <p class="nav-title">{g.group}</p>
             {g.items.map((i) => (
-              <a href={i.href} aria-current={i.href === path ? 'page' : undefined}>{i.label}</a>
+              <a href={url(i.href)} aria-current={url(i.href).replace(/\/$/, '') === path ? 'page' : undefined}>{i.label}</a>
             ))}
           </div>
         ))}
@@ -29,7 +30,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
 
     <div class="content">
       <header class="topbar">
-        <form action="/busca" role="search">
+        <form action={url('/busca')} role="search">
           <input type="search" name="q" placeholder="Buscar na wiki..." aria-label="Buscar na wiki" />
         </form>
       </header>
@@ -37,7 +38,7 @@ const path = Astro.url.pathname.replace(/\/$/, '') || '/';
         <slot />
       </main>
       <footer>
-        Wiki de fã, não oficial. War of Genesis: Idle Loot, nomes, dados e arte pertencem à Newnormal Soft.
+        Wiki de fã, não oficial. War of Genesis: Idle Loot, nomes, dados e arte pertencem à Newnormal Soft. <a href={url('/sobre')}>Sobre e aviso legal</a>
       </footer>
     </div>
   </body>

@@ -1,4 +1,5 @@
 ---
+import { url } from '../../../url';
 import Base from '../../../layouts/Base.astro';
 import DataTable from '../../../components/DataTable.astro';
 import LevelPicker from '../../../components/LevelPicker.astro';
@@ -44,7 +45,7 @@ const otherUnlocks = progression.desbloqueios.filter((u) => !(levelOf(u.condicao
 const tier = (r: { tier: number }) => `tier-${r.tier}`;
 ---
 <Base title={`Build ${classe} level ${faixa}`}>
-  <p><a href="/builds">← Builds</a></p>
+  <p><a href={url('/builds')}>← Builds</a></p>
   <h1>{classe} · level {faixa}</h1>
   <LevelPicker classe={slug} level={step} />
 
@@ -57,7 +58,7 @@ const tier = (r: { tier: number }) => `tier-${r.tier}`;
   <div class="detail-grid">
     <section class="panel">
       <h3>Personagens liberados</h3>
-      <ul>{myHeroes.map((h) => <li><a href={`/personagens/${h.id}`} class={tier(h)}>{h.nome}</a> <small>· Tier {h.tier}</small></li>)}</ul>
+      <ul>{myHeroes.map((h) => <li><a href={url(`/personagens/${h.id}`)} class={tier(h)}>{h.nome}</a> <small>· Tier {h.tier}</small></li>)}</ul>
       {nextHero && <p class="hint">Próximo: {nextHero.nome} no level {nextHero.desbloqueio}.</p>}
       <h3>Conteúdos liberados</h3>
       {myUnlocks.length ? <ul>{myUnlocks.map((u) => <li>{u.nome}</li>)}</ul> : <p>Nenhum ainda.</p>}

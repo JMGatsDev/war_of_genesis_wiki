@@ -1,11 +1,12 @@
 ---
+import { url } from '../../url';
 import Base from '../../layouts/Base.astro';
 import Icon from '../../components/Icon.astro';
 import skills from '../../data/skills.json';
 import { classes } from '../../content.config';
 ---
 <Base title="Planejador de pontos de skill">
-  <p><a href="/calculadoras">← Calculadoras</a></p>
+  <p><a href={url('/calculadoras')}>← Calculadoras</a></p>
   <h1>Planejador de pontos de skill</h1>
   <p class="lead">
     Escolha quantos pontos colocar em cada skill. A conta soma os pré-requisitos que você não colocou

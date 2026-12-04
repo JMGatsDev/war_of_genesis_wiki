@@ -1,10 +1,11 @@
 ---
+import { url } from '../url';
 import Base from '../layouts/Base.astro';
 import equips from '../data/equip.json';
 import heroes from '../data/heroes.json';
 import skills from '../data/skills.json';
 import passives from '../data/passives.json';
-import items from '../data/items.json';
+import { items } from '../items';
 import companions from '../data/companions.json';
 import monsters from '../data/monsters.json';
 import stages from '../data/stages.json';
@@ -45,7 +46,7 @@ const index = [
   <ul id="results">
     {index.map((r) => (
       <li data-nome={r.nome.toLowerCase()} hidden>
-        <a href={r.href}>{r.nome}</a> <small>· {r.secao}</small>
+        <a href={url(r.href)}>{r.nome}</a> <small>· {r.secao}</small>
       </li>
     ))}
   </ul>

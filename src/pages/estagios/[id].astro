@@ -1,4 +1,5 @@
 ---
+import { url } from '../../url';
 import Base from '../../layouts/Base.astro';
 import stages from '../../data/stages.json';
 import monsters from '../../data/monsters.json';
@@ -30,7 +31,7 @@ const dropSections = [
 ];
 ---
 <Base title={s.estagio}>
-  <p><a href="/estagios">← Estágios</a></p>
+  <p><a href={url('/estagios')}>← Estágios</a></p>
   <h1>{s.estagio} · {s.local}</h1>
   <p class="lead">{s.area} · Chefe: {s.chefe}</p>
 
@@ -83,7 +84,7 @@ const dropSections = [
   ))}
 
   <nav class="pager" aria-label="Outros estágios">
-    {prev ? <a href={`/estagios/${prev.id}`}>← {prev.estagio}</a> : <span />}
-    {next ? <a href={`/estagios/${next.id}`}>{next.estagio} →</a> : <span />}
+    {prev ? <a href={url(`/estagios/${prev.id}`)}>← {prev.estagio}</a> : <span />}
+    {next ? <a href={url(`/estagios/${next.id}`)}>{next.estagio} →</a> : <span />}
   </nav>
 </Base>

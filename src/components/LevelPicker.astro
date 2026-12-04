@@ -16,6 +16,7 @@ const { classe = 'cavaleiro', level = 1 } = Astro.props;
   <button type="submit">Ver build</button>
 </form>
 <script>
+  import { url } from '../url';
   const fromUrl = new URLSearchParams(location.search).get('level');
   document.querySelectorAll<HTMLFormElement>('form.level-picker').forEach((f) => {
     if (fromUrl) (f.elements.namedItem('level') as HTMLInputElement).value = fromUrl;
@@ -25,7 +26,7 @@ const { classe = 'cavaleiro', level = 1 } = Astro.props;
       const level = Number((f.elements.namedItem('level') as HTMLInputElement).value) || 1;
       const step = steps.filter((s) => s <= level).at(-1) ?? 1;
       const classe = (f.elements.namedItem('classe') as HTMLSelectElement).value;
-      location.href = `/builds/${classe}/${step}?level=${level}`;
+      location.href = url(`/builds/${classe}/${step}?level=${level}`);
     });
   });
 </script>

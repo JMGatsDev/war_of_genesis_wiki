@@ -1,8 +1,9 @@
 ---
+import { url } from '../url';
 // Ícone do jogo (public/icons, gerado por tools/icons.py). Ícone que não foi extraído não renderiza nada.
 import icons from '../data/icons.json';
 interface Props { name?: string; alt?: string; size?: number; class?: string }
 const { name, alt = '', size = 32, class: cls = 'icon' } = Astro.props;
 const ok = !!name && (icons as string[]).includes(name);
 ---
-{ok && <img src={`/icons/${encodeURIComponent(name!)}.png`} alt={alt} width={size} height={size} loading="lazy" decoding="async" class={cls} />}
+{ok && <img src={url(`/icons/${encodeURIComponent(name!)}.png`)} alt={alt} width={size} height={size} loading="lazy" decoding="async" class={cls} />}

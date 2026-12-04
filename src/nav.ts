@@ -3,7 +3,7 @@ import equip from './data/equip.json';
 import heroes from './data/heroes.json';
 import skills from './data/skills.json';
 import passives from './data/passives.json';
-import items from './data/items.json';
+import { items } from './items';
 import companions from './data/companions.json';
 import monsters from './data/monsters.json';
 import stages from './data/stages.json';

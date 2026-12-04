@@ -1,4 +1,5 @@
 ---
+import { url } from '../../url';
 import Base from '../../layouts/Base.astro';
 import LevelPicker from '../../components/LevelPicker.astro';
 import { getCollection } from 'astro:content';
@@ -21,7 +22,7 @@ const slugOf = (c: string) => Object.entries(classSlugs).find(([, n]) => n === c
     <ul class="skill-list">
       {builds.map((b) => (
         <li>
-          <a href={`/builds/${slugOf(b.data.classe)}/${stepFor(b.data.levelMin)}?level=${b.data.levelMin}`}>
+          <a href={url(`/builds/${slugOf(b.data.classe)}/${stepFor(b.data.levelMin)}?level=${b.data.levelMin}`)}>
             <strong>{b.data.classe} · level {b.data.levelMin}{b.data.levelMax ? `–${b.data.levelMax}` : '+'}{b.data.foco && ` · ${b.data.foco}`}</strong>
           </a>
           {b.data.exemplo && <span class="badge">exemplo</span>}
