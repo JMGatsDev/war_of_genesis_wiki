@@ -1,0 +1,10 @@
+---
+// Ícone de uma seção do menu: ícone do jogo (icon) ou desenho de traço (glyph). Usado no menu e na home.
+import { glyphs, type NavItem } from '../nav';
+import Icon from './Icon.astro';
+interface Props { item: NavItem; size?: number }
+const { item, size = 22 } = Astro.props;
+---
+<span class="nav-icon" aria-hidden="true" style={`width:${size + 2}px;height:${size + 2}px`}>
+  {item.icon ? <Icon name={item.icon} size={size} /> : item.glyph && <svg viewBox="0 0 24 24" width={size - 4} height={size - 4}><path d={glyphs[item.glyph]} /></svg>}
+</span>

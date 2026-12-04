@@ -1,4 +1,5 @@
 ---
+import { fmt } from '../../format';
 import { url } from '../../url';
 import Base from '../../layouts/Base.astro';
 import heroes from '../../data/heroes.json';
@@ -34,25 +35,35 @@ const base: [string, string | number][] = [
 ---
 <Base title={h.nome}>
   <p><a href={url('/personagens')}>← Personagens</a></p>
-  <h1 class={`tier-${h.tier} with-icon`}><Icon name={h.retrato} size={96} class="portrait" alt={h.nome} />{h.nome}</h1>
-  <p class="lead">{h.classe} · Tier {h.tier} · Desbloqueia no level {h.desbloqueio} · Custo: {h.custo}</p>
+  <header class="page-head">
+    <Icon name={h.retrato} size={112} class="portrait" alt={h.nome} />
+    <div>
+      <h1 class={`tier-${h.tier}`}>{h.nome}</h1>
+      <ul class="chips">
+        <li>{h.classe}</li>
+        <li><span class={`tier-badge tier-bg-${h.tier}`}>T{h.tier}</span> Tier {h.tier}</li>
+        <li>Desbloqueia no level {h.desbloqueio}</li>
+        <li>Custo: {fmt(h.custo)}</li>
+      </ul>
+    </div>
+  </header>
 
   <div class="detail-grid">
     <section class="panel">
       <h2>Atributos base</h2>
       <dl class="stats">
-        {base.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+        {base.map(([k, v]) => (<><dt>{k}</dt><dd>{fmt(v)}</dd></>))}
       </dl>
     </section>
 
     <section class="panel">
       <h2>Efeito de posse</h2>
       <p class="hint">Vale enquanto o personagem estiver desbloqueado.</p>
-      {h.efeitoPosse.length ? <ul>{h.efeitoPosse.map((e) => <li>{e}</li>)}</ul> : <p>Nenhum.</p>}
+      {h.efeitoPosse.length ? <ul>{h.efeitoPosse.map((e) => <li>{fmt(e)}</li>)}</ul> : <p>Nenhum.</p>}
 
       <h2>Efeito equipado</h2>
       <p class="hint">Vale só com o personagem ativo.</p>
-      {h.efeitoEquipado.length ? <ul>{h.efeitoEquipado.map((e) => <li>{e}</li>)}</ul> : <p>Nenhum.</p>}
+      {h.efeitoEquipado.length ? <ul>{h.efeitoEquipado.map((e) => <li>{fmt(e)}</li>)}</ul> : <p>Nenhum.</p>}
     </section>
   </div>
 
@@ -67,7 +78,7 @@ const base: [string, string | number][] = [
             <li>
               <span class="with-icon"><Icon name={s.icone} size={32} /><strong>{s.nome}</strong></span>
               <small> · level {s.desbloqueio}{s.recarga !== '-' && ` · recarga ${s.recarga}`}</small>
-              <p>{s.nivel1}</p>
+              <p>{fmt(s.nivel1)}</p>
             </li>
           ))}
         </ul>

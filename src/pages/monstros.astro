@@ -3,13 +3,7 @@ import Base from '../layouts/Base.astro';
 import DataTable from '../components/DataTable.astro';
 import monsters from '../data/monsters.json';
 
-const nf = new Intl.NumberFormat('pt-BR');
-const rows = monsters.map((m) => ({
-  ...m,
-  ataqueFmt: nf.format(m.ataque),
-  defesaFmt: nf.format(m.defesa),
-  hpFmt: nf.format(m.hp),
-}));
+const rows = monsters;
 const boss = (r: { tipo: string }) => (r.tipo === 'Normal' ? '' : 'tier-5');
 ---
 <Base title="Monstros">
@@ -28,9 +22,9 @@ const boss = (r: { tipo: string }) => (r.tipo === 'Normal' ? '' : 'tier-5');
       { key: 'tipo', label: 'Tipo' },
       { key: 'estagio', label: 'Estágio' },
       { key: 'local', label: 'Local' },
-      { key: 'ataqueFmt', label: 'Ataque' },
-      { key: 'defesaFmt', label: 'Defesa' },
-      { key: 'hpFmt', label: 'HP' },
+      { key: 'ataque', label: 'Ataque' },
+      { key: 'defesa', label: 'Defesa' },
+      { key: 'hp', label: 'HP' },
       { key: 'precisao', label: 'Precisão' },
       { key: 'esquiva', label: 'Esquiva' },
       { key: 'critico', label: 'Crítico' },

@@ -1,4 +1,5 @@
 ---
+import { fmt } from '../format';
 import Base from '../layouts/Base.astro';
 import DataTable from '../components/DataTable.astro';
 import emblems from '../data/emblems.json';
@@ -18,7 +19,7 @@ const opcoes = emblems.opcoes;
   <section class="panel">
     <h2>Bônus de conjunto</h2>
     <dl class="stats">
-      {emblems.conjuntos.map((c) => (<><dt>{c.nome} ({c.pecas} peças)</dt><dd>{c.bonus.join(' · ')}</dd></>))}
+      {emblems.conjuntos.map((c) => (<><dt>{c.nome} ({c.pecas} peças)</dt><dd>{fmt(c.bonus.join(' · '))}</dd></>))}
     </dl>
   </section>
 
@@ -49,7 +50,7 @@ const opcoes = emblems.opcoes;
       <thead><tr><th>Opção</th>{emblems.graus.map((g) => <th>{g}</th>)}</tr></thead>
       <tbody>
         {opcoes.map((o) => (
-          <tr><td>{o.opcao}</td>{emblems.graus.map((_, i) => <td>{(o as Record<string, string>)[`g${i + 1}`] ?? '-'}</td>)}</tr>
+          <tr><td>{o.opcao}</td>{emblems.graus.map((_, i) => <td>{fmt((o as Record<string, string>)[`g${i + 1}`] ?? '-')}</td>)}</tr>
         ))}
       </tbody>
     </table>

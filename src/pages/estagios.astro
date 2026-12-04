@@ -3,14 +3,7 @@ import Base from '../layouts/Base.astro';
 import DataTable from '../components/DataTable.astro';
 import stages from '../data/stages.json';
 
-const nf = new Intl.NumberFormat('pt-BR');
-const rows = stages.map(({ drops, dropsChefe, monstros, ...s }) => ({
-  ...s,
-  ouroFmt: nf.format(s.ouro),
-  expFmt: nf.format(s.exp),
-  ouroChefeFmt: nf.format(s.ouroChefe),
-  expChefeFmt: nf.format(s.expChefe),
-}));
+const rows = stages.map(({ drops, dropsChefe, monstros, ...s }) => s);
 ---
 <Base title="Estágios e drops">
   <h1>Estágios e drops</h1>
@@ -26,10 +19,10 @@ const rows = stages.map(({ drops, dropsChefe, monstros, ...s }) => ({
       { key: 'estagio', label: 'Estágio', href: (r) => `/estagios/${r.id}` },
       { key: 'local', label: 'Local' },
       { key: 'chefe', label: 'Chefe' },
-      { key: 'ouroFmt', label: 'Ouro' },
-      { key: 'expFmt', label: 'EXP' },
-      { key: 'ouroChefeFmt', label: 'Ouro do chefe' },
-      { key: 'expChefeFmt', label: 'EXP do chefe' },
+      { key: 'ouro', label: 'Ouro' },
+      { key: 'exp', label: 'EXP' },
+      { key: 'ouroChefe', label: 'Ouro do chefe' },
+      { key: 'expChefe', label: 'EXP do chefe' },
       { key: 'abatesChefe', label: 'Abates p/ chefe' },
       { key: 'chanceDrop', label: 'Chance de drop' },
     ]}

@@ -1,19 +1,30 @@
 ---
 // Formulário classe + level que leva para /builds/<classe>/<degrau>. Precisa de JS para navegar.
+// Classe = botões de opção (radio) com o retrato do 1º personagem da classe.
 import { classSlugs, levelSteps } from '../builds';
+import heroes from '../data/heroes.json';
+import Icon from './Icon.astro';
 interface Props { classe?: string; level?: number }
 const { classe = 'cavaleiro', level = 1 } = Astro.props;
+const portrait = (nome: string) => heroes.find((h) => h.classe === nome)?.retrato;
 ---
-<form class="filters level-picker" data-steps={JSON.stringify(levelSteps)}>
-  <label>Classe
-    <select name="classe">
-      {Object.entries(classSlugs).map(([slug, nome]) => <option value={slug} selected={slug === classe}>{nome}</option>)}
-    </select>
-  </label>
-  <label>Seu level
-    <input name="level" type="number" min="1" max="200" value={level} required />
-  </label>
-  <button type="submit">Ver build</button>
+<form class="level-picker" data-steps={JSON.stringify(levelSteps)}>
+  <fieldset class="class-pills">
+    <legend>Classe</legend>
+    {Object.entries(classSlugs).map(([slug, nome]) => (
+      <label class="class-pill">
+        <input type="radio" name="classe" value={slug} checked={slug === classe} />
+        <Icon name={portrait(nome)} size={28} class="pill-portrait" />
+        {nome}
+      </label>
+    ))}
+  </fieldset>
+  <div class="level-row">
+    <label>Seu level
+      <input name="level" type="number" min="1" max="200" value={level} required inputmode="numeric" />
+    </label>
+    <button type="submit">Ver build →</button>
+  </div>
 </form>
 <script>
   import { url } from '../url';
@@ -25,7 +36,7 @@ const { classe = 'cavaleiro', level = 1 } = Astro.props;
       const steps: number[] = JSON.parse(f.dataset.steps!);
       const level = Number((f.elements.namedItem('level') as HTMLInputElement).value) || 1;
       const step = steps.filter((s) => s <= level).at(-1) ?? 1;
-      const classe = (f.elements.namedItem('classe') as HTMLSelectElement).value;
+      const classe = (f.elements.namedItem('classe') as RadioNodeList).value;
       location.href = url(`/builds/${classe}/${step}?level=${level}`);
     });
   });

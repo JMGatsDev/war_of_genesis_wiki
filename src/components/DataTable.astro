@@ -1,8 +1,10 @@
 ---
 import { url } from '../url';
+import { fmt } from '../format';
 import Icon from './Icon.astro';
 // Tabela genérica com busca e filtros. Cada página de seção só diz: dados, colunas e filtros.
 // A tabela inteira vai no HTML; o script só esconde linhas (bom até alguns milhares de linhas).
+// No celular (< 640px) cada linha vira um cartão: a 1ª coluna é o título e as outras viram "rótulo: valor".
 type Row = Record<string, any>;
 
 export interface Column {
@@ -47,20 +49,27 @@ const options = (f: Filter) =>
 ---
 <div class="datatable" data-noun={noun}>
   <div class="filters">
-    <input type="search" data-search placeholder="Buscar..." aria-label="Buscar" />
-    {filters.map((f) =>
-      f.type === 'select' ? (
-        <select data-filter={f.key} data-always={f.alwaysMatch} aria-label={f.label}>
-          <option value="">{f.label}: todos</option>
-          {options(f).map((v) => <option value={v}>{f.optionLabel ? f.optionLabel(v) : v}</option>)}
-        </select>
-      ) : (
-        <input type="number" min="0" data-filter={f.key} data-max placeholder={f.label} aria-label={f.label} class="num" />
-      )
+    <input type="search" data-search placeholder={`Buscar ${noun}...`} aria-label={`Buscar ${noun}`} />
+    {filters.length > 0 && (
+      <button type="button" class="filters-toggle" aria-expanded="false" data-toggle>
+        Filtros <span data-active-count></span>
+      </button>
     )}
+    <div class="filters-more">
+      {filters.map((f) =>
+        f.type === 'select' ? (
+          <select data-filter={f.key} data-always={f.alwaysMatch} aria-label={f.label}>
+            <option value="">{f.label}: todos</option>
+            {options(f).map((v) => <option value={v}>{f.optionLabel ? f.optionLabel(v) : v}</option>)}
+          </select>
+        ) : (
+          <input type="number" min="0" data-filter={f.key} data-max placeholder={f.label} aria-label={f.label} class="num" />
+        )
+      )}
+    </div>
   </div>
 
-  <p class="count" data-count aria-live="polite"></p>
+  <p class="count"><span data-count aria-live="polite"></span> <button type="button" class="link-btn" data-clear hidden>Limpar filtros</button></p>
 
   <div class="table-scroll">
     <table>
@@ -75,14 +84,21 @@ const options = (f: Filter) =>
           >
             {columns.map((c) => {
               const v = r[c.key];
-              const text = Array.isArray(v) ? <ul>{v.map((x) => <li>{x}</li>)}</ul> : v;
+              // tier numérico vira selo "T3": a cor sozinha não basta para quem não distingue cores
+              const text = c.key === 'tier' && typeof v === 'number'
+                ? <span class={`tier-badge tier-bg-${v}`}>T{v}</span>
+                : Array.isArray(v) ? v.length > 0 && <ul>{v.map((x) => <li>{fmt(x)}</li>)}</ul> : fmt(v);
               const content = c.icon ? <span class="with-icon"><Icon name={c.icon(r)} size={28} />{text}</span> : text;
-              return <td class={c.class?.(r)}>{c.href ? <a href={url(c.href(r))} class="cell-link">{content}</a> : content}</td>;
+              return <td class={c.class?.(r)} data-label={c.label}>{c.href ? <a href={url(c.href(r))} class="cell-link">{content}</a> : content}</td>;
             })}
           </tr>
         ))}
       </tbody>
     </table>
+    <div class="empty" data-empty hidden>
+      <p><strong>Nada encontrado.</strong> Tente outro termo ou tire algum filtro.</p>
+      <button type="button" class="btn" data-clear>Limpar busca e filtros</button>
+    </div>
   </div>
 </div>
 
@@ -92,6 +108,11 @@ const options = (f: Filter) =>
     const search = root.querySelector<HTMLInputElement>('[data-search]')!;
     const filters = [...root.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filter]')];
     const count = root.querySelector('[data-count]')!;
+    const empty = root.querySelector<HTMLElement>('[data-empty]')!;
+    const table = root.querySelector('table')!;
+    const clearLink = root.querySelector<HTMLElement>('.count [data-clear]')!;
+    const toggle = root.querySelector<HTMLButtonElement>('[data-toggle]');
+    const activeCount = root.querySelector('[data-active-count]');
     const noun = root.dataset.noun;
 
     // ?q= na URL preenche a busca (vem da busca do cabeçalho)
@@ -112,10 +133,26 @@ const options = (f: Filter) =>
         r.hidden = !ok;
         if (ok) shown++;
       }
-      count.textContent = `${shown} de ${rows.length} ${noun}`;
+      count.textContent = `${shown.toLocaleString('pt-BR')} de ${rows.length.toLocaleString('pt-BR')} ${noun}`;
+      empty.hidden = shown > 0;
+      table.hidden = shown === 0;
+      clearLink.hidden = !q && !active.length;
+      if (activeCount) activeCount.textContent = active.length ? `(${active.length})` : '';
     };
 
-    [search, ...filters].forEach((el) => el.addEventListener('input', apply));
+    [search, ...filters].forEach((el) => ['input', 'change'].forEach((ev) => el.addEventListener(ev, apply)));
+    root.querySelectorAll('[data-clear]').forEach((b) =>
+      b.addEventListener('click', () => {
+        search.value = '';
+        filters.forEach((f) => (f.value = ''));
+        apply();
+        search.focus();
+      })
+    );
+    toggle?.addEventListener('click', () => {
+      const open = root.classList.toggle('filters-open');
+      toggle.setAttribute('aria-expanded', String(open));
+    });
     apply();
   }
 </script>

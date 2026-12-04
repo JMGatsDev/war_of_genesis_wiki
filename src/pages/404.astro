@@ -1,0 +1,19 @@
+---
+import { url } from '../url';
+import Base from '../layouts/Base.astro';
+import { nav } from '../nav';
+
+const sections = nav.flatMap((g) => g.items).filter((i) => i.count !== undefined).slice(0, 6);
+---
+<Base title="Página não encontrada">
+  <section class="hero notfound">
+    <p class="notfound-code">404</p>
+    <h1>Essa página sumiu no mapa</h1>
+    <p>O link pode estar errado ou a página mudou de lugar. Tente a busca no topo ou volte para o início.</p>
+    <p><a class="btn" href={url('/')}>Voltar ao início</a></p>
+  </section>
+  <h2>Seções da wiki</h2>
+  <ul class="link-list">
+    {sections.map((s) => <li><a href={url(s.href)}>{s.label}</a></li>)}
+  </ul>
+</Base>

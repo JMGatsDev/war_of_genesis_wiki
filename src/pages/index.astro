@@ -3,26 +3,49 @@ import { url } from '../url';
 import Base from '../layouts/Base.astro';
 import { nav } from '../nav';
 import LevelPicker from '../components/LevelPicker.astro';
+import NavIcon from '../components/NavIcon.astro';
 
-const sections = nav.flatMap((g) => g.items).filter((i) => i.count !== undefined);
+// Grupos do menu com seções contáveis viram blocos da home; Ferramentas tem bloco próprio.
+const groups = nav.map((g) => ({ ...g, items: g.items.filter((i) => i.count !== undefined) })).filter((g) => g.items.length);
+const tools = [
+  { href: '/builds', label: 'Builds por classe e level', description: 'A build recomendada e tudo que você já pode usar no seu level.', glyph: 'swords' as const },
+  { href: '/calculadoras/level', label: 'Calculadora de level', description: 'Quanto falta e quanto tempo leva para chegar a um level.', glyph: 'chart' as const },
+  { href: '/calculadoras/farm', label: 'Calculadora de farm', description: 'Chance de um item cair e onde ele mais cai.', glyph: 'map' as const },
+  { href: '/calculadoras/skills', label: 'Pontos de skill', description: 'Total de pontos com pré-requisitos e level mínimo.', glyph: 'calc' as const },
+];
 ---
 <Base title="Início">
-  <section class="hero">
-    <h1>War of Genesis: Idle Loot — Wiki</h1>
-    <p>Dados extraídos direto do jogo, em português. Equipamentos, personagens, monstros e builds por classe e level.</p>
-    <h2>Qual build usar?</h2>
-    <p class="hint">Escolha a classe e o seu level para ver a build e tudo que você já pode usar.</p>
+  <section class="hero home-hero">
+    <p class="eyebrow">War of Genesis: Idle Loot · wiki de fã</p>
+    <h1>Qual build usar?</h1>
+    <p>Escolha a classe e o seu level: mostramos a build recomendada e tudo que você já pode usar, direto dos dados do jogo.</p>
     <LevelPicker />
   </section>
 
-  <h2>Seções</h2>
-  <div class="cards">
-    {sections.map((s) => (
-      <a class="card" href={url(s.href)}>
-        <strong>{s.count!.toLocaleString('pt-BR')}</strong>
-        <span>{s.label}</span>
-        <p>{s.description}</p>
+  <h2 class="section-title">Ferramentas</h2>
+  <div class="cards tool-cards">
+    {tools.map((t) => (
+      <a class="card card-row" href={url(t.href)}>
+        <NavIcon item={t} size={26} />
+        <div><span>{t.label}</span><p>{t.description}</p></div>
       </a>
     ))}
   </div>
+
+  {groups.map((g) => (
+    <>
+      <h2 class="section-title">{g.group}</h2>
+      <div class="cards">
+        {g.items.map((s) => (
+          <a class="card card-row" href={url(s.href)}>
+            <NavIcon item={s} size={34} />
+            <div>
+              <span>{s.label}</span> <small class="card-count">{s.count!.toLocaleString('pt-BR')}</small>
+              <p>{s.description}</p>
+            </div>
+          </a>
+        ))}
+      </div>
+    </>
+  ))}
 </Base>

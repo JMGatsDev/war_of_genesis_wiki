@@ -1,4 +1,5 @@
 ---
+import { fmt } from '../format';
 import Base from '../layouts/Base.astro';
 import boxes from '../data/boxes.json';
 ---
@@ -14,8 +15,8 @@ import boxes from '../data/boxes.json';
       <summary><strong class={`tier-${b.tier}`}>{b.nome}</strong> <small>· {b.pools.length} grupo(s)</small></summary>
       {b.pools.map((p, n) => (
         <div class="drop-pool">
-          <h3>Grupo {n + 1}: {p.chance}</h3>
-          <ul>{p.itens.map((i) => <li>{i.nome}{i.qtd !== '1' && ` ×${i.qtd}`} · {i.chance}</li>)}</ul>
+          <h3>Grupo {n + 1}: {fmt(p.chance)}</h3>
+          <ul>{p.itens.map((i) => <li>{i.nome}{i.qtd !== '1' && ` ×${i.qtd}`} · {fmt(i.chance)}</li>)}</ul>
         </div>
       ))}
     </details>

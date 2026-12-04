@@ -3,8 +3,7 @@ import Base from '../layouts/Base.astro';
 import DataTable from '../components/DataTable.astro';
 import progression from '../data/progression.json';
 
-const nf = new Intl.NumberFormat('pt-BR');
-const rows = progression.levels.map((l) => ({ ...l, expFmt: nf.format(l.exp), accFmt: nf.format(l.expAcumulada) }));
+const rows = progression.levels;
 ---
 <Base title="Progressão">
   <h1>Progressão</h1>
@@ -27,8 +26,8 @@ const rows = progression.levels.map((l) => ({ ...l, expFmt: nf.format(l.exp), ac
     searchKeys={['level']}
     columns={[
       { key: 'level', label: 'Level' },
-      { key: 'expFmt', label: 'EXP para o próximo' },
-      { key: 'accFmt', label: 'EXP total até aqui' },
+      { key: 'exp', label: 'EXP para o próximo' },
+      { key: 'expAcumulada', label: 'EXP total até aqui' },
     ]}
     filters={[]}
   />

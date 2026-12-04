@@ -1,4 +1,5 @@
 ---
+import { fmt } from '../../format';
 import { url } from '../../url';
 import Base from '../../layouts/Base.astro';
 import stages from '../../data/stages.json';
@@ -32,8 +33,17 @@ const dropSections = [
 ---
 <Base title={s.estagio}>
   <p><a href={url('/estagios')}>← Estágios</a></p>
-  <h1>{s.estagio} · {s.local}</h1>
-  <p class="lead">{s.area} · Chefe: {s.chefe}</p>
+  <header class="page-head">
+    <div>
+      <h1>{s.estagio} · {s.local}</h1>
+      <ul class="chips">
+        <li>{s.area}</li>
+        <li>Chefe: <strong class="tier-5">{s.chefe}</strong></li>
+        <li>Ouro {nf.format(s.ouro)}</li>
+        <li>EXP {nf.format(s.exp)}</li>
+      </ul>
+    </div>
+  </header>
 
   <div class="detail-grid">
     <section class="panel">
@@ -48,7 +58,7 @@ const dropSections = [
         {mobs.map((m) => (
           <li>
             <strong class={m.tipo === 'Chefe' ? 'tier-5' : ''}>{m.nome}</strong> <small>· {m.tipo}</small>
-            <p>ATK {nf.format(m.ataque)} · DEF {nf.format(m.defesa)} · HP {nf.format(m.hp)} · Precisão {m.precisao} · Esquiva {m.esquiva}</p>
+            <p>ATK {nf.format(m.ataque)} · DEF {nf.format(m.defesa)} · HP {nf.format(m.hp)} · Precisão {fmt(m.precisao)} · Esquiva {fmt(m.esquiva)}</p>
           </li>
         ))}
       </ul>
@@ -64,15 +74,15 @@ const dropSections = [
       </p>
       {rolls.map((r, n) => (
         <>
-          <h3>Rolagem {n + 1}: {r.chance}</h3>
+          <h3>Rolagem {n + 1}: {fmt(r.chance)}</h3>
           {r.pools.map((p) => {
             const pool = poolOf(p.id);
             return (
               <details class="drop-pool">
-                <summary><strong>{p.nome}</strong> · no grupo {p.chance} · por rolagem {p.porRolagem}</summary>
+                <summary><strong>{p.nome}</strong> · no grupo {fmt(p.chance)} · por rolagem {fmt(p.porRolagem)}</summary>
                 <ul>
                   {pool?.itens.map((it) => (
-                    <li>{it.nome}{it.qtd !== '1' && ` ×${it.qtd}`} · {it.chance}{it.chanceClasse && ` · ${it.chanceClasse}`}</li>
+                    <li>{it.nome}{it.qtd !== '1' && ` ×${it.qtd}`} · {fmt(it.chance)}{it.chanceClasse && ` · ${fmt(it.chanceClasse)}`}</li>
                   ))}
                 </ul>
               </details>
