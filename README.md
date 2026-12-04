@@ -21,22 +21,6 @@ Wiki de fã, não oficial, em português. Os dados vêm do cache do jogo. War of
 - Calculadoras de level, farm e pontos de skill.
 - Busca geral, ícones do jogo e layout para celular.
 
-## Como rodar
-
-```powershell
-dart pub get            # uma vez
-npm install             # uma vez
-npm run extract         # lê o cache do jogo e gera src/data/*.json
-python -I tools/icons.py  # ícones usados → public/icons/ (precisa de: pip install UnityPy)
-npm run dev             # abre em http://localhost:4321
-```
-
-Quando o jogo atualizar: abra o jogo uma vez (para baixar os dados novos) e rode `npm run extract`.
-Os ícones vêm de `atlas_assets_all.bundle` (só leitura). O script salva só os sprites citados em `icone`/`retrato`
-dos JSONs e grava a lista em `src/data/icons.json`. Ícone ausente não quebra a página.
-
-Para estudar tabelas novas: `dart run tools/extract.dart --raw` despeja todas em `tools/raw/`.
-
 ## Arquitetura
 
 ```
