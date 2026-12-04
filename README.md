@@ -45,38 +45,3 @@ cache do jogo (.bin, MessagePack) → tools/extract.dart → src/data/*.json →
 
 Cache: `%USERPROFILE%\AppData\LocalLow\Newnormal Soft\War of Genesis Idle Loot\*_table.bin`.
 Formato: um inteiro (quantidade de linhas) seguido das linhas, cada linha é uma lista posicional sem nomes de coluna.
-
-## Builds
-
-Cada build é um arquivo em `src/content/builds/` (ex.: `cavaleiro-20-39.md`), validado por `src/content.config.ts`:
-se um nome não existir nos dados do jogo, ou não for da classe certa, o `npm run build` para e diz o que está errado.
-
-```yaml
----
-classe: Cavaleiro          # Cavaleiro, Patrulheiro ou Mago
-levelMin: 20               # começo da faixa (use 1 ou múltiplos de 5)
-levelMax: 39               # opcional; sem ele = "20+"
-foco: Chefes               # opcional; permite mais de uma build na mesma faixa (ex.: Chefes, Farm)
-rascunho: true             # opcional; mostra o selo "rascunho" (ainda não testada)
-resumo: Uma frase sobre a build.
-skills:                    # em ordem de prioridade; pontos = nível da skill (1 ponto por nível, máx. 10)
-  - { nome: Moon Cleave, pontos: 10 }
-  - { nome: Barricade, pontos: 5 }
-asa: Asas da Investida
-runa: Runa do Ataque Forte
-pet: Gatinho
-emblemas: [Conjunto PvE, Conjunto Crítico]
----
-Texto livre em Markdown explicando as escolhas.
-```
-
-Decisão do dono: a build tem **só** skills (em ordem, com pontos), asa, runa, pet e conjuntos de emblemas. Campo fora dessa lista dá erro no build.
-
-Pontos: 1 por nível de skill (Skill[14]/[15]); a conta ganha 1 por level a partir do 2. Cada pré-requisito pede um nível exato
-de outra skill (Skill[10] aponta para o id do nível). O site soma os pré-requisitos que a build não listou e mostra o total.
-O build para se: a skill passar do nível 10, um pré-requisito listado tiver menos pontos que o pedido, ou o total passar
-dos pontos do `levelMax`.
-
-Páginas: `/builds` (escolhe classe e level) → `/builds/<classe>/<degrau>` (degraus 1, 5, 10 … 105, porque equipamentos,
-skills e personagens liberam em múltiplos de 5). A página mostra a build da faixa e a parte automática (personagens,
-skills, conteúdos e melhores equipamentos liberados até aquele level).
