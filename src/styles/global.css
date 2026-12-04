@@ -294,7 +294,7 @@ details.box { margin-bottom: 0.5rem; }
 details.box summary { cursor: pointer; }
 
 /* Builds */
-.level-row label { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.85rem; color: var(--muted); }
+.level-row label, .level-picker > label { display: flex; flex-direction: column; gap: 0.2rem; font-size: 0.85rem; color: var(--muted); }
 .level-picker button, .calc-form button { align-self: flex-end; }
 .badge { display: inline-block; font-size: 0.7rem; font-family: system-ui, sans-serif; padding: 0.1rem 0.5rem; border-radius: 999px; border: 1px solid var(--accent-border); background: var(--accent-bg); color: var(--accent-2); vertical-align: middle; margin-left: 0.4rem; }
 .build-text { margin-top: 1rem; border-top: 1px solid var(--border); padding-top: 0.8rem; }
