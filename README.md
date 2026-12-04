@@ -1,6 +1,6 @@
 # War of Genesis Idle Loot — Wiki
 
-**Versão 1.0** · no ar em **https://jmgatsdev.github.io/war_of_genesis_wiki/**
+**Versão 1.1** · no ar em **https://jmgatsdev.github.io/war_of_genesis_wiki/**
 
 Wiki de fã, não oficial, em português. Os dados vêm do cache do jogo. War of Genesis: Idle Loot, nomes, dados e arte pertencem à Newnormal Soft.
 
@@ -14,12 +14,13 @@ Wiki de fã, não oficial, em português. Os dados vêm do cache do jogo. War of
 | **Calculadora de farm** | |
 | ![Calculadora de farm](docs/prints/calculadora-farm.png) | |
 
-## O que tem na versão 1.0
+## O que tem na versão 1.1
 
 - Dados do jogo: personagens, skills, passivas, equipamentos, itens, asas/runas/pets, relíquias, Machina, emblemas, caixas, monstros, estágios e drops, progressão e conquistas.
 - Builds por classe e level, validadas contra os dados do jogo.
 - Calculadoras de level, farm e pontos de skill.
-- Busca geral, ícones do jogo e layout para celular.
+- Busca geral com sugestões, ícones do jogo e layout para celular (menu lateral e tabelas viram cartões).
+- Visual novo (1.1): tema escuro com dourado, números no formato brasileiro, página 404 própria.
 
 ## Arquitetura
 
