@@ -1,0 +1,2243 @@
+[
+ {
+  "id": 1000,
+  "nome": "Ouro",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda usada para comprar e treinar personagens.",
+  "comoConseguir": "Obtenível ao derrotar monstros nas fases",
+  "icone": "icon_currency_eld_s"
+ },
+ {
+  "id": 2000,
+  "nome": "EXP de usuário",
+  "tier": 1,
+  "categoria": "Item de EXP",
+  "descricao": "Experiência usada para aumentar o nível de usuário.",
+  "comoConseguir": "",
+  "icone": "icon_currency_exp_s"
+ },
+ {
+  "id": 3000,
+  "nome": "Ficha de treinamento",
+  "tier": 2,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda usada no campo de treinamento.",
+  "comoConseguir": "Obtenível em batalhas contra o chefe mundial",
+  "icone": "icon_currency_TrainingToken"
+ },
+ {
+  "id": 4000,
+  "nome": "Pedra de desbloqueio",
+  "tier": 2,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda usada para desbloquear habilidades.",
+  "comoConseguir": "Obtenível em raids",
+  "icone": "icon_currency_UnlockStone"
+ },
+ {
+  "id": 5000,
+  "nome": "Ingresso da arena",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Ingresso necessário para entrar na arena.",
+  "comoConseguir": "",
+  "icone": "icon_currency_Hero’sInvitation_128"
+ },
+ {
+  "id": 5200,
+  "nome": "Ticket de Entrada de Raid",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Um ticket usado para participar de Raids.",
+  "comoConseguir": "",
+  "icone": "icon_currency_RaidEntryTicket"
+ },
+ {
+  "id": 5300,
+  "nome": "Ticket de Entrada do Chefe Mundial",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Um ticket usado para participar do Chefe Mundial.",
+  "comoConseguir": "",
+  "icone": "icon_currency_WorldBossEntryTicket"
+ },
+ {
+  "id": 5400,
+  "nome": "Ingresso do Andar 1 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 1 da Torre das Provações.",
+  "comoConseguir": "Obtido de chefes na dificuldade Difícil ou superior.",
+  "icone": "icon_currency_TowerofTrialsTicket_F01"
+ },
+ {
+  "id": 5410,
+  "nome": "Ingresso do Andar 2 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 2 da Torre das Provações.",
+  "comoConseguir": "Obtido de chefes na dificuldade Muito Difícil ou superior, ou por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F02"
+ },
+ {
+  "id": 5420,
+  "nome": "Ingresso do Andar 3 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 3 da Torre das Provações.",
+  "comoConseguir": "Obtido de chefes na dificuldade Inferno ou superior, ou por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F03"
+ },
+ {
+  "id": 5430,
+  "nome": "Ingresso do Andar 4 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 4 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F04"
+ },
+ {
+  "id": 5440,
+  "nome": "Ingresso do Andar 5 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 5 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F05"
+ },
+ {
+  "id": 5450,
+  "nome": "Ingresso do Andar 6 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 6 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F06"
+ },
+ {
+  "id": 5460,
+  "nome": "Ingresso do Andar 7 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 7 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F07"
+ },
+ {
+  "id": 5470,
+  "nome": "Ingresso do Andar 8 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 8 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F08"
+ },
+ {
+  "id": 5480,
+  "nome": "Ingresso do Andar 9 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 9 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F09"
+ },
+ {
+  "id": 5490,
+  "nome": "Ingresso do Andar 10 da Torre das Provações",
+  "tier": 1,
+  "categoria": "Ingresso",
+  "descricao": "Um ingresso que permite desafiar o Andar 10 da Torre das Provações.",
+  "comoConseguir": "Obtido por síntese.",
+  "icone": "icon_currency_TowerofTrialsTicket_F10"
+ },
+ {
+  "id": 5500,
+  "nome": "Fragmento de Emblema",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda utilizada na Loja de Emblemas.",
+  "comoConseguir": "Obtido ao vender emblemas.",
+  "icone": "icon_currency_SigiFragment"
+ },
+ {
+  "id": 6000,
+  "nome": "Diamante",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda usada no altar.",
+  "comoConseguir": "",
+  "icone": "icon_currency_cash_paid_s"
+ },
+ {
+  "id": 7000,
+  "nome": "Éter",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda usada na loja de éter.",
+  "comoConseguir": "",
+  "icone": "icon_currency_Aether"
+ },
+ {
+  "id": 8000,
+  "nome": "Pontos de Habilidade de Cavaleiro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Pontos usados para aprender habilidades de Cavaleiro.",
+  "comoConseguir": "",
+  "icone": "icon_currency_WarriorSkillPoints"
+ },
+ {
+  "id": 8100,
+  "nome": "Pontos de Habilidade de Patrulheiro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Pontos usados para aprender habilidades de Patrulheiro.",
+  "comoConseguir": "",
+  "icone": "icon_currency_ArcherSkillPoints"
+ },
+ {
+  "id": 8200,
+  "nome": "Pontos de Habilidade de Mago",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Pontos usados para aprender habilidades de Mago.",
+  "comoConseguir": "",
+  "icone": "icon_currency_MageSkillPoints"
+ },
+ {
+  "id": 9100,
+  "nome": "EXP de Síntese de Equipamento",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Equipamento.",
+  "comoConseguir": "Obtida ao sintetizar equipamentos.",
+  "icone": "icon_Equip_EXP"
+ },
+ {
+  "id": 9200,
+  "nome": "EXP de Síntese de Acessórios",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Acessórios.",
+  "comoConseguir": "Obtida ao sintetizar acessórios.",
+  "icone": "icon_Acc_EXP"
+ },
+ {
+  "id": 9300,
+  "nome": "EXP de Síntese de Pets",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Pets.",
+  "comoConseguir": "Obtida ao sintetizar pets.",
+  "icone": "icon_Pet_EXP"
+ },
+ {
+  "id": 9400,
+  "nome": "EXP de Síntese de Asas",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Asas.",
+  "comoConseguir": "Obtida ao sintetizar asas.",
+  "icone": "icon_Wing_EXP"
+ },
+ {
+  "id": 9500,
+  "nome": "EXP de Síntese de Runas",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Runas.",
+  "comoConseguir": "Obtida ao sintetizar runas.",
+  "icone": "icon_Rune_EXP"
+ },
+ {
+  "id": 9600,
+  "nome": "EXP de Síntese de Joias",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Joias.",
+  "comoConseguir": "Obtida ao sintetizar Joias.",
+  "icone": "icon_Jewel_EXP"
+ },
+ {
+  "id": 9700,
+  "nome": "EXP de Síntese de Skins",
+  "tier": 1,
+  "categoria": "Moedas e materiais",
+  "descricao": "EXP necessária para aumentar o Nível de Síntese de Skins.",
+  "comoConseguir": "Obtida ao sintetizar Skins.",
+  "icone": "icon_Jewel_EXP"
+ },
+ {
+  "id": 9800,
+  "nome": "G-Coin",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Uma moeda que pode ser usada no lugar de Cash para comprar qualquer item na Loja.",
+  "comoConseguir": "",
+  "icone": "icon_currency_Gcoin"
+ },
+ {
+  "id": 11030,
+  "nome": "fragmento de equipamento raro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 3 (Equipamento).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 3 (Equipamento) na ferraria",
+  "icone": "icon_currency_EquipmentFragment"
+ },
+ {
+  "id": 11040,
+  "nome": "fragmento de equipamento heroico",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 4 (Equipamento).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 4 (Equipamento) na ferraria",
+  "icone": "icon_currency_EquipmentFragment_02"
+ },
+ {
+  "id": 11050,
+  "nome": "fragmento de equipamento lendário",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 5 (Equipamento).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 5 (Equipamento) na ferraria",
+  "icone": "icon_currency_EquipmentFragment_03"
+ },
+ {
+  "id": 11060,
+  "nome": "fragmento de equipamento mítico",
+  "tier": 6,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 6 (Equipamento).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 6 (Equipamento) na ferraria",
+  "icone": "icon_currency_EquipmentFragment_04"
+ },
+ {
+  "id": 12030,
+  "nome": "fragmento de gema raro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 3 (Acessório).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 3 (Acessório) na ferraria",
+  "icone": "icon_currency_GemFragment"
+ },
+ {
+  "id": 12040,
+  "nome": "fragmento de gema heroico",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 4 (Acessório).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 4 (Acessório) na ferraria",
+  "icone": "icon_currency_GemFragment_02"
+ },
+ {
+  "id": 12050,
+  "nome": "fragmento de gema lendário",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 5 (Acessório).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 5 (Acessório) na ferraria",
+  "icone": "icon_currency_GemFragment_03"
+ },
+ {
+  "id": 12060,
+  "nome": "fragmento de gema mítico",
+  "tier": 6,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 6 (Acessório).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 6 (Acessório) na ferraria",
+  "icone": "icon_currency_GemFragment_04"
+ },
+ {
+  "id": 13030,
+  "nome": "fragmento de papel raro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 3 (Livro de habilidade).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 3 (Livro de habilidade) na ferraria",
+  "icone": "icon_currency_PaperFragment"
+ },
+ {
+  "id": 13040,
+  "nome": "fragmento de papel heroico",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 4 (Livro de habilidade).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 4 (Livro de habilidade) na ferraria",
+  "icone": "icon_currency_PaperFragment_02"
+ },
+ {
+  "id": 13050,
+  "nome": "fragmento de papel lendário",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 5 (Livro de habilidade).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 5 (Livro de habilidade) na ferraria",
+  "icone": "icon_currency_PaperFragment_03"
+ },
+ {
+  "id": 13060,
+  "nome": "fragmento de papel mítico",
+  "tier": 6,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 6 (Livro de habilidade).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 6 (Livro de habilidade) na ferraria",
+  "icone": "icon_currency_PaperFragment_04"
+ },
+ {
+  "id": 14030,
+  "nome": "fragmento de essência de pet raro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 3 (Pet).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 3 (Pet) na ferraria",
+  "icone": "icon_currency_PetEssenceFragment"
+ },
+ {
+  "id": 14040,
+  "nome": "fragmento de essência de pet heroico",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 4 (Pet).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 4 (Pet) na ferraria",
+  "icone": "icon_currency_PetEssenceFragment_02"
+ },
+ {
+  "id": 14050,
+  "nome": "fragmento de essência de pet lendário",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 5 (Pet).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 5 (Pet) na ferraria",
+  "icone": "icon_currency_PetEssenceFragment_03"
+ },
+ {
+  "id": 14060,
+  "nome": "fragmento de essência de pet mítico",
+  "tier": 6,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 6 (Pet).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 6 (Pet) na ferraria",
+  "icone": "icon_currency_PetEssenceFragment_04"
+ },
+ {
+  "id": 15030,
+  "nome": "fragmento de pena raro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 3 (Asas).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 3 (Asas) na ferraria",
+  "icone": "icon_currency_FeatherFragment"
+ },
+ {
+  "id": 15040,
+  "nome": "fragmento de pena heroico",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 4 (Asas).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 4 (Asas) na ferraria",
+  "icone": "icon_currency_FeatherFragment_02"
+ },
+ {
+  "id": 15050,
+  "nome": "fragmento de pena lendário",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 5 (Asas).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 5 (Asas) na ferraria",
+  "icone": "icon_currency_FeatherFragment_03"
+ },
+ {
+  "id": 15060,
+  "nome": "fragmento de pena mítico",
+  "tier": 6,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 6 (Asas).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 6 (Asas) na ferraria",
+  "icone": "icon_currency_FeatherFragment_04"
+ },
+ {
+  "id": 16030,
+  "nome": "fragmento de inscrição raro",
+  "tier": 3,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 3 (Runa).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 3 (Runa) na ferraria",
+  "icone": "icon_currency_InscriptionFragment"
+ },
+ {
+  "id": 16040,
+  "nome": "fragmento de inscrição heroico",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 4 (Runa).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 4 (Runa) na ferraria",
+  "icone": "icon_currency_InscriptionFragment_02"
+ },
+ {
+  "id": 16050,
+  "nome": "fragmento de inscrição lendário",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 5 (Runa).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 5 (Runa) na ferraria",
+  "icone": "icon_currency_InscriptionFragment_03"
+ },
+ {
+  "id": 16060,
+  "nome": "fragmento de inscrição mítico",
+  "tier": 6,
+  "categoria": "Moedas e materiais",
+  "descricao": "Moeda para obter ou aprimorar relíquias Tier 6 (Runa).",
+  "comoConseguir": "Obtenível ao combinar ou desmontar Tier 6 (Runa) na ferraria",
+  "icone": "icon_currency_InscriptionFragment_04"
+ },
+ {
+  "id": 100010,
+  "nome": "Barra de ouro",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Barra de ouro especialmente selada para negociação.",
+  "comoConseguir": "Obtenível ao derrotar o chefe da fase",
+  "icone": "icon_currency_GoldBar"
+ },
+ {
+  "id": 100020,
+  "nome": "Bolsa de diamantes",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Bolsa de diamantes especialmente selada para negociação.",
+  "comoConseguir": "Obtenível ao derrotar o chefe da fase",
+  "icone": "icon_currency_Cullinan"
+ },
+ {
+  "id": 100100,
+  "nome": "Pedra de amolar",
+  "tier": 4,
+  "categoria": "Item de atributo",
+  "descricao": "Moeda usada na ferraria para reduzir o nível exigido de equipamentos e acessórios.",
+  "comoConseguir": "Obtenível ao derrotar o chefe da fase",
+  "icone": "icon_currency_TuningStone"
+ },
+ {
+  "id": 17010,
+  "nome": "Fragmento de Habilidade Suprema",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Uma moeda usada para comprar Molduras na Loja de Molduras.",
+  "comoConseguir": "Pode ser obtido durante a cena exclusiva de um visual Tier 6 ou ao sintetizar visuais.",
+  "icone": "icon_currency_WeaponCrysta_02"
+ },
+ {
+  "id": 17020,
+  "nome": "Cristal de Habilidade Suprema",
+  "tier": 5,
+  "categoria": "Moedas e materiais",
+  "descricao": "Uma moeda usada para comprar Molduras com Efeitos na Loja de Molduras.",
+  "comoConseguir": "Pode ser obtido quando a cena exclusiva de um visual de grau Tier 6 é exibida.",
+  "icone": "icon_currency_WeaponCrysta"
+ },
+ {
+  "id": 18000,
+  "nome": "Moeda da Roleta",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Esta moeda é usada na roleta, na qual é possível obter Caixas de Visual, Pedras de Troca de Caixa de Visual e moeda para comprar molduras.",
+  "comoConseguir": "Recarrega a cada 8 horas e pode acumular até 3 unidades.",
+  "icone": "icon_currency_Skincoin"
+ },
+ {
+  "id": 18010,
+  "nome": "Pedra de Troca de Caixa de Visual",
+  "tier": 4,
+  "categoria": "Moedas e materiais",
+  "descricao": "Mata uang ini dapat ditukar dengan Kotak Skin di Toko Roulette.",
+  "comoConseguir": "Pode ser obtida na roleta de acordo com a probabilidade.",
+  "icone": "icon_currency_SkinFragment"
+ },
+ {
+  "id": 170000,
+  "nome": "ovo do crescimento",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Ovo que pode ser comprado na loja de éter.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_00"
+ },
+ {
+  "id": 171010,
+  "nome": "ovo desbotado",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_01"
+ },
+ {
+  "id": 171020,
+  "nome": "ovo gasto",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_02"
+ },
+ {
+  "id": 171030,
+  "nome": "ovo comum",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_03"
+ },
+ {
+  "id": 171040,
+  "nome": "ovo duro",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_04"
+ },
+ {
+  "id": 171050,
+  "nome": "ovo resistente",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_05"
+ },
+ {
+  "id": 171060,
+  "nome": "ovo quente",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_06"
+ },
+ {
+  "id": 171070,
+  "nome": "ovo crescido",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_07"
+ },
+ {
+  "id": 171080,
+  "nome": "ovo vivaz",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_08"
+ },
+ {
+  "id": 171090,
+  "nome": "ovo maduro",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_09"
+ },
+ {
+  "id": 171100,
+  "nome": "ovo da vida",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 2 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_10"
+ },
+ {
+  "id": 171110,
+  "nome": "ovo completo",
+  "tier": 6,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_11"
+ },
+ {
+  "id": 172010,
+  "nome": "ovo lustroso",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_01"
+ },
+ {
+  "id": 172020,
+  "nome": "ovo reluzente",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_02"
+ },
+ {
+  "id": 172030,
+  "nome": "ovo místico",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_03"
+ },
+ {
+  "id": 172040,
+  "nome": "ovo resplandecente",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_04"
+ },
+ {
+  "id": 172050,
+  "nome": "ovo enjoiado",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_05"
+ },
+ {
+  "id": 172060,
+  "nome": "ovo estelar",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_06"
+ },
+ {
+  "id": 172070,
+  "nome": "ovo radiante",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_07"
+ },
+ {
+  "id": 172080,
+  "nome": "ovo abençoado",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_08"
+ },
+ {
+  "id": 172090,
+  "nome": "ovo sagrado",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_09"
+ },
+ {
+  "id": 172100,
+  "nome": "ovo celestial",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 2 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_10"
+ },
+ {
+  "id": 172110,
+  "nome": "ovo lendário",
+  "tier": 6,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação na arena.\nConforme a probabilidade, você pode obter um dos pets de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_PetBox_11"
+ },
+ {
+  "id": 180000,
+  "nome": "cristal de asa do crescimento",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Cristal de asa que pode ser comprado na loja de éter.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_00"
+ },
+ {
+  "id": 181010,
+  "nome": "cristal de asa desbotado",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_01"
+ },
+ {
+  "id": 181020,
+  "nome": "cristal de asa gasto",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_02"
+ },
+ {
+  "id": 181030,
+  "nome": "cristal de asa fraco",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_03"
+ },
+ {
+  "id": 181040,
+  "nome": "cristal de asa comum",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_04"
+ },
+ {
+  "id": 181050,
+  "nome": "cristal de asa duro",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_05"
+ },
+ {
+  "id": 181060,
+  "nome": "cristal de asa refinado",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_06"
+ },
+ {
+  "id": 181070,
+  "nome": "cristal de asa límpido",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_07"
+ },
+ {
+  "id": 181080,
+  "nome": "cristal de asa nítido",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_08"
+ },
+ {
+  "id": 181090,
+  "nome": "cristal de asa puro",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_09"
+ },
+ {
+  "id": 181100,
+  "nome": "cristal de asa aperfeiçoado",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 2 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_10"
+ },
+ {
+  "id": 181110,
+  "nome": "cristal de asa requintado",
+  "tier": 6,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_11"
+ },
+ {
+  "id": 182010,
+  "nome": "cristal de asa cintilante",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_01"
+ },
+ {
+  "id": 182020,
+  "nome": "cristal de asa reluzente",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_02"
+ },
+ {
+  "id": 182030,
+  "nome": "cristal de asa deslumbrante",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_03"
+ },
+ {
+  "id": 182040,
+  "nome": "cristal de asa resplandecente",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_04"
+ },
+ {
+  "id": 182050,
+  "nome": "cristal de asa de gema",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_05"
+ },
+ {
+  "id": 182060,
+  "nome": "cristal de asa estelar",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_06"
+ },
+ {
+  "id": 182070,
+  "nome": "cristal de asa radiante",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_07"
+ },
+ {
+  "id": 182080,
+  "nome": "cristal de asa abençoado",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_08"
+ },
+ {
+  "id": 182090,
+  "nome": "cristal de asa sagrado",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_09"
+ },
+ {
+  "id": 182100,
+  "nome": "cristal de asa celestial",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 2 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_10"
+ },
+ {
+  "id": 182110,
+  "nome": "cristal de asa lendário",
+  "tier": 6,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação no chefe mundial.\nConforme a probabilidade, você pode obter um dos asas de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_WingBox_11"
+ },
+ {
+  "id": 190000,
+  "nome": "orbe rúnico do crescimento",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Orbe rúnico que pode ser comprado na loja de éter.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_00"
+ },
+ {
+  "id": 191010,
+  "nome": "orbe rúnico gasto",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_01"
+ },
+ {
+  "id": 191020,
+  "nome": "orbe rúnico fraco",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_02"
+ },
+ {
+  "id": 191030,
+  "nome": "orbe rúnico comum",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_03"
+ },
+ {
+  "id": 191040,
+  "nome": "orbe rúnico duro",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_04"
+ },
+ {
+  "id": 191050,
+  "nome": "orbe rúnico íntegro",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_05"
+ },
+ {
+  "id": 191060,
+  "nome": "orbe rúnico refinado",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_06"
+ },
+ {
+  "id": 191070,
+  "nome": "orbe rúnico límpido",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_07"
+ },
+ {
+  "id": 191080,
+  "nome": "orbe rúnico nítido",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_08"
+ },
+ {
+  "id": 191090,
+  "nome": "orbe rúnico puro",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_09"
+ },
+ {
+  "id": 191100,
+  "nome": "orbe rúnico requintado",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 2 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_10"
+ },
+ {
+  "id": 191110,
+  "nome": "orbe rúnico aperfeiçoado",
+  "tier": 6,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_11"
+ },
+ {
+  "id": 192010,
+  "nome": "orbe rúnico cintilante",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_01"
+ },
+ {
+  "id": 192020,
+  "nome": "orbe rúnico reluzente",
+  "tier": 1,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_02"
+ },
+ {
+  "id": 192030,
+  "nome": "orbe rúnico deslumbrante",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 3.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_03"
+ },
+ {
+  "id": 192040,
+  "nome": "orbe rúnico resplandecente",
+  "tier": 2,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_04"
+ },
+ {
+  "id": 192050,
+  "nome": "orbe rúnico de gema",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_05"
+ },
+ {
+  "id": 192060,
+  "nome": "orbe rúnico estelar",
+  "tier": 3,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 4.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_06"
+ },
+ {
+  "id": 192070,
+  "nome": "orbe rúnico radiante",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_07"
+ },
+ {
+  "id": 192080,
+  "nome": "orbe rúnico abençoado",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_08"
+ },
+ {
+  "id": 192090,
+  "nome": "orbe rúnico sagrado",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 1 a Tier 5.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_09"
+ },
+ {
+  "id": 192100,
+  "nome": "orbe rúnico celestial",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 2 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_10"
+ },
+ {
+  "id": 192110,
+  "nome": "orbe rúnico lendário",
+  "tier": 6,
+  "categoria": "Caixa",
+  "descricao": "Recompensa que você pode obter ao alcançar uma classificação em raids.\nConforme a probabilidade, você pode obter um dos runas de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_RuneBox_11"
+ },
+ {
+  "id": 195101,
+  "nome": "Joia de Luta de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_A_01"
+ },
+ {
+  "id": 195102,
+  "nome": "Joia de Luta de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_A_01"
+ },
+ {
+  "id": 195103,
+  "nome": "Joia de Luta de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_A_01"
+ },
+ {
+  "id": 195104,
+  "nome": "Joia de Luta Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_A_01"
+ },
+ {
+  "id": 195105,
+  "nome": "Joia de Luta Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_A_01"
+ },
+ {
+  "id": 195106,
+  "nome": "Joia de Luta Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Stone_of_Name_A_01"
+ },
+ {
+  "id": 195201,
+  "nome": "Joia de Destruição de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_B_01"
+ },
+ {
+  "id": 195202,
+  "nome": "Joia de Destruição de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_B_01"
+ },
+ {
+  "id": 195203,
+  "nome": "Joia de Destruição de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_B_01"
+ },
+ {
+  "id": 195204,
+  "nome": "Joia de Destruição Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_B_01"
+ },
+ {
+  "id": 195205,
+  "nome": "Joia de Destruição Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_B_01"
+ },
+ {
+  "id": 195206,
+  "nome": "Joia de Destruição Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Stone_of_Name_B_01"
+ },
+ {
+  "id": 195301,
+  "nome": "Joia de Elementos de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_C_01"
+ },
+ {
+  "id": 195302,
+  "nome": "Joia de Elementos de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_C_01"
+ },
+ {
+  "id": 195303,
+  "nome": "Joia de Elementos de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_C_01"
+ },
+ {
+  "id": 195304,
+  "nome": "Joia de Elementos Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_C_01"
+ },
+ {
+  "id": 195305,
+  "nome": "Joia de Elementos Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Stone_of_Name_C_01"
+ },
+ {
+  "id": 195306,
+  "nome": "Joia de Elementos Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas e armas secundárias no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Stone_of_Name_C_01"
+ },
+ {
+  "id": 196101,
+  "nome": "Joia de Fortitude de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_A_01"
+ },
+ {
+  "id": 196102,
+  "nome": "Joia de Fortitude de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_A_01"
+ },
+ {
+  "id": 196103,
+  "nome": "Joia de Fortitude de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_A_01"
+ },
+ {
+  "id": 196104,
+  "nome": "Joia de Fortitude Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_A_01"
+ },
+ {
+  "id": 196105,
+  "nome": "Joia de Fortitude Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_A_01"
+ },
+ {
+  "id": 196106,
+  "nome": "Joia de Fortitude Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Armor_Stone_of_Name_A_01"
+ },
+ {
+  "id": 196201,
+  "nome": "Joia de Vida de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_B_01"
+ },
+ {
+  "id": 196202,
+  "nome": "Joia de Vida de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_B_01"
+ },
+ {
+  "id": 196203,
+  "nome": "Joia de Vida de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_B_01"
+ },
+ {
+  "id": 196204,
+  "nome": "Joia de Vida Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_B_01"
+ },
+ {
+  "id": 196205,
+  "nome": "Joia de Vida Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_B_01"
+ },
+ {
+  "id": 196206,
+  "nome": "Joia de Vida Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Armor_Stone_of_Name_B_01"
+ },
+ {
+  "id": 196301,
+  "nome": "Joia de Resistência de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_C_01"
+ },
+ {
+  "id": 196302,
+  "nome": "Joia de Resistência de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_C_01"
+ },
+ {
+  "id": 196303,
+  "nome": "Joia de Resistência de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_C_01"
+ },
+ {
+  "id": 196304,
+  "nome": "Joia de Resistência Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_C_01"
+ },
+ {
+  "id": 196305,
+  "nome": "Joia de Resistência Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Armor_Stone_of_Name_C_01"
+ },
+ {
+  "id": 196306,
+  "nome": "Joia de Resistência Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armaduras no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Armor_Stone_of_Name_C_01"
+ },
+ {
+  "id": 197101,
+  "nome": "Joia de Valor de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_01"
+ },
+ {
+  "id": 197102,
+  "nome": "Joia de Valor de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_01"
+ },
+ {
+  "id": 197103,
+  "nome": "Joia de Valor de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_01"
+ },
+ {
+  "id": 197104,
+  "nome": "Joia de Valor Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_01"
+ },
+ {
+  "id": 197105,
+  "nome": "Joia de Valor Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_01"
+ },
+ {
+  "id": 197106,
+  "nome": "Joia de Valor Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Jewel_of_A_01"
+ },
+ {
+  "id": 197201,
+  "nome": "Joia de Selvageria de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_01"
+ },
+ {
+  "id": 197202,
+  "nome": "Joia de Selvageria de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_01"
+ },
+ {
+  "id": 197203,
+  "nome": "Joia de Selvageria de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_01"
+ },
+ {
+  "id": 197204,
+  "nome": "Joia de Selvageria Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_01"
+ },
+ {
+  "id": 197205,
+  "nome": "Joia de Selvageria Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_01"
+ },
+ {
+  "id": 197206,
+  "nome": "Joia de Selvageria Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Jewel_of_B_01"
+ },
+ {
+  "id": 197301,
+  "nome": "Joia de Arcano de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_01"
+ },
+ {
+  "id": 197302,
+  "nome": "Joia de Arcano de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_01"
+ },
+ {
+  "id": 197303,
+  "nome": "Joia de Arcano de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_01"
+ },
+ {
+  "id": 197304,
+  "nome": "Joia de Arcano Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_01"
+ },
+ {
+  "id": 197305,
+  "nome": "Joia de Arcano Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_01"
+ },
+ {
+  "id": 197306,
+  "nome": "Joia de Arcano Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Jewel_of_C_01"
+ },
+ {
+  "id": 198101,
+  "nome": "Joia de Vento de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_02_01"
+ },
+ {
+  "id": 198102,
+  "nome": "Joia de Vento de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_02_01"
+ },
+ {
+  "id": 198103,
+  "nome": "Joia de Vento de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_02_01"
+ },
+ {
+  "id": 198104,
+  "nome": "Joia de Vento Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_02_01"
+ },
+ {
+  "id": 198105,
+  "nome": "Joia de Vento Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_A_02_01"
+ },
+ {
+  "id": 198106,
+  "nome": "Joia de Vento Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Jewel_of_A_02_01"
+ },
+ {
+  "id": 198201,
+  "nome": "Joia de Aço de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_02_01"
+ },
+ {
+  "id": 198202,
+  "nome": "Joia de Aço de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_02_01"
+ },
+ {
+  "id": 198203,
+  "nome": "Joia de Aço de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_02_01"
+ },
+ {
+  "id": 198204,
+  "nome": "Joia de Aço Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_02_01"
+ },
+ {
+  "id": 198205,
+  "nome": "Joia de Aço Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_B_02_01"
+ },
+ {
+  "id": 198206,
+  "nome": "Joia de Aço Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Jewel_of_B_02_01"
+ },
+ {
+  "id": 198301,
+  "nome": "Joia de Resistência Mágica de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_02_01"
+ },
+ {
+  "id": 198302,
+  "nome": "Joia de Resistência Mágica de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_02_01"
+ },
+ {
+  "id": 198303,
+  "nome": "Joia de Resistência Mágica de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_02_01"
+ },
+ {
+  "id": 198304,
+  "nome": "Joia de Resistência Mágica Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_02_01"
+ },
+ {
+  "id": 198305,
+  "nome": "Joia de Resistência Mágica Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_Jewel_of_C_02_01"
+ },
+ {
+  "id": 198306,
+  "nome": "Joia de Resistência Mágica Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_Jewel_of_C_02_01"
+ },
+ {
+  "id": 199101,
+  "nome": "Joia de Sorte de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_A_01"
+ },
+ {
+  "id": 199102,
+  "nome": "Joia de Sorte de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_A_01"
+ },
+ {
+  "id": 199103,
+  "nome": "Joia de Sorte de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_A_01"
+ },
+ {
+  "id": 199104,
+  "nome": "Joia de Sorte Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_A_01"
+ },
+ {
+  "id": 199105,
+  "nome": "Joia de Sorte Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_A_01"
+ },
+ {
+  "id": 199106,
+  "nome": "Joia de Sorte Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_ManaStone_of_A_01"
+ },
+ {
+  "id": 199201,
+  "nome": "Joia de Abundância de Grau Baixo",
+  "tier": 1,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_B_01"
+ },
+ {
+  "id": 199202,
+  "nome": "Joia de Abundância de Grau Médio",
+  "tier": 2,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_B_01"
+ },
+ {
+  "id": 199203,
+  "nome": "Joia de Abundância de Grau Alto",
+  "tier": 3,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_B_01"
+ },
+ {
+  "id": 199204,
+  "nome": "Joia de Abundância Avançada",
+  "tier": 4,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_B_01"
+ },
+ {
+  "id": 199205,
+  "nome": "Joia de Abundância Especial",
+  "tier": 5,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance ao derrotar monstros.",
+  "icone": "Item_ManaStone_of_B_01"
+ },
+ {
+  "id": 199206,
+  "nome": "Joia de Abundância Superior",
+  "tier": 6,
+  "categoria": "Joia",
+  "descricao": "Pode ser equipada em armas, armas secundárias, armaduras e acessórios no Ferreiro para adicionar atributos extras.",
+  "comoConseguir": "Pode ser obtido com certa chance por meio de Síntese.",
+  "icone": "Item_ManaStone_of_B_01"
+ },
+ {
+  "id": 120010,
+  "nome": "Caixa de Skin Deslumbrante",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Uma Caixa de Visual disponível para compra na Loja.\nConforme a probabilidade, você pode obter um dos visuais de grau Tier 4 a Tier 6.\nVocê pode abrir até 20 caixas de uma vez.",
+  "comoConseguir": "",
+  "icone": "Icon_SkinBox_00"
+ },
+ {
+  "id": 130010,
+  "nome": "Caixa de Emblemas Brilhantes",
+  "tier": 4,
+  "categoria": "Caixa",
+  "descricao": "Escolha um conjunto para obter 1 emblema de nível 5 a 7 com 5 atributos secundários garantidos.",
+  "comoConseguir": "",
+  "icone": "Icon_EmblemBox"
+ },
+ {
+  "id": 130020,
+  "nome": "Caixa de Emblemas Radiantes",
+  "tier": 5,
+  "categoria": "Caixa",
+  "descricao": "Escolha um conjunto para obter 1 emblema de nível 7 com 5 atributos secundários garantidos.",
+  "comoConseguir": "",
+  "icone": "Icon_EmblemChoiceBox"
+ },
+ {
+  "id": 900001,
+  "nome": "Padrão",
+  "tier": 1,
+  "categoria": "Ornamento",
+  "descricao": "A Moldura padrão fornecida a todos os jogadores.",
+  "comoConseguir": "",
+  "icone": "ProfileDeco_ProfileFrame_Normal"
+ },
+ {
+  "id": 900002,
+  "nome": "Ornamento Dourado",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura nobre adornada com ouro brilhante.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_01"
+ },
+ {
+  "id": 900003,
+  "nome": "Cristal",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que captura a beleza do cristal brilhando com uma luz translúcida.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_02"
+ },
+ {
+  "id": 900004,
+  "nome": "Faixa de Gelo",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída do frio do gelo.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_03"
+ },
+ {
+  "id": 900005,
+  "nome": "Faixa do Guardião",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que representa a vontade inabalável de um guardião.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_04"
+ },
+ {
+  "id": 900006,
+  "nome": "Coroa do Magnata",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura magnífica que simboliza riqueza e honra.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_05"
+ },
+ {
+  "id": 900007,
+  "nome": "Faixa do Vazio",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída da energia do vazio infinito.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_06"
+ },
+ {
+  "id": 900008,
+  "nome": "Faixa do Abismo",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída da escuridão do abismo profundo.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_07"
+ },
+ {
+  "id": 900009,
+  "nome": "Faixa Floral",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura adornada com flores em plena floração.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_11"
+ },
+ {
+  "id": 900010,
+  "nome": "Faixa Leve",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura com uma aparência fresca e leve.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_12"
+ },
+ {
+  "id": 900011,
+  "nome": "Faixa Demoníaca",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída do intenso poder de um demônio.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_13"
+ },
+ {
+  "id": 900012,
+  "nome": "Faixa das Nuvens",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura inspirada nas nuvens que flutuam pelo céu.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_14"
+ },
+ {
+  "id": 900013,
+  "nome": "Faixa Arcana",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída de um misterioso poder arcano.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_15"
+ },
+ {
+  "id": 900014,
+  "nome": "Faixa do Vento",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que captura a energia do vento que flui livremente.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_16"
+ },
+ {
+  "id": 900015,
+  "nome": "Faixa dos Espíritos",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída da misteriosa energia dos espíritos.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_17"
+ },
+ {
+  "id": 900016,
+  "nome": "Faixa da Floresta",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que captura a vitalidade de uma floresta exuberante.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_22"
+ },
+ {
+  "id": 900017,
+  "nome": "Faixa do Oráculo",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída do poder da revelação divina e da profecia.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_23"
+ },
+ {
+  "id": 900018,
+  "nome": "Faixa do Campo de Batalha",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que simboliza a coragem forjada em ferozes campos de batalha.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_24"
+ },
+ {
+  "id": 900019,
+  "nome": "Faixa da Via Láctea",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que captura a luz da Via Láctea no céu noturno.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_25"
+ },
+ {
+  "id": 900020,
+  "nome": "Faixa do Céu",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura que captura a liberdade do vasto céu aberto.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_26"
+ },
+ {
+  "id": 900021,
+  "nome": "Faixa da Bênção",
+  "tier": 4,
+  "categoria": "Ornamento",
+  "descricao": "Uma Moldura imbuída de uma bênção divina e acolhedora.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_27"
+ },
+ {
+  "id": 900101,
+  "nome": "Bandana celestial",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura divina que cintila com a luz brilhante dos céus.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_08"
+ },
+ {
+  "id": 900102,
+  "nome": "Coroa de louros",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura iluminada por louros dourados que simbolizam a glória.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_09"
+ },
+ {
+  "id": 900103,
+  "nome": "Bandana com runas gravadas",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura transbordando com o poder crescente de runas místicas.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_18"
+ },
+ {
+  "id": 900104,
+  "nome": "Faixa de meteoro",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura atravessada pela luz de um meteoro cortando o céu noturno.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_19"
+ },
+ {
+  "id": 900105,
+  "nome": "Bandana do caos",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura onde a energia do caos infinito gira intensamente.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_28"
+ },
+ {
+  "id": 900106,
+  "nome": "Bandana da glória",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura nobre que irradia a luz brilhante da glória.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_29"
+ },
+ {
+  "id": 900107,
+  "nome": "Coroa de chamas",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura ardendo em chamas ferozes e inextinguíveis.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_10"
+ },
+ {
+  "id": 900108,
+  "nome": "Coroa da destruição",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura transbordando de energia destrutiva que ameaça consumir tudo.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_20"
+ },
+ {
+  "id": 900109,
+  "nome": "Coroa do comandante da legião",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura imbuída da presença imponente e da bravura de um Comandante da Legião.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_30"
+ },
+ {
+  "id": 900110,
+  "nome": "Coroa do dragão",
+  "tier": 5,
+  "categoria": "Bandana",
+  "descricao": "Uma Moldura transbordando do imenso poder de um dragão lendário.",
+  "comoConseguir": "",
+  "icone": "TowerSealing_Frame_31"
+ }
+]

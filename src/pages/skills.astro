@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import skills from '../data/skills.json';
+---
+<Base title="Skills">
+  <h1>Skills</h1>
+  <p class="lead">
+    Skills de classe, compartilhadas por todos os personagens da mesma classe. Cada uma tem 10 níveis;
+    a tabela mostra o efeito no nível 1 e no máximo. "?" = valor que ainda não conseguimos ler dos dados.
+  </p>
+  <DataTable
+    rows={skills}
+    noun="skills"
+    searchKeys={['nome', 'nivel1']}
+    columns={[
+      { key: 'nome', label: 'Nome', icon: (r) => r.icone },
+      { key: 'classe', label: 'Classe' },
+      { key: 'tipo', label: 'Tipo' },
+      { key: 'desbloqueio', label: 'Desbloqueio (level)' },
+      { key: 'recarga', label: 'Recarga' },
+      { key: 'requisito', label: 'Requer' },
+      { key: 'nivel1', label: 'Nível 1' },
+      { key: 'nivelMax', label: 'Nível máximo' },
+    ]}
+    filters={[
+      { key: 'classe', label: 'Classe', type: 'select' },
+      { key: 'tipo', label: 'Tipo', type: 'select' },
+      { key: 'desbloqueio', label: 'Meu level', type: 'max' },
+    ]}
+  />
+</Base>

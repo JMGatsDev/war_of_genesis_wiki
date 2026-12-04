@@ -1,0 +1,6 @@
+name: wog_extract
+publish_to: none
+environment:
+  sdk: ^3.0.0
+dependencies:
+  msgpack_dart: ^1.0.1

@@ -1,0 +1,25 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import passives from '../data/passives.json';
+---
+<Base title="Passivas">
+  <h1>Passivas (árvore de treino)</h1>
+  <p class="lead">
+    Bônus permanentes comprados com ouro, nível a nível. "Requer" é o nível de outra passiva necessário para liberar.
+    O custo total soma todos os níveis.
+  </p>
+  <DataTable
+    rows={passives}
+    noun="passivas"
+    searchKeys={['nome', 'nivel1', 'maximo']}
+    columns={[
+      { key: 'nome', label: 'Nome', icon: (r) => r.icone },
+      { key: 'nivelMax', label: 'Níveis' },
+      { key: 'nivel1', label: 'Nível 1' },
+      { key: 'maximo', label: 'Nível máximo' },
+      { key: 'requisito', label: 'Requer' },
+      { key: 'custoTotal', label: 'Custo total' },
+    ]}
+  />
+</Base>

@@ -1,0 +1,9124 @@
+[
+ {
+  "id": 18000,
+  "nome": "Moeda da Roleta",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "100%",
+    "itens": [
+     {
+      "nome": "Caixa de Skin Deslumbrante",
+      "qtd": "1",
+      "chance": "0.5%"
+     },
+     {
+      "nome": "Pedra de Troca de Caixa de Visual",
+      "qtd": "15",
+      "chance": "4.5%"
+     },
+     {
+      "nome": "Pedra de Troca de Caixa de Visual",
+      "qtd": "7",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pedra de Troca de Caixa de Visual",
+      "qtd": "3",
+      "chance": "25%"
+     },
+     {
+      "nome": "Pedra de Troca de Caixa de Visual",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fragmento de Habilidade Suprema",
+      "qtd": "2",
+      "chance": "6%"
+     },
+     {
+      "nome": "Fragmento de Habilidade Suprema",
+      "qtd": "1",
+      "chance": "12%"
+     },
+     {
+      "nome": "Fragmento de Habilidade Suprema",
+      "qtd": "1",
+      "chance": "12%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 170000,
+  "nome": "ovo do crescimento",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "39%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "5%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Archangel Cat",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Demon See-through",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian of Flame",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Barbarian",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mermaid Queen",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171010,
+  "nome": "ovo desbotado",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "90%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171020,
+  "nome": "ovo gasto",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "85%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "12%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171030,
+  "nome": "ovo comum",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "79%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171040,
+  "nome": "ovo duro",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "72%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "18%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171050,
+  "nome": "ovo resistente",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "63%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171060,
+  "nome": "ovo quente",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "53%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "24%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171070,
+  "nome": "ovo crescido",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "42%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "27%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171080,
+  "nome": "ovo vivaz",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "30%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171090,
+  "nome": "ovo maduro",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171100,
+  "nome": "ovo da vida",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "36%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Archangel Cat",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Demon See-through",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian of Flame",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Barbarian",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mermaid Queen",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 171110,
+  "nome": "ovo completo",
+  "tier": 6,
+  "pools": [
+   {
+    "chance": "70%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "20%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "10%",
+    "itens": [
+     {
+      "nome": "Archangel Cat",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Demon See-through",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian of Flame",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Barbarian",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mermaid Queen",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172010,
+  "nome": "ovo lustroso",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "90%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172020,
+  "nome": "ovo reluzente",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "85%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "12%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172030,
+  "nome": "ovo místico",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "79%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172040,
+  "nome": "ovo resplandecente",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "72%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "18%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172050,
+  "nome": "ovo enjoiado",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "63%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172060,
+  "nome": "ovo estelar",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "53%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "24%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172070,
+  "nome": "ovo radiante",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "42%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "27%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172080,
+  "nome": "ovo abençoado",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "30%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172090,
+  "nome": "ovo sagrado",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Gatinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Tori Bebê",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Passarinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Coelhinho",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Baby Lesser",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172100,
+  "nome": "ovo celestial",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "36%",
+    "itens": [
+     {
+      "nome": "Scout Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gray Wolf",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Soldier Penguin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Knight Rabbit",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Warrior Bird",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Imp",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "White Tiger",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Battle Boar",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Noble Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Archangel Cat",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Demon See-through",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian of Flame",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Barbarian",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mermaid Queen",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 172110,
+  "nome": "ovo lendário",
+  "tier": 6,
+  "pools": [
+   {
+    "chance": "70%",
+    "itens": [
+     {
+      "nome": "Tigris",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Dark Acolyte",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Pterosaur",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sterako",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Thief Cat",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "20%",
+    "itens": [
+     {
+      "nome": "Griffin",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Jester",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mekantos",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Kairon",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Lesser King",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "10%",
+    "itens": [
+     {
+      "nome": "Archangel Cat",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Demon See-through",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian of Flame",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Barbarian",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Mermaid Queen",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 180000,
+  "nome": "cristal de asa do crescimento",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "39%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "5%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Storm God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Destiny Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Primordial Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Glory Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181010,
+  "nome": "cristal de asa desbotado",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "90%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181020,
+  "nome": "cristal de asa gasto",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "85%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "12%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181030,
+  "nome": "cristal de asa fraco",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "79%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181040,
+  "nome": "cristal de asa comum",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "72%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "18%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181050,
+  "nome": "cristal de asa duro",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "63%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181060,
+  "nome": "cristal de asa refinado",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "53%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "24%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181070,
+  "nome": "cristal de asa límpido",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "42%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "27%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181080,
+  "nome": "cristal de asa nítido",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "30%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181090,
+  "nome": "cristal de asa puro",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181100,
+  "nome": "cristal de asa aperfeiçoado",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "36%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Storm God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Destiny Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Primordial Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Glory Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 181110,
+  "nome": "cristal de asa requintado",
+  "tier": 6,
+  "pools": [
+   {
+    "chance": "70%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "20%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "10%",
+    "itens": [
+     {
+      "nome": "Storm God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Destiny Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Primordial Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Glory Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182010,
+  "nome": "cristal de asa cintilante",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "90%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182020,
+  "nome": "cristal de asa reluzente",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "85%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "12%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182030,
+  "nome": "cristal de asa deslumbrante",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "79%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182040,
+  "nome": "cristal de asa resplandecente",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "72%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "18%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182050,
+  "nome": "cristal de asa de gema",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "63%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182060,
+  "nome": "cristal de asa estelar",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "53%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "24%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182070,
+  "nome": "cristal de asa radiante",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "42%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "27%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182080,
+  "nome": "cristal de asa abençoado",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "30%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182090,
+  "nome": "cristal de asa sagrado",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Asas da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Gold Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas do Espírito de Luta",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Caça",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Asas da Defesa",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182100,
+  "nome": "cristal de asa celestial",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "36%",
+    "itens": [
+     {
+      "nome": "Lightning Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortune Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Expedition Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Thunderstrike Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Prosperity Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Bulwark Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Subjugation Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Storm God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Destiny Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Primordial Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Glory Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 182110,
+  "nome": "cristal de asa lendário",
+  "tier": 6,
+  "pools": [
+   {
+    "chance": "70%",
+    "itens": [
+     {
+      "nome": "Thunder Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Life Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fortress Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Conquest Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "20%",
+    "itens": [
+     {
+      "nome": "Thunder God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Blessing Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sacred Tree Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Sanctuary Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Triumph Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "10%",
+    "itens": [
+     {
+      "nome": "Storm God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Destiny Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Primordial Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Guardian God Wings",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Glory Wings",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 190000,
+  "nome": "orbe rúnico do crescimento",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "39%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "5%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Immortality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Undying Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Golden Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Overlord Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Annihilation Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191010,
+  "nome": "orbe rúnico gasto",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "90%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191020,
+  "nome": "orbe rúnico fraco",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "85%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "12%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191030,
+  "nome": "orbe rúnico comum",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "79%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191040,
+  "nome": "orbe rúnico duro",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "72%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "18%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191050,
+  "nome": "orbe rúnico íntegro",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "63%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191060,
+  "nome": "orbe rúnico refinado",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "53%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "24%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191070,
+  "nome": "orbe rúnico límpido",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "42%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "27%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191080,
+  "nome": "orbe rúnico nítido",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "30%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191090,
+  "nome": "orbe rúnico puro",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191100,
+  "nome": "orbe rúnico requintado",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "36%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Immortality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Undying Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Golden Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Overlord Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Annihilation Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 191110,
+  "nome": "orbe rúnico aperfeiçoado",
+  "tier": 6,
+  "pools": [
+   {
+    "chance": "70%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "20%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "10%",
+    "itens": [
+     {
+      "nome": "Immortality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Undying Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Golden Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Overlord Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Annihilation Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192010,
+  "nome": "orbe rúnico cintilante",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "90%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192020,
+  "nome": "orbe rúnico reluzente",
+  "tier": 1,
+  "pools": [
+   {
+    "chance": "85%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "12%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192030,
+  "nome": "orbe rúnico deslumbrante",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "79%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192040,
+  "nome": "orbe rúnico resplandecente",
+  "tier": 2,
+  "pools": [
+   {
+    "chance": "72%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "18%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192050,
+  "nome": "orbe rúnico de gema",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "63%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192060,
+  "nome": "orbe rúnico estelar",
+  "tier": 3,
+  "pools": [
+   {
+    "chance": "53%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "24%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192070,
+  "nome": "orbe rúnico radiante",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "42%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "27%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192080,
+  "nome": "orbe rúnico abençoado",
+  "tier": 4,
+  "pools": [
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "30%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "25%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "13%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "3%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192090,
+  "nome": "orbe rúnico sagrado",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "15%",
+    "itens": [
+     {
+      "nome": "Recovery Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Resistência",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Acquisition Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa da Investida",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Runa do Ataque Forte",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "29%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "17%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "6%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192100,
+  "nome": "orbe rúnico celestial",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "36%",
+    "itens": [
+     {
+      "nome": "Vitality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Antidote Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Explorer's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Valor Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Hunter's Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "33%",
+    "itens": [
+     {
+      "nome": "Regeneration Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Purification Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Harvest Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Fighting Spirit Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Beast Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "21%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "9%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "1%",
+    "itens": [
+     {
+      "nome": "Immortality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Undying Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Golden Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Overlord Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Annihilation Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 192110,
+  "nome": "orbe rúnico lendário",
+  "tier": 6,
+  "pools": [
+   {
+    "chance": "70%",
+    "itens": [
+     {
+      "nome": "Life Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Immunity Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Treasure Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Assault Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Slayer Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "20%",
+    "itens": [
+     {
+      "nome": "Protection Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Indomitable Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Abundance Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Decisive Battle Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Executioner Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   },
+   {
+    "chance": "10%",
+    "itens": [
+     {
+      "nome": "Immortality Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Undying Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Golden Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Overlord Rune",
+      "qtd": "1",
+      "chance": "20%"
+     },
+     {
+      "nome": "Annihilation Rune",
+      "qtd": "1",
+      "chance": "20%"
+     }
+    ]
+   }
+  ]
+ },
+ {
+  "id": 120010,
+  "nome": "Caixa de Skin Deslumbrante",
+  "tier": 5,
+  "pools": [
+   {
+    "chance": "80.5%",
+    "itens": [
+     {
+      "nome": "Sakiski",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Siren Woodville",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Strider Nox",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Dennis Allen",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Draupnir Mond",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Rubens Heisenberg",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Sangir",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Cameo Beaufort",
+      "qtd": "1",
+      "chance": "11.11%"
+     },
+     {
+      "nome": "Vishnu Mann",
+      "qtd": "1",
+      "chance": "11.11%"
+     }
+    ]
+   },
+   {
+    "chance": "19%",
+    "itens": [
+     {
+      "nome": "Isabele Lipnetz",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Sarah Landgrid",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "summer Dream Cordelia",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Pure White Empress Christina",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Nina Philotes",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Verão quente Lina Macloren",
+      "qtd": "1",
+      "chance": "16.67%"
+     }
+    ]
+   },
+   {
+    "chance": "0.5%",
+    "itens": [
+     {
+      "nome": "Iyolin the Penitent",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Heidelloon",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Clausewitz",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Zard",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Beta",
+      "qtd": "1",
+      "chance": "16.67%"
+     },
+     {
+      "nome": "Murid Utama Kuhn Greer",
+      "qtd": "1",
+      "chance": "16.67%"
+     }
+    ]
+   }
+  ]
+ }
+]

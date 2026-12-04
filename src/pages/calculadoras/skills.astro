@@ -1,0 +1,95 @@
+---
+import Base from '../../layouts/Base.astro';
+import Icon from '../../components/Icon.astro';
+import skills from '../../data/skills.json';
+import { classes } from '../../content.config';
+---
+<Base title="Planejador de pontos de skill">
+  <p><a href="/calculadoras">← Calculadoras</a></p>
+  <h1>Planejador de pontos de skill</h1>
+  <p class="lead">
+    Escolha quantos pontos colocar em cada skill. A conta soma os pré-requisitos que você não colocou
+    e diz o level mínimo para ter tudo. Cada level de conta dá 1 ponto (a partir do level 2).
+  </p>
+
+  <form id="calc" class="calc-form">
+    <div class="filters level-picker">
+      <label>Classe <select name="classe">{classes.map((c) => <option>{c}</option>)}</select></label>
+      <button type="reset">Zerar</button>
+    </div>
+
+    <div class="detail-grid calc-grid">
+      <div class="table-scroll">
+        <table class="calc-skills">
+          <thead><tr><th>Skill</th><th>Libera no level</th><th>Pede</th><th>Pontos</th></tr></thead>
+          <tbody>
+            {skills.map((s) => (
+              <tr data-classe={s.classe}>
+                <td><span class="with-icon"><Icon name={s.icone} size={28} />{s.nome}</span> <small>· {s.tipo}</small></td>
+                <td>{s.desbloqueio}</td>
+                <td><small>{s.requisitoNivel.map((r) => `${r.nome} ${r.nivel}`).join(', ')}</small></td>
+                <td><input type="number" name={`p:${s.classe}:${s.nome}`} data-nome={s.nome} min="0" max={s.niveis} value="0" aria-label={`Pontos em ${s.nome} (máximo ${s.niveis})`} /> <small>/ {s.niveis}</small></td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+      <section class="panel" aria-live="polite">
+        <h2>Resultado</h2>
+        <dl class="stats" id="out"></dl>
+        <p id="warn" class="warn"></p>
+        <h3>Para colar numa build</h3>
+        <p class="hint">Na ordem da tabela. Reordene pela prioridade antes de salvar em <code>src/content/builds/</code>.</p>
+        <div id="yaml" class="calc-yaml"></div>
+        <button type="button" id="copy">Copiar</button>
+      </section>
+    </div>
+  </form>
+</Base>
+
+<script>
+  import skills from '../../data/skills.json';
+  import { pointsAt, skillPoints } from '../../builds';
+
+  const form = document.querySelector<HTMLFormElement>('#calc')!;
+  const out = document.querySelector('#out')!;
+  const warn = document.querySelector('#warn')!;
+  const yaml = document.querySelector('#yaml')!;
+  const inputs = [...form.querySelectorAll<HTMLInputElement>('input[data-nome]')];
+
+  function update() {
+    const classe = (form.elements.namedItem('classe') as HTMLSelectElement).value;
+    form.querySelectorAll<HTMLTableRowElement>('tr[data-classe]').forEach((tr) => (tr.hidden = tr.dataset.classe !== classe));
+    const chosen = inputs
+      .filter((i) => i.closest('tr')!.dataset.classe === classe && Number(i.value) > 0)
+      .map((i) => ({ nome: i.dataset.nome!, pontos: Math.min(Number(i.value), Number(i.max)) }));
+    const { extra, total } = skillPoints(classe, chosen);
+    const all = [...chosen.map((c) => c.nome), ...extra.keys()];
+    const libera = Math.max(1, ...all.map((n) => skills.find((s) => s.nome === n && s.classe === classe)?.desbloqueio ?? 1));
+    const level = Math.max(libera, total + 1);
+    const rows: [string, string][] = [
+      ['Pontos escolhidos', String(chosen.reduce((a, c) => a + c.pontos, 0))],
+      ['Pontos em pré-requisitos', extra.size ? [...extra].map(([n, p]) => `${n} ${p}`).join(', ') : '-'],
+      ['Total', String(total)],
+      ['Level mínimo', `${level}${level === libera && libera > total + 1 ? ' (desbloqueio da skill)' : ''}`],
+      ['Pontos que sobram nesse level', String(pointsAt(level) - total)],
+    ];
+    out.replaceChildren(...rows.flatMap(([k, v]) => {
+      const dt = document.createElement('dt'); dt.textContent = k;
+      const dd = document.createElement('dd'); dd.textContent = v;
+      return [dt, dd];
+    }));
+    // Pré-requisito que você listou com menos pontos do que outra skill pede (a conta não sobe sozinha).
+    const pts = new Map(chosen.map((c) => [c.nome, c.pontos]));
+    warn.textContent = chosen.flatMap((c) =>
+      (skills.find((s) => s.nome === c.nome && s.classe === classe)?.requisitoNivel ?? [])
+        .filter((r) => pts.has(r.nome) && pts.get(r.nome)! < r.nivel)
+        .map((r) => `${c.nome} pede ${r.nome} nível ${r.nivel}, mas você pôs ${pts.get(r.nome)}.`),
+    ).join(' ');
+    yaml.textContent = chosen.length ? `classe: ${classe}\nskills:\n${chosen.map((c) => `  - { nome: ${c.nome}, pontos: ${c.pontos} }`).join('\n')}` : '';
+  }
+  form.addEventListener('input', update);
+  form.addEventListener('reset', () => setTimeout(update));
+  document.querySelector('#copy')!.addEventListener('click', () => navigator.clipboard.writeText(yaml.textContent ?? ''));
+  update();
+</script>

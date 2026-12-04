@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import relics from '../data/relics.json';
+
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<Base title="Relíquias">
+  <h1>Relíquias</h1>
+  <p class="lead">
+    Relíquias dão um bônus permanente que cresce a cada nível (até o 100). São obtidas e melhoradas com fragmentos,
+    que vêm de combinar ou desmontar equipamentos, gemas, pets, asas e runas.
+  </p>
+  <DataTable
+    rows={relics}
+    noun="relíquias"
+    searchKeys={['nome', 'nivel1', 'maximo']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: tier, icon: (r) => r.icone },
+      { key: 'tipo', label: 'Fragmento de' },
+      { key: 'tier', label: 'Tier', class: tier },
+      { key: 'nivel1', label: 'Nível 1' },
+      { key: 'maximo', label: 'Nível 100' },
+      { key: 'custo', label: 'Custo (nível 1 → 100)' },
+    ]}
+    filters={[
+      { key: 'tipo', label: 'Fragmento de', type: 'select' },
+      { key: 'tier', label: 'Tier', type: 'select', optionLabel: (t) => `Tier ${t}` },
+    ]}
+  />
+</Base>

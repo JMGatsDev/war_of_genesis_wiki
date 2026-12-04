@@ -1,0 +1,81 @@
+---
+import Base from '../../layouts/Base.astro';
+import heroes from '../../data/heroes.json';
+import skills from '../../data/skills.json';
+import Icon from '../../components/Icon.astro';
+
+export function getStaticPaths() {
+  return heroes.map((h, i) => ({ params: { id: String(h.id) }, props: { i } }));
+}
+
+const { i } = Astro.props;
+const h = heroes[i];
+const prev = heroes[i - 1]?.classe === h.classe ? heroes[i - 1] : undefined;
+const next = heroes[i + 1]?.classe === h.classe ? heroes[i + 1] : undefined;
+
+const classSkills = skills
+  .filter((s) => s.classe === h.classe)
+  .sort((a, b) => a.desbloqueio - b.desbloqueio);
+
+const base: [string, string | number][] = [
+  ['Ataque', h.ataque],
+  ['Defesa', h.defesa],
+  ['HP', h.hp],
+  ['Velocidade de ataque', h.velAtaque],
+  ['Alcance de ataque', h.alcance],
+  ['Velocidade de movimento', h.velMovimento],
+  ['Precisão', h.precisao],
+  ['Esquiva', h.esquiva],
+  ['Acerto crítico', h.critico],
+  ['Dano crítico', h.danoCritico],
+  ['Recuperação natural', h.recuperacao],
+];
+---
+<Base title={h.nome}>
+  <p><a href="/personagens">← Personagens</a></p>
+  <h1 class={`tier-${h.tier} with-icon`}><Icon name={h.retrato} size={96} class="portrait" alt={h.nome} />{h.nome}</h1>
+  <p class="lead">{h.classe} · Tier {h.tier} · Desbloqueia no level {h.desbloqueio} · Custo: {h.custo}</p>
+
+  <div class="detail-grid">
+    <section class="panel">
+      <h2>Atributos base</h2>
+      <dl class="stats">
+        {base.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+      </dl>
+    </section>
+
+    <section class="panel">
+      <h2>Efeito de posse</h2>
+      <p class="hint">Vale enquanto o personagem estiver desbloqueado.</p>
+      {h.efeitoPosse.length ? <ul>{h.efeitoPosse.map((e) => <li>{e}</li>)}</ul> : <p>Nenhum.</p>}
+
+      <h2>Efeito equipado</h2>
+      <p class="hint">Vale só com o personagem ativo.</p>
+      {h.efeitoEquipado.length ? <ul>{h.efeitoEquipado.map((e) => <li>{e}</li>)}</ul> : <p>Nenhum.</p>}
+    </section>
+  </div>
+
+  <section class="panel skills-panel">
+    <h2>Skills da classe ({h.classe})</h2>
+    <p class="hint">Todos os personagens da classe compartilham estas skills. Efeito no nível 1, ordenado pelo level de desbloqueio.</p>
+    {['Ativa', 'Passiva'].map((tipo) => (
+      <>
+        <h3>{tipo === 'Ativa' ? 'Ativas' : 'Passivas'}</h3>
+        <ul class="skill-list">
+          {classSkills.filter((s) => s.tipo === tipo).map((s) => (
+            <li>
+              <span class="with-icon"><Icon name={s.icone} size={32} /><strong>{s.nome}</strong></span>
+              <small> · level {s.desbloqueio}{s.recarga !== '-' && ` · recarga ${s.recarga}`}</small>
+              <p>{s.nivel1}</p>
+            </li>
+          ))}
+        </ul>
+      </>
+    ))}
+  </section>
+
+  <nav class="pager" aria-label="Outros personagens da classe">
+    {prev ? <a href={`/personagens/${prev.id}`}>← {prev.nome}</a> : <span />}
+    {next ? <a href={`/personagens/${next.id}`}>{next.nome} →</a> : <span />}
+  </nav>
+</Base>

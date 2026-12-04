@@ -1,0 +1,94 @@
+[
+ {
+  "id": 761010,
+  "nome": "Arondight",
+  "tier": 6,
+  "efeitoPosse": [
+   "Ouro de monstros +5%",
+   "Ouro de chefes +5%",
+   "EXP de monstros +5%",
+   "EXP de chefes +5%",
+   "Taxa de drop base de monstros +5%",
+   "Taxa de drop base de chefes +5%"
+  ],
+  "skill": "Causa 1200% de dano aos inimigos próximos e aumenta o dano em 25% e a velocidade de ataque em 15% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_machina_arondight_001"
+ },
+ {
+  "id": 751010,
+  "nome": "Avarrest",
+  "tier": 5,
+  "efeitoPosse": [
+   "Ouro de monstros +5%",
+   "Ouro de chefes +5%",
+   "Taxa de drop base de monstros +5%",
+   "Taxa de drop base de chefes +5%"
+  ],
+  "skill": "Causa 900% de dano aos inimigos próximos e aumenta o dano em 25% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_machina_abalest_none_00"
+ },
+ {
+  "id": 751020,
+  "nome": "Ogre Smasher",
+  "tier": 5,
+  "efeitoPosse": [
+   "Ouro de monstros +5%",
+   "Ouro de chefes +5%",
+   "Taxa de drop base de monstros +5%",
+   "Taxa de drop base de chefes +5%"
+  ],
+  "skill": "Causa 900% de dano aos inimigos próximos e aumenta o dano em 20% e a velocidade de ataque em 10% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_machina_ogre_smasher_001"
+ },
+ {
+  "id": 741010,
+  "nome": "Garius",
+  "tier": 4,
+  "efeitoPosse": [
+   "Ouro de monstros +5%",
+   "Ouro de chefes +5%"
+  ],
+  "skill": "Causa 900% de dano aos inimigos próximos e aumenta o ataque em 30% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_garius_none_00"
+ },
+ {
+  "id": 741020,
+  "nome": "Asura General",
+  "tier": 4,
+  "efeitoPosse": [
+   "EXP de monstros +5%",
+   "EXP de chefes +5%"
+  ],
+  "skill": "Causa 600% de dano aos inimigos próximos e reduz o dano recebido em 15% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_machina_asura_general_001"
+ },
+ {
+  "id": 741030,
+  "nome": "El Genaro",
+  "tier": 4,
+  "efeitoPosse": [
+   "Taxa de drop base de monstros +3%",
+   "Taxa de drop base de chefes +3%"
+  ],
+  "skill": "Causa 600% de dano aos inimigos próximos e aumenta a defesa em 30% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_machina_egenaro_002"
+ },
+ {
+  "id": 731010,
+  "nome": "La",
+  "tier": 3,
+  "efeitoPosse": [
+   "EXP de monstros +3%",
+   "EXP de chefes +3%"
+  ],
+  "skill": "Causa 600% de dano aos inimigos próximos e aumenta a velocidade de ataque em 6% por 15s.",
+  "recarga": 20,
+  "retrato": "portrait_list_machina_ra_001"
+ }
+]

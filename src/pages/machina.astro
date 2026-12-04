@@ -1,0 +1,26 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import machina from '../data/machina.json';
+
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<Base title="Machina">
+  <h1>Machina</h1>
+  <p class="lead">
+    O efeito de <strong>posse</strong> vale só por ter a Machina. A skill é usada em combate, com a recarga indicada.
+  </p>
+  <DataTable
+    rows={machina}
+    noun="machinas"
+    searchKeys={['nome', 'efeitoPosse', 'skill']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: tier, icon: (r) => r.retrato },
+      { key: 'tier', label: 'Tier', class: tier },
+      { key: 'efeitoPosse', label: 'Efeito de posse' },
+      { key: 'skill', label: 'Skill' },
+      { key: 'recarga', label: 'Recarga (s)' },
+    ]}
+    filters={[{ key: 'tier', label: 'Tier', type: 'select', optionLabel: (t) => `Tier ${t}` }]}
+  />
+</Base>

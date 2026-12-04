@@ -1,0 +1,94 @@
+---
+import Base from '../../../layouts/Base.astro';
+import DataTable from '../../../components/DataTable.astro';
+import LevelPicker from '../../../components/LevelPicker.astro';
+import { getCollection } from 'astro:content';
+import BuildCard from '../../../components/BuildCard.astro';
+import { classSlugs, levelSteps, type ClassSlug } from '../../../builds';
+import { slots } from '../../../content.config';
+import heroes from '../../../data/heroes.json';
+import skills from '../../../data/skills.json';
+import equip from '../../../data/equip.json';
+import progression from '../../../data/progression.json';
+
+export function getStaticPaths() {
+  return Object.keys(classSlugs).flatMap((classe) => levelSteps.map((n) => ({ params: { classe, nivel: String(n) } })));
+}
+
+const slug = Astro.params.classe as ClassSlug;
+const classe = classSlugs[slug];
+const step = Number(Astro.params.nivel);
+const nextStep = levelSteps[levelSteps.indexOf(step) + 1];
+const faixa = nextStep ? `${step}–${nextStep - 1}` : `${step}+`;
+
+// Builds escritas que cobrem este degrau (faixas devem começar em múltiplos de 5, ou 1).
+const entries = (await getCollection('builds')).filter(
+  (b) => b.data.classe === classe && b.data.levelMin <= step && step <= (b.data.levelMax ?? Infinity),
+);
+
+// Parte automática: o que já está liberado neste degrau.
+const myHeroes = heroes.filter((h) => h.classe === classe && h.desbloqueio <= step);
+const nextHero = heroes.find((h) => h.classe === classe && h.desbloqueio > step);
+const classSkills = skills.filter((s) => s.classe === classe).sort((a, b) => a.desbloqueio - b.desbloqueio);
+const mySkills = classSkills.filter((s) => s.desbloqueio <= step);
+const nextLevel = classSkills.find((s) => s.desbloqueio > step)?.desbloqueio;
+const nextSkills = classSkills.filter((s) => s.desbloqueio === nextLevel);
+const equipRows = slots.flatMap((slot) => {
+  const fits = equip.filter((e) => e.slot === slot && (e.classe === classe || e.classe === 'Todas') && e.level <= step);
+  const top = Math.max(...fits.map((e) => e.level));
+  return fits.filter((e) => e.level === top);
+});
+const levelOf = (c: string) => Number(c.match(/^Level (\d+)$/)?.[1] ?? NaN);
+const myUnlocks = progression.desbloqueios.filter((u) => levelOf(u.condicao) <= step);
+const otherUnlocks = progression.desbloqueios.filter((u) => !(levelOf(u.condicao) <= step));
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<Base title={`Build ${classe} level ${faixa}`}>
+  <p><a href="/builds">← Builds</a></p>
+  <h1>{classe} · level {faixa}</h1>
+  <LevelPicker classe={slug} level={step} />
+
+  {entries.length === 0 ? (
+    <section class="panel"><h2>Build recomendada</h2><p>Ainda não há build escrita para esta faixa. Veja abaixo o que você já pode usar.</p></section>
+  ) : entries.map((entry) => <BuildCard entry={entry} />)}
+
+  <h2>O que você já tem no level {step}</h2>
+  <p class="hint">Calculado dos dados do jogo, sem opinião. Vale para os levels {faixa}.</p>
+  <div class="detail-grid">
+    <section class="panel">
+      <h3>Personagens liberados</h3>
+      <ul>{myHeroes.map((h) => <li><a href={`/personagens/${h.id}`} class={tier(h)}>{h.nome}</a> <small>· Tier {h.tier}</small></li>)}</ul>
+      {nextHero && <p class="hint">Próximo: {nextHero.nome} no level {nextHero.desbloqueio}.</p>}
+      <h3>Conteúdos liberados</h3>
+      {myUnlocks.length ? <ul>{myUnlocks.map((u) => <li>{u.nome}</li>)}</ul> : <p>Nenhum ainda.</p>}
+      {otherUnlocks.some((u) => u.condicao.startsWith('Level')) && (
+        <p class="hint">Próximos por level: {otherUnlocks.filter((u) => u.condicao.startsWith('Level')).map((u) => `${u.nome} (${u.condicao})`).join(' · ')}.</p>
+      )}
+      <p class="hint">Dependem do seu progresso: {otherUnlocks.filter((u) => !u.condicao.startsWith('Level')).map((u) => `${u.nome} (${u.condicao})`).join(' · ')}.</p>
+    </section>
+    <section class="panel">
+      <h3>Skills liberadas ({mySkills.length} de {classSkills.length})</h3>
+      <ul class="skill-list">{mySkills.map((s) => <li><strong>{s.nome}</strong> <small>· {s.tipo}</small><p>{s.nivel1}</p></li>)}</ul>
+      {nextSkills.length > 0 && <p class="hint">No level {nextLevel}: {nextSkills.map((s) => s.nome).join(', ')}.</p>}
+    </section>
+  </div>
+
+  <h3>Melhores equipamentos que você pode usar</h3>
+  <p class="hint">Para cada slot, os itens do maior level permitido. O tier depende da sorte no drop: filtre pelo que você tem.</p>
+  <DataTable
+    rows={equipRows}
+    noun="itens"
+    searchKeys={['nome', 'atributos']}
+    columns={[
+      { key: 'slot', label: 'Slot' },
+      { key: 'nome', label: 'Nome', class: tier },
+      { key: 'tier', label: 'Tier', class: tier },
+      { key: 'level', label: 'Level' },
+      { key: 'atributos', label: 'Atributos' },
+    ]}
+    filters={[
+      { key: 'tier', label: 'Tier', type: 'select', optionLabel: (t) => `Tier ${t}` },
+      { key: 'slot', label: 'Slot', type: 'select' },
+    ]}
+  />
+</Base>

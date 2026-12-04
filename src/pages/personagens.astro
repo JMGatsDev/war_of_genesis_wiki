@@ -1,0 +1,36 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import heroes from '../data/heroes.json';
+
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<Base title="Personagens">
+  <h1>Personagens</h1>
+  <p class="lead">
+    O efeito de <strong>posse</strong> vale assim que o personagem é desbloqueado. O efeito <strong>equipado</strong> só vale com ele ativo.
+    Clique no nome para ver todos os atributos.
+  </p>
+  <DataTable
+    rows={heroes}
+    noun="personagens"
+    searchKeys={['nome', 'efeitoPosse', 'efeitoEquipado']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: tier, href: (r) => `/personagens/${r.id}`, icon: (r) => r.retrato },
+      { key: 'classe', label: 'Classe' },
+      { key: 'tier', label: 'Tier', class: tier },
+      { key: 'desbloqueio', label: 'Desbloqueio (level)' },
+      { key: 'custo', label: 'Custo' },
+      { key: 'ataque', label: 'Ataque' },
+      { key: 'defesa', label: 'Defesa' },
+      { key: 'hp', label: 'HP' },
+      { key: 'efeitoPosse', label: 'Efeito de posse' },
+      { key: 'efeitoEquipado', label: 'Efeito equipado' },
+    ]}
+    filters={[
+      { key: 'classe', label: 'Classe', type: 'select' },
+      { key: 'tier', label: 'Tier', type: 'select', optionLabel: (t) => `Tier ${t}` },
+      { key: 'desbloqueio', label: 'Meu level', type: 'max' },
+    ]}
+  />
+</Base>

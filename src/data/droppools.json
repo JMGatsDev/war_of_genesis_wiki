@@ -1,0 +1,7218 @@
+{
+ "1000100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Iron Sword",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Short Bow",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Silver Staff",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Iron Shield",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Wooden Quiver",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços comum",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Elmo gasto",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1000200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Iron Sword",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Short Bow",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Silver Staff",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Iron Shield",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Wooden Quiver",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços comum",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Elmo gasto",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1000300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Iron Sword",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Short Bow",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Silver Staff",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Iron Shield",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Wooden Quiver",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços comum",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Elmo gasto",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1000400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Iron Sword",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Short Bow",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Silver Staff",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Iron Shield",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Wooden Quiver",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços comum",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Elmo gasto",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1000500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Iron Sword",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Short Bow",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Silver Staff",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Iron Shield",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Wooden Quiver",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços comum",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Elmo gasto",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1000600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Iron Sword",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Short Bow",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Silver Staff",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Iron Shield",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Wooden Quiver",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços comum",
+    "qtd": "1",
+    "chance": "1%",
+    "chanceClasse": "12.5% (Mago)"
+   },
+   {
+    "nome": "Elmo gasto",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa gasta",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras gastas",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1010100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Great Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hunter Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Ruby Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Sturdy Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Leather Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços rúnico",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1010200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Great Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hunter Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Ruby Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Sturdy Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Leather Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços rúnico",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1010300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Great Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hunter Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Ruby Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Sturdy Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Leather Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços rúnico",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1010400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Great Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hunter Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Ruby Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Sturdy Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Leather Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços rúnico",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1010500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Great Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hunter Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Ruby Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Sturdy Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Leather Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços rúnico",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1010600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Great Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hunter Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Ruby Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Sturdy Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Leather Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços rúnico",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de caçador",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1020100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Chrysaor",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Crossbow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Topaz Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Ranger Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Gunpowder Shot",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços intermediário",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1020200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Chrysaor",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Crossbow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Topaz Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Ranger Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Gunpowder Shot",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços intermediário",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1020300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Chrysaor",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Crossbow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Topaz Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Ranger Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Gunpowder Shot",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços intermediário",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1020400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Chrysaor",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Crossbow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Topaz Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Ranger Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Gunpowder Shot",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços intermediário",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1020500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Chrysaor",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Crossbow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Topaz Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Ranger Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Gunpowder Shot",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços intermediário",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1020600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Chrysaor",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Crossbow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Topaz Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Ranger Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Gunpowder Shot",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços intermediário",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de ranger",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1030100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Sylphid",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hellfire Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Rapid Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Soldier's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços avançado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1030200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Sylphid",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hellfire Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Rapid Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Soldier's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços avançado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1030300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Sylphid",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hellfire Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Rapid Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Soldier's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços avançado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1030400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Sylphid",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hellfire Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Rapid Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Soldier's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços avançado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1030500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Sylphid",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hellfire Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Rapid Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Soldier's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços avançado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1030600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Sylphid",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Hellfire Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Rapid Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Soldier's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços avançado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras da luz",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1040100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Black Iron Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Crescent Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Warrior's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços selado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Máscara do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1040200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Black Iron Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Crescent Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Warrior's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços selado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Máscara do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1040300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Black Iron Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Crescent Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Warrior's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços selado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Máscara do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1040400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Black Iron Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Crescent Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Warrior's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços selado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Máscara do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1040500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Black Iron Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Crescent Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Warrior's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços selado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Máscara do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1040600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Black Iron Sword",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Crescent Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Warrior's Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Advanced Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços selado",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Máscara do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do guerreiro",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1050100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Varisada",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Uni Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Obsidian Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elite Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Ornate Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços superior",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1050200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Varisada",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Uni Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Obsidian Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elite Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Ornate Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços superior",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1050300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Varisada",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Uni Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Obsidian Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elite Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Ornate Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços superior",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1050400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Varisada",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Uni Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Obsidian Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elite Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Ornate Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços superior",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1050500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Varisada",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Uni Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Obsidian Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elite Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Ornate Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços superior",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1050600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Varisada",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Uni Bow",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Obsidian Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elite Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Ornate Quiver",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços superior",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras de elite",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1060100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Sword of Death",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "MC Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Trinity Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Dark Soldier Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Tri-Color Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Grande livro de feitiços",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1060200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Sword of Death",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "MC Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Trinity Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Dark Soldier Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Tri-Color Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Grande livro de feitiços",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1060300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Sword of Death",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "MC Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Trinity Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Dark Soldier Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Tri-Color Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Grande livro de feitiços",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1060400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Sword of Death",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "MC Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Trinity Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Dark Soldier Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Tri-Color Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Grande livro de feitiços",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1060500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Sword of Death",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "MC Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Trinity Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Dark Soldier Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Tri-Color Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Grande livro de feitiços",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1060600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Sword of Death",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "MC Valentine",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Trinity Staff",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Dark Soldier Shield",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Tri-Color Ammo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Grande livro de feitiços",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Capa do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do soldado sombrio",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1070100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Durendal",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Vermilion Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Astria",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços do sábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1070200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Durendal",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Vermilion Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Astria",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços do sábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1070300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Durendal",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Vermilion Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Astria",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços do sábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1070400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Durendal",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Vermilion Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Astria",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços do sábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1070500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Durendal",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Vermilion Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Astria",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços do sábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1070600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Durendal",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Vermilion Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Astria",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Nobre",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços do sábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Nobre",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Nobres",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1080100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Trazedor de Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Atirador de Meteoros",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Poeira Estelar",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da iluminação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1080200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Trazedor de Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Atirador de Meteoros",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Poeira Estelar",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da iluminação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1080300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Trazedor de Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Atirador de Meteoros",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Poeira Estelar",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da iluminação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1080400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Trazedor de Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Atirador de Meteoros",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Poeira Estelar",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da iluminação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1080500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Trazedor de Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Atirador de Meteoros",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Poeira Estelar",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da iluminação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1080600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Trazedor de Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Atirador de Meteoros",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado de Poeira Estelar",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Aljava Real",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da iluminação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Real",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Reais",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1090100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Espada da Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Pesadelo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado da Deusa da Lua",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo do Abismo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Munição de Sangue",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da amplificação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1090200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Espada da Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Pesadelo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado da Deusa da Lua",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo do Abismo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Munição de Sangue",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da amplificação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1090300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Espada da Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Pesadelo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado da Deusa da Lua",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo do Abismo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Munição de Sangue",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da amplificação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1090400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Espada da Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Pesadelo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado da Deusa da Lua",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo do Abismo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Munição de Sangue",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da amplificação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1090500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Espada da Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Pesadelo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado da Deusa da Lua",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo do Abismo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Munição de Sangue",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da amplificação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1090600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Espada da Tempestade",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Pesadelo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado da Deusa da Lua",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo do Abismo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Munição de Sangue",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços da amplificação",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras do Abismo",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1100100": {
+  "nome": "Equipamento Tier 1",
+  "itens": [
+   {
+    "nome": "Asura",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Revolução Carmesim",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado do Arquissábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Negro",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Último Carregador",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços antigo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Negra",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1100200": {
+  "nome": "Equipamento Tier 2",
+  "itens": [
+   {
+    "nome": "Asura",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Revolução Carmesim",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado do Arquissábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Negro",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Último Carregador",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços antigo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Negra",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1100300": {
+  "nome": "Equipamento Tier 3",
+  "itens": [
+   {
+    "nome": "Asura",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Revolução Carmesim",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado do Arquissábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Negro",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Último Carregador",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços antigo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Negra",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1100400": {
+  "nome": "Equipamento Tier 4",
+  "itens": [
+   {
+    "nome": "Asura",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Revolução Carmesim",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado do Arquissábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Negro",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Último Carregador",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços antigo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Negra",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1100500": {
+  "nome": "Equipamento Tier 5",
+  "itens": [
+   {
+    "nome": "Asura",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Revolução Carmesim",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado do Arquissábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Negro",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Último Carregador",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços antigo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Negra",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "1100600": {
+  "nome": "Equipamento Tier 6",
+  "itens": [
+   {
+    "nome": "Asura",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Revolução Carmesim",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Cajado do Arquissábio",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Escudo Negro",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Cavaleiro)"
+   },
+   {
+    "nome": "Último Carregador",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Patrulheiro)"
+   },
+   {
+    "nome": "Livro de feitiços antigo",
+    "qtd": "1",
+    "chance": "2%",
+    "chanceClasse": "9.5% (Mago)"
+   },
+   {
+    "nome": "Elmo Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Armadura Negra",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Luvas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Botas Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Manto Negro",
+    "qtd": "1",
+    "chance": "11.5%"
+   },
+   {
+    "nome": "Ombreiras Negras",
+    "qtd": "1",
+    "chance": "11.5%"
+   }
+  ]
+ },
+ "2010100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel desgastado de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos desgastado de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar desgastado de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira desgastado de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto desgastado de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói gasta",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2010200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel desgastado de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos desgastado de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar desgastado de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira desgastado de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto desgastado de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói gasta",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2010300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel desgastado de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos desgastado de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar desgastado de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira desgastado de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto desgastado de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói gasta",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2010400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel desgastado de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos desgastado de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar desgastado de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira desgastado de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto desgastado de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói gasta",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2010500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel desgastado de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos desgastado de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar desgastado de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira desgastado de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto desgastado de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói gasta",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2010600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel desgastado de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos desgastado de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar desgastado de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira desgastado de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto desgastado de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói gasta",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2020100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel resistente de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos resistente de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar resistente de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira resistente de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto resistente de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói resistente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2020200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel resistente de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos resistente de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar resistente de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira resistente de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto resistente de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói resistente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2020300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel resistente de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos resistente de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar resistente de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira resistente de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto resistente de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói resistente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2020400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel resistente de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos resistente de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar resistente de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira resistente de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto resistente de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói resistente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2020500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel resistente de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos resistente de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar resistente de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira resistente de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto resistente de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói resistente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2020600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel resistente de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos resistente de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar resistente de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira resistente de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto resistente de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói resistente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2030100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel radiante de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos radiante de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar radiante de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira radiante de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto radiante de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói reluzente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2030200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel radiante de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos radiante de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar radiante de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira radiante de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto radiante de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói reluzente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2030300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel radiante de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos radiante de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar radiante de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira radiante de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto radiante de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói reluzente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2030400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel radiante de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos radiante de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar radiante de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira radiante de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto radiante de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói reluzente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2030500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel radiante de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos radiante de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar radiante de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira radiante de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto radiante de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói reluzente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2030600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel radiante de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos radiante de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar radiante de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira radiante de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto radiante de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói reluzente",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2040100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel raro de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos raro de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar raro de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira raro de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto raro de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói rara",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2040200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel raro de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos raro de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar raro de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira raro de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto raro de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói rara",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2040300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel raro de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos raro de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar raro de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira raro de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto raro de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói rara",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2040400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel raro de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos raro de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar raro de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira raro de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto raro de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói rara",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2040500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel raro de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos raro de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar raro de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira raro de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto raro de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói rara",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2040600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel raro de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos raro de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar raro de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira raro de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto raro de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói rara",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2050100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel antigo de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos antigo de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar antigo de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira antigo de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto antigo de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói antiga",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2050200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel antigo de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos antigo de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar antigo de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira antigo de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto antigo de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói antiga",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2050300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel antigo de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos antigo de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar antigo de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira antigo de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto antigo de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói antiga",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2050400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel antigo de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos antigo de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar antigo de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira antigo de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto antigo de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói antiga",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2050500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel antigo de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos antigo de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar antigo de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira antigo de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto antigo de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói antiga",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2050600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel antigo de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos antigo de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar antigo de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira antigo de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto antigo de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói antiga",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2060100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel heroico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos heroico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar heroico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira heroico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto heroico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói épica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2060200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel heroico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos heroico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar heroico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira heroico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto heroico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói épica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2060300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel heroico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos heroico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar heroico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira heroico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto heroico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói épica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2060400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel heroico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos heroico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar heroico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira heroico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto heroico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói épica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2060500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel heroico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos heroico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar heroico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira heroico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto heroico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói épica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2060600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel heroico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos heroico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar heroico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira heroico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto heroico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói épica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2070100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel lendário de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos lendário de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar lendário de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira lendário de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto lendário de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói lendária",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2070200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel lendário de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos lendário de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar lendário de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira lendário de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto lendário de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói lendária",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2070300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel lendário de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos lendário de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar lendário de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira lendário de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto lendário de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói lendária",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2070400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel lendário de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos lendário de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar lendário de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira lendário de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto lendário de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói lendária",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2070500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel lendário de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos lendário de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar lendário de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira lendário de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto lendário de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói lendária",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2070600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel lendário de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos lendário de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar lendário de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira lendário de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto lendário de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói lendária",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2080100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel mítico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos mítico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar mítico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira mítico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto mítico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói mítica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2080200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel mítico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos mítico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar mítico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira mítico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto mítico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói mítica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2080300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel mítico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos mítico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar mítico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira mítico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto mítico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói mítica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2080400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel mítico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos mítico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar mítico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira mítico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto mítico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói mítica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2080500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel mítico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos mítico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar mítico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira mítico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto mítico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói mítica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2080600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel mítico de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos mítico de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar mítico de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira mítico de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto mítico de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói mítica",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2090100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel primordial de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos primordial de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar primordial de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira primordial de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto primordial de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói primordial",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2090200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel primordial de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos primordial de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar primordial de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira primordial de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto primordial de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói primordial",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2090300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel primordial de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos primordial de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar primordial de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira primordial de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto primordial de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói primordial",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2090400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel primordial de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos primordial de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar primordial de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira primordial de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto primordial de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói primordial",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2090500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel primordial de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos primordial de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar primordial de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira primordial de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto primordial de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói primordial",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2090600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel primordial de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos primordial de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar primordial de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira primordial de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto primordial de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói primordial",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2100100": {
+  "nome": "Acessório Tier 1",
+  "itens": [
+   {
+    "nome": "Anel eterno de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos eterno de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar eterno de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira eterno de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto eterno de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói eterna",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2100200": {
+  "nome": "Acessório Tier 2",
+  "itens": [
+   {
+    "nome": "Anel eterno de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos eterno de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar eterno de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira eterno de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto eterno de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói eterna",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2100300": {
+  "nome": "Acessório Tier 3",
+  "itens": [
+   {
+    "nome": "Anel eterno de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos eterno de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar eterno de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira eterno de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto eterno de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói eterna",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2100400": {
+  "nome": "Acessório Tier 4",
+  "itens": [
+   {
+    "nome": "Anel eterno de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos eterno de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar eterno de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira eterno de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto eterno de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói eterna",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2100500": {
+  "nome": "Acessório Tier 5",
+  "itens": [
+   {
+    "nome": "Anel eterno de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos eterno de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar eterno de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira eterno de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto eterno de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói eterna",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "2100600": {
+  "nome": "Acessório Tier 6",
+  "itens": [
+   {
+    "nome": "Anel eterno de vendaval",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Brincos eterno de guardião",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Colar eterno de bênção",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Pulseira eterno de sabedoria",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Cinto eterno de foco",
+    "qtd": "1",
+    "chance": "16.67%"
+   },
+   {
+    "nome": "Broche do herói eterna",
+    "qtd": "1",
+    "chance": "16.67%"
+   }
+  ]
+ },
+ "3000100": {
+  "nome": "Joia Tier 1",
+  "itens": [
+   {
+    "nome": "Joia de Luta de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Destruição de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Elementos de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Fortitude de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Vida de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Resistência de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Valor de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Selvageria de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Arcano de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Vento de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Aço de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Resistência Mágica de Grau Baixo",
+    "qtd": "1",
+    "chance": "8.333%"
+   }
+  ]
+ },
+ "3000200": {
+  "nome": "Joia Tier 2",
+  "itens": [
+   {
+    "nome": "Joia de Luta de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Destruição de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Elementos de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Fortitude de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Vida de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Resistência de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Valor de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Selvageria de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Arcano de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Vento de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Aço de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   },
+   {
+    "nome": "Joia de Resistência Mágica de Grau Médio",
+    "qtd": "1",
+    "chance": "8.333%"
+   }
+  ]
+ },
+ "3000300": {
+  "nome": "Joia Tier 3",
+  "itens": [
+   {
+    "nome": "Joia de Luta de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Destruição de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Elementos de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Fortitude de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vida de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Valor de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Selvageria de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Arcano de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vento de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Aço de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Mágica de Grau Alto",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Sorte de Grau Alto",
+    "qtd": "1",
+    "chance": "1.613%"
+   },
+   {
+    "nome": "Joia de Abundância de Grau Alto",
+    "qtd": "1",
+    "chance": "1.613%"
+   }
+  ]
+ },
+ "3000400": {
+  "nome": "Joia Tier 4",
+  "itens": [
+   {
+    "nome": "Joia de Luta Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Destruição Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Elementos Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Fortitude Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vida Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Valor Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Selvageria Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Arcano Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vento Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Aço Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Mágica Avançada",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Sorte Avançada",
+    "qtd": "1",
+    "chance": "1.613%"
+   },
+   {
+    "nome": "Joia de Abundância Avançada",
+    "qtd": "1",
+    "chance": "1.613%"
+   }
+  ]
+ },
+ "3000500": {
+  "nome": "Joia Tier 5",
+  "itens": [
+   {
+    "nome": "Joia de Luta Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Destruição Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Elementos Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Fortitude Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vida Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Valor Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Selvageria Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Arcano Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vento Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Aço Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Mágica Especial",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Sorte Especial",
+    "qtd": "1",
+    "chance": "1.613%"
+   },
+   {
+    "nome": "Joia de Abundância Especial",
+    "qtd": "1",
+    "chance": "1.613%"
+   }
+  ]
+ },
+ "3000600": {
+  "nome": "Joia Tier 6",
+  "itens": [
+   {
+    "nome": "Joia de Luta Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Destruição Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Elementos Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Fortitude Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vida Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Valor Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Selvageria Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Arcano Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Vento Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Aço Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Resistência Mágica Superior",
+    "qtd": "1",
+    "chance": "8.065%"
+   },
+   {
+    "nome": "Joia de Sorte Superior",
+    "qtd": "1",
+    "chance": "1.613%"
+   },
+   {
+    "nome": "Joia de Abundância Superior",
+    "qtd": "1",
+    "chance": "1.613%"
+   }
+  ]
+ }
+}

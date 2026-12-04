@@ -1,0 +1,27 @@
+---
+import Base from '../layouts/Base.astro';
+import { nav } from '../nav';
+import LevelPicker from '../components/LevelPicker.astro';
+
+const sections = nav.flatMap((g) => g.items).filter((i) => i.count !== undefined);
+---
+<Base title="Início">
+  <section class="hero">
+    <h1>War of Genesis: Idle Loot — Wiki</h1>
+    <p>Dados extraídos direto do jogo, em português. Equipamentos, personagens, monstros e builds por classe e level.</p>
+    <h2>Qual build usar?</h2>
+    <p class="hint">Escolha a classe e o seu level para ver a build e tudo que você já pode usar.</p>
+    <LevelPicker />
+  </section>
+
+  <h2>Seções</h2>
+  <div class="cards">
+    {sections.map((s) => (
+      <a class="card" href={s.href}>
+        <strong>{s.count!.toLocaleString('pt-BR')}</strong>
+        <span>{s.label}</span>
+        <p>{s.description}</p>
+      </a>
+    ))}
+  </div>
+</Base>

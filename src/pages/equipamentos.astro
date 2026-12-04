@@ -1,0 +1,30 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import equips from '../data/equip.json';
+
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<Base title="Equipamentos">
+  <h1>Equipamentos</h1>
+  <DataTable
+    rows={equips}
+    noun="equipamentos"
+    searchKeys={['nome', 'atributos', 'id']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: tier, icon: (r) => r.icone },
+      { key: 'tier', label: 'Tier', class: tier },
+      { key: 'slot', label: 'Slot' },
+      { key: 'classe', label: 'Classe' },
+      { key: 'level', label: 'Level' },
+      { key: 'atributos', label: 'Atributos' },
+    ]}
+    filters={[
+      { key: 'tipo', label: 'Tipo', type: 'select' },
+      { key: 'classe', label: 'Classe', type: 'select', alwaysMatch: 'Todas' },
+      { key: 'slot', label: 'Slot', type: 'select' },
+      { key: 'tier', label: 'Tier', type: 'select', optionLabel: (t) => `Tier ${t}` },
+      { key: 'level', label: 'Meu level', type: 'max' },
+    ]}
+  />
+</Base>

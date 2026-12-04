@@ -1,0 +1,18 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import achievements from '../data/achievements.json';
+---
+<Base title="Conquistas">
+  <h1>Conquistas</h1>
+  <p class="lead">As conquistas da Steam e o que cada uma pede.</p>
+  <DataTable
+    rows={achievements}
+    noun="conquistas"
+    searchKeys={['nome', 'descricao']}
+    columns={[
+      { key: 'nome', label: 'Conquista' },
+      { key: 'descricao', label: 'Como conseguir' },
+    ]}
+  />
+</Base>

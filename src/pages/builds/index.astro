@@ -1,0 +1,34 @@
+---
+import Base from '../../layouts/Base.astro';
+import LevelPicker from '../../components/LevelPicker.astro';
+import { getCollection } from 'astro:content';
+import { classSlugs, stepFor } from '../../builds';
+
+const builds = (await getCollection('builds')).sort((a, b) =>
+  a.data.classe.localeCompare(b.data.classe) || a.data.levelMin - b.data.levelMin);
+const slugOf = (c: string) => Object.entries(classSlugs).find(([, n]) => n === c)![0];
+---
+<Base title="Builds por classe e level">
+  <h1>Builds por classe e level</h1>
+  <p class="lead">
+    Escolha a classe e digite o seu level. A página mostra a build recomendada para a sua faixa (quando existir)
+    e, a partir dos dados do jogo, o que você já pode usar: equipamentos, skills, personagens e conteúdos liberados.
+  </p>
+  <LevelPicker />
+
+  <h2>Builds escritas</h2>
+  {builds.length === 0 ? <p>Nenhuma ainda.</p> : (
+    <ul class="skill-list">
+      {builds.map((b) => (
+        <li>
+          <a href={`/builds/${slugOf(b.data.classe)}/${stepFor(b.data.levelMin)}?level=${b.data.levelMin}`}>
+            <strong>{b.data.classe} · level {b.data.levelMin}{b.data.levelMax ? `–${b.data.levelMax}` : '+'}{b.data.foco && ` · ${b.data.foco}`}</strong>
+          </a>
+          {b.data.exemplo && <span class="badge">exemplo</span>}
+          {b.data.rascunho && <span class="badge">rascunho</span>}
+          <p>{b.data.resumo}</p>
+        </li>
+      ))}
+    </ul>
+  )}
+</Base>

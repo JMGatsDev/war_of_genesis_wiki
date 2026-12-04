@@ -1,0 +1,949 @@
+{
+ "conjuntos": [
+  {
+   "nome": "Conjunto de Relâmpago",
+   "pecas": 2,
+   "bonus": [
+    "Acerto de relâmpago +20",
+    "Dano de Relâmpago +40%",
+    "Choque 20"
+   ]
+  },
+  {
+   "nome": "Conjunto de Veneno",
+   "pecas": 2,
+   "bonus": [
+    "Acerto de envenenamento +20",
+    "Dano de Veneno +40%",
+    "Veneno 20"
+   ]
+  },
+  {
+   "nome": "Conjunto de Fogo",
+   "pecas": 2,
+   "bonus": [
+    "Acerto de fogo +20",
+    "Dano de Fogo +40%",
+    "Queimadura 20"
+   ]
+  },
+  {
+   "nome": "Conjunto PvP",
+   "pecas": 4,
+   "bonus": [
+    "Poder de ataque PvP +60%",
+    "Defesa PvP +60%",
+    "Dano PvP Causado +30%",
+    "Dano PvP Recebido -30%"
+   ]
+  },
+  {
+   "nome": "Conjunto PvE",
+   "pecas": 4,
+   "bonus": [
+    "Poder de ataque PvE +60%",
+    "Defesa PvE +60%",
+    "Dano PvE Causado +30%",
+    "Dano PvE Recebido -30%"
+   ]
+  },
+  {
+   "nome": "Conjunto Crítico",
+   "pecas": 2,
+   "bonus": [
+    "Acerto crítico +30",
+    "Dano Crítico +60%"
+   ]
+  },
+  {
+   "nome": "Conjunto de Velocidade",
+   "pecas": 4,
+   "bonus": [
+    "Velocidade de Ataque +30%",
+    "Velocidade de Movimento +30%"
+   ]
+  },
+  {
+   "nome": "Conjunto de Recuperação",
+   "pecas": 2,
+   "bonus": [
+    "Recuperação natural +30%",
+    "Recuperação natural +120"
+   ]
+  },
+  {
+   "nome": "Conjunto de Invencibilidade",
+   "pecas": 4,
+   "bonus": [
+    "Fica invencível por 1 segundos a cada 5 segundos."
+   ]
+  }
+ ],
+ "pecas": [
+  {
+   "nome": "Emblema Desgastado da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 1,
+   "base": [
+    "Ataque +10",
+    "Dano Crítico +1%"
+   ],
+   "maximo": [
+    "Ataque +82",
+    "Dano Crítico +8.2%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Comum da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 2,
+   "base": [
+    "Ataque +40",
+    "Dano Crítico +4%"
+   ],
+   "maximo": [
+    "Ataque +127",
+    "Dano Crítico +12.7%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Refinado da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 3,
+   "base": [
+    "Ataque +70",
+    "Dano Crítico +7%"
+   ],
+   "maximo": [
+    "Ataque +172",
+    "Dano Crítico +17.2%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Brilhante da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 4,
+   "base": [
+    "Ataque +100",
+    "Dano Crítico +10%"
+   ],
+   "maximo": [
+    "Ataque +217",
+    "Dano Crítico +21.7%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Radiante da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 5,
+   "base": [
+    "Ataque +130",
+    "Dano Crítico +13%"
+   ],
+   "maximo": [
+    "Ataque +262",
+    "Dano Crítico +26.2%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Perfeito da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 6,
+   "base": [
+    "Ataque +160",
+    "Dano Crítico +16%"
+   ],
+   "maximo": [
+    "Ataque +307",
+    "Dano Crítico +30.7%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Grande Emblema da Destruição Ⅰ",
+   "peca": 1,
+   "grau": 7,
+   "base": [
+    "Ataque +190",
+    "Dano Crítico +19%"
+   ],
+   "maximo": [
+    "Ataque +352",
+    "Dano Crítico +35.2%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Desgastado de Combate Ⅱ",
+   "peca": 2,
+   "grau": 1,
+   "base": [
+    "Defesa +20",
+    "Precisão +1"
+   ],
+   "maximo": [
+    "Defesa +165",
+    "Precisão +8.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Comum de Combate Ⅱ",
+   "peca": 2,
+   "grau": 2,
+   "base": [
+    "Defesa +80",
+    "Precisão +4"
+   ],
+   "maximo": [
+    "Defesa +255",
+    "Precisão +12.7"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Refinado de Combate Ⅱ",
+   "peca": 2,
+   "grau": 3,
+   "base": [
+    "Defesa +140",
+    "Precisão +7"
+   ],
+   "maximo": [
+    "Defesa +345",
+    "Precisão +17.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Brilhante de Combate Ⅱ",
+   "peca": 2,
+   "grau": 4,
+   "base": [
+    "Defesa +200",
+    "Precisão +10"
+   ],
+   "maximo": [
+    "Defesa +435",
+    "Precisão +21.7"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Radiante de Combate Ⅱ",
+   "peca": 2,
+   "grau": 5,
+   "base": [
+    "Defesa +260",
+    "Precisão +13"
+   ],
+   "maximo": [
+    "Defesa +525",
+    "Precisão +26.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Perfeito de Combate Ⅱ",
+   "peca": 2,
+   "grau": 6,
+   "base": [
+    "Defesa +320",
+    "Precisão +16"
+   ],
+   "maximo": [
+    "Defesa +615",
+    "Precisão +30.7"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Grande Emblema de Combate Ⅱ",
+   "peca": 2,
+   "grau": 7,
+   "base": [
+    "Defesa +380",
+    "Precisão +19"
+   ],
+   "maximo": [
+    "Defesa +705",
+    "Precisão +35.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Desgastado da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 1,
+   "base": [
+    "PV +100",
+    "Evasão +1"
+   ],
+   "maximo": [
+    "PV +825",
+    "Evasão +8.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Comum da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 2,
+   "base": [
+    "PV +400",
+    "Evasão +4"
+   ],
+   "maximo": [
+    "PV +1275",
+    "Evasão +12.7"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Refinado da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 3,
+   "base": [
+    "PV +700",
+    "Evasão +7"
+   ],
+   "maximo": [
+    "PV +1725",
+    "Evasão +17.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Brilhante da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 4,
+   "base": [
+    "PV +1000",
+    "Evasão +10"
+   ],
+   "maximo": [
+    "PV +2175",
+    "Evasão +21.7"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Radiante da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 5,
+   "base": [
+    "PV +1300",
+    "Evasão +13"
+   ],
+   "maximo": [
+    "PV +2625",
+    "Evasão +26.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Perfeito da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 6,
+   "base": [
+    "PV +1600",
+    "Evasão +16"
+   ],
+   "maximo": [
+    "PV +3075",
+    "Evasão +30.7"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Grande Emblema da Sobrevivência Ⅲ",
+   "peca": 3,
+   "grau": 7,
+   "base": [
+    "PV +1900",
+    "Evasão +19"
+   ],
+   "maximo": [
+    "PV +3525",
+    "Evasão +35.2"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Desgastado da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 1,
+   "base": [
+    "Ataque +0.8%",
+    "Dano +0.4%"
+   ],
+   "maximo": [
+    "Ataque +6.6%",
+    "Dano +3.3%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Comum da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 2,
+   "base": [
+    "Ataque +3.2%",
+    "Dano +1.6%"
+   ],
+   "maximo": [
+    "Ataque +10.2%",
+    "Dano +5.1%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Refinado da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 3,
+   "base": [
+    "Ataque +5.6%",
+    "Dano +2.8%"
+   ],
+   "maximo": [
+    "Ataque +13.8%",
+    "Dano +6.9%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Brilhante da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 4,
+   "base": [
+    "Ataque +8%",
+    "Dano +4%"
+   ],
+   "maximo": [
+    "Ataque +17.4%",
+    "Dano +8.7%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Radiante da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 5,
+   "base": [
+    "Ataque +10.4%",
+    "Dano +5.2%"
+   ],
+   "maximo": [
+    "Ataque +21%",
+    "Dano +10.5%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Perfeito da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 6,
+   "base": [
+    "Ataque +12.8%",
+    "Dano +6.4%"
+   ],
+   "maximo": [
+    "Ataque +24.6%",
+    "Dano +12.3%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Grande Emblema da Fúria Ⅳ",
+   "peca": 4,
+   "grau": 7,
+   "base": [
+    "Ataque +15.2%",
+    "Dano +7.6%"
+   ],
+   "maximo": [
+    "Ataque +28.2%",
+    "Dano +14.1%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Desgastado da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 1,
+   "base": [
+    "Defesa +0.8%",
+    "Dano recebido -0.4%"
+   ],
+   "maximo": [
+    "Defesa +6.6%",
+    "Dano recebido -3.3%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Comum da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 2,
+   "base": [
+    "Defesa +3.2%",
+    "Dano recebido -1.6%"
+   ],
+   "maximo": [
+    "Defesa +10.2%",
+    "Dano recebido -5.1%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Refinado da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 3,
+   "base": [
+    "Defesa +5.6%",
+    "Dano recebido -2.8%"
+   ],
+   "maximo": [
+    "Defesa +13.8%",
+    "Dano recebido -6.9%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Brilhante da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 4,
+   "base": [
+    "Defesa +8%",
+    "Dano recebido -4%"
+   ],
+   "maximo": [
+    "Defesa +17.4%",
+    "Dano recebido -8.7%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Radiante da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 5,
+   "base": [
+    "Defesa +10.4%",
+    "Dano recebido -5.2%"
+   ],
+   "maximo": [
+    "Defesa +21%",
+    "Dano recebido -10.5%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Perfeito da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 6,
+   "base": [
+    "Defesa +12.8%",
+    "Dano recebido -6.4%"
+   ],
+   "maximo": [
+    "Defesa +24.6%",
+    "Dano recebido -12.3%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Grande Emblema da Proteção Ⅴ",
+   "peca": 5,
+   "grau": 7,
+   "base": [
+    "Defesa +15.2%",
+    "Dano recebido -7.6%"
+   ],
+   "maximo": [
+    "Defesa +28.2%",
+    "Dano recebido -14.1%"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Desgastado da Vida Ⅵ",
+   "peca": 6,
+   "grau": 1,
+   "base": [
+    "PV +0.8%",
+    "Recuperação natural +2"
+   ],
+   "maximo": [
+    "PV +6.6%",
+    "Recuperação natural +16.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Comum da Vida Ⅵ",
+   "peca": 6,
+   "grau": 2,
+   "base": [
+    "PV +3.2%",
+    "Recuperação natural +8"
+   ],
+   "maximo": [
+    "PV +10.2%",
+    "Recuperação natural +25.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Refinado da Vida Ⅵ",
+   "peca": 6,
+   "grau": 3,
+   "base": [
+    "PV +5.6%",
+    "Recuperação natural +14"
+   ],
+   "maximo": [
+    "PV +13.8%",
+    "Recuperação natural +34.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Brilhante da Vida Ⅵ",
+   "peca": 6,
+   "grau": 4,
+   "base": [
+    "PV +8%",
+    "Recuperação natural +20"
+   ],
+   "maximo": [
+    "PV +17.4%",
+    "Recuperação natural +43.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Radiante da Vida Ⅵ",
+   "peca": 6,
+   "grau": 5,
+   "base": [
+    "PV +10.4%",
+    "Recuperação natural +26"
+   ],
+   "maximo": [
+    "PV +21%",
+    "Recuperação natural +52.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Emblema Perfeito da Vida Ⅵ",
+   "peca": 6,
+   "grau": 6,
+   "base": [
+    "PV +12.8%",
+    "Recuperação natural +32"
+   ],
+   "maximo": [
+    "PV +24.6%",
+    "Recuperação natural +61.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  },
+  {
+   "nome": "Grande Emblema da Vida Ⅵ",
+   "peca": 6,
+   "grau": 7,
+   "base": [
+    "PV +15.2%",
+    "Recuperação natural +38"
+   ],
+   "maximo": [
+    "PV +28.2%",
+    "Recuperação natural +70.5"
+   ],
+   "nivelMax": 16,
+   "opcoes": 5,
+   "custo": "1.755.100 Ouro",
+   "chances": "100% → 5%"
+  }
+ ],
+ "graus": [
+  "Desgastado",
+  "Comum",
+  "Refinado",
+  "Brilhante",
+  "Radiante",
+  "Perfeito",
+  "Grande"
+ ],
+ "opcoes": [
+  {
+   "opcao": "Ataque",
+   "g1": "22–27",
+   "g2": "45–55",
+   "g3": "90–110",
+   "g4": "135–165",
+   "g5": "180–220",
+   "g6": "225–275",
+   "g7": "270–330"
+  },
+  {
+   "opcao": "Defesa",
+   "g1": "45–55",
+   "g2": "90–110",
+   "g3": "180–220",
+   "g4": "270–330",
+   "g5": "360–440",
+   "g6": "450–550",
+   "g7": "540–660"
+  },
+  {
+   "opcao": "PV",
+   "g1": "220–270",
+   "g2": "450–550",
+   "g3": "900–1100",
+   "g4": "1350–1650",
+   "g5": "1800–2200",
+   "g6": "2250–2750",
+   "g7": "2700–3300"
+  },
+  {
+   "opcao": "Ataque",
+   "g1": "0.9–1.1%",
+   "g2": "1.8–2.2%",
+   "g3": "3.6–4.4%",
+   "g4": "5.4–6.6%",
+   "g5": "7.2–8.8%",
+   "g6": "9–11%",
+   "g7": "10.8–13.2%"
+  },
+  {
+   "opcao": "Defesa",
+   "g1": "0.9–1.1%",
+   "g2": "1.8–2.2%",
+   "g3": "3.6–4.4%",
+   "g4": "5.4–6.6%",
+   "g5": "7.2–8.8%",
+   "g6": "9–11%",
+   "g7": "10.8–13.2%"
+  },
+  {
+   "opcao": "PV",
+   "g1": "0.9–1.1%",
+   "g2": "1.8–2.2%",
+   "g3": "3.6–4.4%",
+   "g4": "5.4–6.6%",
+   "g5": "7.2–8.8%",
+   "g6": "9–11%",
+   "g7": "10.8–13.2%"
+  },
+  {
+   "opcao": "Precisão",
+   "g1": "1.1–1.3",
+   "g2": "2.2–2.7",
+   "g3": "4.5–5.5",
+   "g4": "6.7–8.2",
+   "g5": "9–11",
+   "g6": "11.2–13.7",
+   "g7": "13.5–16.5"
+  },
+  {
+   "opcao": "Dano",
+   "g1": "0.4–0.5%",
+   "g2": "0.9–1.1%",
+   "g3": "1.8–2.2%",
+   "g4": "2.7–3.3%",
+   "g5": "3.6–4.4%",
+   "g6": "4.5–5.5%",
+   "g7": "5.4–6.6%"
+  },
+  {
+   "opcao": "Dano contra Chefes",
+   "g1": "0.5–0.6%",
+   "g2": "1.1–1.3%",
+   "g3": "2.2–2.7%",
+   "g4": "3.3–4.1%",
+   "g5": "4.5–5.5%",
+   "g6": "5.6–6.8%",
+   "g7": "6.7–8.2%"
+  },
+  {
+   "opcao": "Dano recebido",
+   "g1": "0.4–0.5%",
+   "g2": "0.9–1.1%",
+   "g3": "1.8–2.2%",
+   "g4": "2.7–3.3%",
+   "g5": "3.6–4.4%",
+   "g6": "4.5–5.5%",
+   "g7": "5.4–6.6%"
+  },
+  {
+   "opcao": "Dano de Relâmpago",
+   "g1": "1.1–1.3%",
+   "g2": "2.2–2.7%",
+   "g3": "4.5–5.5%",
+   "g4": "6.7–8.2%",
+   "g5": "9–11%",
+   "g6": "11.2–13.7%",
+   "g7": "13.5–16.5%"
+  },
+  {
+   "opcao": "Dano de Veneno",
+   "g1": "1.1–1.3%",
+   "g2": "2.2–2.7%",
+   "g3": "4.5–5.5%",
+   "g4": "6.7–8.2%",
+   "g5": "9–11%",
+   "g6": "11.2–13.7%",
+   "g7": "13.5–16.5%"
+  },
+  {
+   "opcao": "Dano de Fogo",
+   "g1": "1.1–1.3%",
+   "g2": "2.2–2.7%",
+   "g3": "4.5–5.5%",
+   "g4": "6.7–8.2%",
+   "g5": "9–11%",
+   "g6": "11.2–13.7%",
+   "g7": "13.5–16.5%"
+  },
+  {
+   "opcao": "Dano Crítico",
+   "g1": "1.1–1.3%",
+   "g2": "2.2–2.7%",
+   "g3": "4.5–5.5%",
+   "g4": "6.7–8.2%",
+   "g5": "9–11%",
+   "g6": "11.2–13.7%",
+   "g7": "13.5–16.5%"
+  }
+ ]
+}

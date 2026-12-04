@@ -1,0 +1,31 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import companions from '../data/companions.json';
+
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<Base title="Asas, runas e pets">
+  <h1>Asas, runas e pets</h1>
+  <p class="lead">
+    O efeito de <strong>posse</strong> vale só por ter o item. O efeito <strong>equipado</strong> só vale com ele equipado.
+    Desmanche = o que você recebe ao desmontar.
+  </p>
+  <DataTable
+    rows={companions}
+    noun="itens"
+    searchKeys={['nome', 'efeitoPosse', 'efeitoEquipado']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: tier, icon: (r) => r.icone },
+      { key: 'tipo', label: 'Tipo' },
+      { key: 'tier', label: 'Tier', class: tier },
+      { key: 'efeitoPosse', label: 'Efeito de posse' },
+      { key: 'efeitoEquipado', label: 'Efeito equipado', class: () => 'pre' },
+      { key: 'desmanche', label: 'Desmanche' },
+    ]}
+    filters={[
+      { key: 'tipo', label: 'Tipo', type: 'select' },
+      { key: 'tier', label: 'Tier', type: 'select', optionLabel: (t) => `Tier ${t}` },
+    ]}
+  />
+</Base>

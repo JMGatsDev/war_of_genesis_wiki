@@ -1,0 +1,1142 @@
+[
+ {
+  "id": 410010,
+  "nome": "Asas da Investida",
+  "tipo": "Asas",
+  "tier": 1,
+  "efeitoPosse": [
+   "Ataque +100"
+  ],
+  "efeitoEquipado": "No início da batalha, aumenta a velocidade de ataque em 3% por 10s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "wing_Normal_Tier_01"
+ },
+ {
+  "id": 410020,
+  "nome": "Gold Wings",
+  "tipo": "Asas",
+  "tier": 1,
+  "efeitoPosse": [
+   "Defesa +200"
+  ],
+  "efeitoEquipado": "Você recebe 10 a mais de ouro ao derrotar monstros normais.",
+  "desmanche": "10.000 Ouro",
+  "icone": "wing_Normal_Tier_02"
+ },
+ {
+  "id": 410030,
+  "nome": "Asas do Espírito de Luta",
+  "tipo": "Asas",
+  "tier": 1,
+  "efeitoPosse": [
+   "PV +1000"
+  ],
+  "efeitoEquipado": "Quando o HP cai abaixo de 10%, aumenta a defesa em 10%.",
+  "desmanche": "10.000 Ouro",
+  "icone": "wing_Normal_Tier_03"
+ },
+ {
+  "id": 410040,
+  "nome": "Asas da Caça",
+  "tipo": "Asas",
+  "tier": 1,
+  "efeitoPosse": [
+   "Velocidade de Ataque +1%"
+  ],
+  "efeitoEquipado": "A cada 15s, o ataque aumenta em 10% por 7s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "wing_Normal_Tier_04"
+ },
+ {
+  "id": 410050,
+  "nome": "Asas da Defesa",
+  "tipo": "Asas",
+  "tier": 1,
+  "efeitoPosse": [
+   "Velocidade de Movimento +1%"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa aumenta em 10% por 7s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "wing_Normal_Tier_05"
+ },
+ {
+  "id": 420010,
+  "nome": "Lightning Wings",
+  "tipo": "Asas",
+  "tier": 2,
+  "efeitoPosse": [
+   "Ataque +6%"
+  ],
+  "efeitoEquipado": "No início da batalha, a resistência elétrica aumenta em 18 por 10s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "Wing_Shakbari_01"
+ },
+ {
+  "id": 420020,
+  "nome": "Fortune Wings",
+  "tipo": "Asas",
+  "tier": 2,
+  "efeitoPosse": [
+   "Defesa +6%"
+  ],
+  "efeitoEquipado": "Você recebe 300 a mais de ouro ao derrotar chefes.",
+  "desmanche": "30.000 Ouro",
+  "icone": "phantom_01_V3_01"
+ },
+ {
+  "id": 420030,
+  "nome": "Antidote Wings",
+  "tipo": "Asas",
+  "tier": 2,
+  "efeitoPosse": [
+   "PV +6%"
+  ],
+  "efeitoEquipado": "Quando o PV cai para 10% ou menos, a resistência a veneno aumenta em 18.",
+  "desmanche": "30.000 Ouro",
+  "icone": "dkprince_wing_Tier01"
+ },
+ {
+  "id": 420040,
+  "nome": "Guardian Wings",
+  "tipo": "Asas",
+  "tier": 2,
+  "efeitoPosse": [
+   "Precisão +7"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa PvP aumenta em 37% por 7s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "ophelia_Wing_01"
+ },
+ {
+  "id": 420050,
+  "nome": "Expedition Wings",
+  "tipo": "Asas",
+  "tier": 2,
+  "efeitoPosse": [
+   "Evasão +7"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa PvE aumenta em 37% por 7s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "cyrano_wing_Tier01"
+ },
+ {
+  "id": 430010,
+  "nome": "Thunderstrike Wings",
+  "tipo": "Asas",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano de Relâmpago +15%"
+  ],
+  "efeitoEquipado": "No início da batalha, a resistência elétrica aumenta em 18 e a resistência a dano elétrico em 37% por 10s.",
+  "desmanche": "1.000 fragmento de pena raro",
+  "icone": "Wing_Shakbari_02"
+ },
+ {
+  "id": 430020,
+  "nome": "Prosperity Wings",
+  "tipo": "Asas",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano +6%"
+  ],
+  "efeitoEquipado": "Aumenta o ouro de monstros normais em 30.\nAumenta o ouro de chefes em 300.",
+  "desmanche": "1.000 fragmento de pena raro",
+  "icone": "phantom_02_V3_02"
+ },
+ {
+  "id": 430030,
+  "nome": "Purification Wings",
+  "tipo": "Asas",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano de Veneno +15%"
+  ],
+  "efeitoEquipado": "Quando o PV cai para 10% ou menos, a resistência a veneno aumenta em 18 e a resistência a dano de veneno em 37%.",
+  "desmanche": "1.000 fragmento de pena raro",
+  "icone": "dkprince_wing_Tier02"
+ },
+ {
+  "id": 430040,
+  "nome": "Bulwark Wings",
+  "tipo": "Asas",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano recebido -6%"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa PvP aumenta em 37% e a resistência a atordoamento em 15 por 7s.",
+  "desmanche": "1.000 fragmento de pena raro",
+  "icone": "ophelia_Wing_02"
+ },
+ {
+  "id": 430050,
+  "nome": "Subjugation Wings",
+  "tipo": "Asas",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano de Fogo +15%"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa PvE aumenta em 37% e a resistência a atordoamento em 15 por 7s.",
+  "desmanche": "1.000 fragmento de pena raro",
+  "icone": "cyrano_wing_Tier02"
+ },
+ {
+  "id": 440010,
+  "nome": "Thunder Wings",
+  "tipo": "Asas",
+  "tier": 4,
+  "efeitoPosse": [
+   "Resistência a Veneno 6",
+   "Ataque +10%"
+  ],
+  "efeitoEquipado": "No início da batalha, cria por 5s um escudo equivalente a 20% do PV máximo.",
+  "desmanche": "1.500 fragmento de pena heroico",
+  "icone": "Wing_Shakbari_03"
+ },
+ {
+  "id": 440020,
+  "nome": "Abundance Wings",
+  "tipo": "Asas",
+  "tier": 4,
+  "efeitoPosse": [
+   "Resistência a Queimadura 6",
+   "Defesa +10%"
+  ],
+  "efeitoEquipado": "Aumenta o ouro de monstros normais em 50.\nAumenta o ouro de chefes em 500.",
+  "desmanche": "1.500 fragmento de pena heroico",
+  "icone": "phantom_03_V3_03"
+ },
+ {
+  "id": 440030,
+  "nome": "Life Wings",
+  "tipo": "Asas",
+  "tier": 4,
+  "efeitoPosse": [
+   "Velocidade de Ataque +3%",
+   "Dano Crítico +12%"
+  ],
+  "efeitoEquipado": "Quando o PV cai abaixo de 10%, recupera 33% PV. (1 vez por batalha)",
+  "desmanche": "1.500 fragmento de pena heroico",
+  "icone": "dkprince_wing_Tier03"
+ },
+ {
+  "id": 440040,
+  "nome": "Fortress Wings",
+  "tipo": "Asas",
+  "tier": 4,
+  "efeitoPosse": [
+   "Resistência a Choque 6",
+   "PV +10%"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa PvP aumenta em 41%, a resistência a atordoamento em 16 e o dano PvP recebido diminui em 20% por 7s.",
+  "desmanche": "1.500 fragmento de pena heroico",
+  "icone": "ophelia_Wing_03"
+ },
+ {
+  "id": 440050,
+  "nome": "Conquest Wings",
+  "tipo": "Asas",
+  "tier": 4,
+  "efeitoPosse": [
+   "Velocidade de Movimento +3%",
+   "Acerto crítico +6"
+  ],
+  "efeitoEquipado": "A cada 15s, a defesa PvE aumenta em 41%, a resistência a atordoamento em 16 e o dano PvE recebido diminui em 20% por 7s.",
+  "desmanche": "1.500 fragmento de pena heroico",
+  "icone": "cyrano_wing_Tier03"
+ },
+ {
+  "id": 450010,
+  "nome": "Thunder God Wings",
+  "tipo": "Asas",
+  "tier": 5,
+  "efeitoPosse": [
+   "Dano contra Chefes +9%",
+   "Precisão +18"
+  ],
+  "efeitoEquipado": "No início da batalha, a resistência elétrica aumenta em 31 e a resistência a dano elétrico em 62% por 10s, além de criar por 5s um escudo equivalente a 50% do PV máximo.",
+  "desmanche": "2.000 fragmento de pena lendário",
+  "icone": "Wing_Shakbari_04"
+ },
+ {
+  "id": 450020,
+  "nome": "Blessing Wings",
+  "tipo": "Asas",
+  "tier": 5,
+  "efeitoPosse": [
+   "Recuperação natural +9%",
+   "Resistência a veneno +9"
+  ],
+  "efeitoEquipado": "Você recebe 50 a mais de ouro ao derrotar monstros normais e o ganho de ouro aumenta em 12%.\nVocê recebe 500 a mais de ouro ao derrotar chefes.",
+  "desmanche": "2.000 fragmento de pena lendário",
+  "icone": "phantom_04_V3_04"
+ },
+ {
+  "id": 450030,
+  "nome": "Sacred Tree Wings",
+  "tipo": "Asas",
+  "tier": 5,
+  "efeitoPosse": [
+   "Resistência Crítica +9",
+   "Resistência a Dano Crítico +18%"
+  ],
+  "efeitoEquipado": "Quando o PV cai para 10% ou menos, a resistência a veneno aumenta em 31, a resistência a dano de veneno em 62% e recupera 16% de PV. (Uma vez por batalha)",
+  "desmanche": "2.000 fragmento de pena lendário",
+  "icone": "dkprince_wing_Tier04"
+ },
+ {
+  "id": 450040,
+  "nome": "Sanctuary Wings",
+  "tipo": "Asas",
+  "tier": 5,
+  "efeitoPosse": [
+   "Ataque +15%",
+   "Resistência a fogo +9"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, a defesa PvP aumenta em 46%, a resistência a atordoamento em 18, a resistência a dano crítico em 23% e o dano PvP recebido diminui em 23%.",
+  "desmanche": "2.000 fragmento de pena lendário",
+  "icone": "ophelia_Wing_04"
+ },
+ {
+  "id": 450050,
+  "nome": "Triumph Wings",
+  "tipo": "Asas",
+  "tier": 5,
+  "efeitoPosse": [
+   "Dano +7%",
+   "Resistência a relâmpago +9"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, a defesa PvE aumenta em 46%, a resistência a atordoamento em 18, a resistência a dano crítico em 23% e o dano PvE recebido diminui em 23%.",
+  "desmanche": "2.000 fragmento de pena lendário",
+  "icone": "cyrano_wing_Tier04"
+ },
+ {
+  "id": 460010,
+  "nome": "Storm God Wings",
+  "tipo": "Asas",
+  "tier": 6,
+  "efeitoPosse": [
+   "Tempo de Recarga da Habilidade -2%",
+   "Defesa +13%",
+   "PV +13%"
+  ],
+  "efeitoEquipado": "No início da batalha, a resistência elétrica aumenta em 32 e a resistência a dano elétrico em 65% por 10s, e um escudo equivalente a 20% do PV máximo é criado por 5s.\nQuando o escudo desaparece, a defesa aumenta em 52% por 10s.",
+  "desmanche": "2.500 fragmento de pena mítico",
+  "icone": "Wing_Shakbari_05"
+ },
+ {
+  "id": 460020,
+  "nome": "Destiny Wings",
+  "tipo": "Asas",
+  "tier": 6,
+  "efeitoPosse": [
+   "Dano +6%",
+   "Dano de Relâmpago +16%",
+   "Ataque +13%"
+  ],
+  "efeitoEquipado": "Você recebe 52 a mais de ouro ao derrotar monstros normais e o ganho de ouro aumenta em 13%.\nVocê recebe 525 a mais de ouro ao derrotar chefes e o ganho de ouro aumenta em 13%.",
+  "desmanche": "2.500 fragmento de pena mítico",
+  "icone": "phantom_05_V3_05"
+ },
+ {
+  "id": 460030,
+  "nome": "Primordial Wings",
+  "tipo": "Asas",
+  "tier": 6,
+  "efeitoPosse": [
+   "Velocidade de Ataque +4%",
+   "Dano de Veneno +16%",
+   "Ignorar bloqueio 13"
+  ],
+  "efeitoEquipado": "Quando o PV cai para 10% ou menos, a resistência a veneno aumenta em 32, a resistência a dano de veneno em 65% por 7s e recupera 17% de PV. (Uma vez por batalha)\nAo recuperar PV, o dano recebido diminui em 26% por 5s.",
+  "desmanche": "2.500 fragmento de pena mítico",
+  "icone": "dkprince_wing_Tier05"
+ },
+ {
+  "id": 460040,
+  "nome": "Guardian God Wings",
+  "tipo": "Asas",
+  "tier": 6,
+  "efeitoPosse": [
+   "Ataque +13%",
+   "Dano de Fogo +16%",
+   "Dano Crítico +16%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, a defesa PvP aumenta em 52%, a resistência a atordoamento em 21, a resistência a dano crítico em 26% e o dano PvP recebido diminui em 26%.\nAo receber dano crítico, a resistência a crítico aumenta em 26.",
+  "desmanche": "2.500 fragmento de pena mítico",
+  "icone": "ophelia_Wing_05"
+ },
+ {
+  "id": 460050,
+  "nome": "Glory Wings",
+  "tipo": "Asas",
+  "tier": 6,
+  "efeitoPosse": [
+   "Acerto crítico +8",
+   "Dano contra Chefes +8%",
+   "Velocidade de Movimento +4%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, a defesa PvE aumenta em 52%, a resistência a atordoamento em 21, a resistência a dano crítico em 26% e o dano PvE recebido diminui em 26%.\nAo receber dano crítico, a resistência a crítico aumenta em 26.",
+  "desmanche": "2.500 fragmento de pena mítico",
+  "icone": "cyrano_wing_Tier05"
+ },
+ {
+  "id": 510010,
+  "nome": "Recovery Rune",
+  "tipo": "Runa",
+  "tier": 1,
+  "efeitoPosse": [
+   "Ataque +100"
+  ],
+  "efeitoEquipado": "Após o início da batalha, a recuperação natural aumenta em 50 por 20s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "icon_item_Common_Rune_01"
+ },
+ {
+  "id": 510020,
+  "nome": "Runa da Resistência",
+  "tipo": "Runa",
+  "tier": 1,
+  "efeitoPosse": [
+   "Defesa +200"
+  ],
+  "efeitoEquipado": "Enquanto o HP estiver abaixo de 50%, reduz o dano recebido em 5%.",
+  "desmanche": "10.000 Ouro",
+  "icone": "icon_item_Common_Rune_02"
+ },
+ {
+  "id": 510030,
+  "nome": "Acquisition Rune",
+  "tipo": "Runa",
+  "tier": 1,
+  "efeitoPosse": [
+   "PV +1000"
+  ],
+  "efeitoEquipado": "A chance de saque de monstros normais aumenta em 1%.",
+  "desmanche": "10.000 Ouro",
+  "icone": "icon_item_Common_Rune_03"
+ },
+ {
+  "id": 510040,
+  "nome": "Runa da Investida",
+  "tipo": "Runa",
+  "tier": 1,
+  "efeitoPosse": [
+   "Acerto crítico +2"
+  ],
+  "efeitoEquipado": "A cada 15s, a velocidade de ataque aumenta em 3% por 7s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "icon_item_Common_Rune_04"
+ },
+ {
+  "id": 510050,
+  "nome": "Runa do Ataque Forte",
+  "tipo": "Runa",
+  "tier": 1,
+  "efeitoPosse": [
+   "Dano Crítico +5%"
+  ],
+  "efeitoEquipado": "A cada 15s, o dano crítico aumenta em 12% por 7s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "icon_item_Common_Rune_05"
+ },
+ {
+  "id": 520010,
+  "nome": "Vitality Rune",
+  "tipo": "Runa",
+  "tier": 2,
+  "efeitoPosse": [
+   "Defesa +6%"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o tempo de recuperação natural diminui em 7% por 20s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "icon_item_Magic_Rune_01"
+ },
+ {
+  "id": 520020,
+  "nome": "Antidote Rune",
+  "tipo": "Runa",
+  "tier": 2,
+  "efeitoPosse": [
+   "PV +6%"
+  ],
+  "efeitoEquipado": "Quando o PV está em 50% ou menos, a resistência a veneno aumenta em 18.",
+  "desmanche": "30.000 Ouro",
+  "icone": "icon_item_Magic_Rune_02"
+ },
+ {
+  "id": 520030,
+  "nome": "Explorer's Rune",
+  "tipo": "Runa",
+  "tier": 2,
+  "efeitoPosse": [
+   "Ataque +6%"
+  ],
+  "efeitoEquipado": "A chance de saque de chefes aumenta em 5%.",
+  "desmanche": "30.000 Ouro",
+  "icone": "icon_item_Magic_Rune_03"
+ },
+ {
+  "id": 520040,
+  "nome": "Valor Rune",
+  "tipo": "Runa",
+  "tier": 2,
+  "efeitoPosse": [
+   "Precisão +7"
+  ],
+  "efeitoEquipado": "A cada 15s, o ataque PvP aumenta em 37% por 7s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "icon_item_Magic_Rune_04"
+ },
+ {
+  "id": 520050,
+  "nome": "Hunter's Rune",
+  "tipo": "Runa",
+  "tier": 2,
+  "efeitoPosse": [
+   "Evasão +7"
+  ],
+  "efeitoEquipado": "A cada 15s, o ataque PvE aumenta em 37% por 7s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "icon_item_Magic_Rune_05"
+ },
+ {
+  "id": 530010,
+  "nome": "Regeneration Rune",
+  "tipo": "Runa",
+  "tier": 3,
+  "efeitoPosse": [
+   "Ataque +12%"
+  ],
+  "efeitoEquipado": "Por 20s após o início da batalha, aumenta a Recuperação Natural em 75 e adicionalmente em 18%.",
+  "desmanche": "1.000 fragmento de inscrição raro",
+  "icone": "icon_item_Rare_Rune_01"
+ },
+ {
+  "id": 530020,
+  "nome": "Purification Rune",
+  "tipo": "Runa",
+  "tier": 3,
+  "efeitoPosse": [
+   "Defesa +12%"
+  ],
+  "efeitoEquipado": "Quando o PV está em 50% ou menos, a resistência a veneno aumenta em 12 e a resistência a dano de veneno em 37%.",
+  "desmanche": "1.000 fragmento de inscrição raro",
+  "icone": "icon_item_Rare_Rune_02"
+ },
+ {
+  "id": 530030,
+  "nome": "Harvest Rune",
+  "tipo": "Runa",
+  "tier": 3,
+  "efeitoPosse": [
+   "Acerto crítico +7"
+  ],
+  "efeitoEquipado": "Aumenta a taxa de drop de monstros normais em 5% e a de chefes em 5%.",
+  "desmanche": "1.000 fragmento de inscrição raro",
+  "icone": "icon_item_Rare_Rune_03"
+ },
+ {
+  "id": 530040,
+  "nome": "Fighting Spirit Rune",
+  "tipo": "Runa",
+  "tier": 3,
+  "efeitoPosse": [
+   "Velocidade de Ataque +4%"
+  ],
+  "efeitoEquipado": "A cada 15s, o ataque PvP aumenta em 37% e a velocidade de ataque em 10% por 7s.",
+  "desmanche": "1.000 fragmento de inscrição raro",
+  "icone": "icon_item_Rare_Rune_04"
+ },
+ {
+  "id": 530050,
+  "nome": "Beast Rune",
+  "tipo": "Runa",
+  "tier": 3,
+  "efeitoPosse": [
+   "PV +12%"
+  ],
+  "efeitoEquipado": "A cada 15s, o ataque PvE aumenta em 37% e a velocidade de ataque em 10% por 7s.",
+  "desmanche": "1.000 fragmento de inscrição raro",
+  "icone": "icon_item_Rare_Rune_05"
+ },
+ {
+  "id": 540010,
+  "nome": "Life Rune",
+  "tipo": "Runa",
+  "tier": 4,
+  "efeitoPosse": [
+   "Dano Crítico +12%",
+   "Dano de Veneno +12%"
+  ],
+  "efeitoEquipado": "Por 20s após o início da batalha, aumenta a Recuperação Natural em 83 e adicionalmente em 20%. Ao ocorrer Recuperação Natural, há 30% de chance de aumentar a Defesa em 33% por 5s. (Acumula até 5 vezes)",
+  "desmanche": "1.500 fragmento de inscrição heroico",
+  "icone": "icon_item_Heroic_Rune_01"
+ },
+ {
+  "id": 540020,
+  "nome": "Immunity Rune",
+  "tipo": "Runa",
+  "tier": 4,
+  "efeitoPosse": [
+   "Dano +5%",
+   "Dano de Fogo +12%"
+  ],
+  "efeitoEquipado": "Quando o PV cai para 50% ou menos, fica invencível por 2s. (Uma vez por batalha)",
+  "desmanche": "1.500 fragmento de inscrição heroico",
+  "icone": "icon_item_Heroic_Rune_02"
+ },
+ {
+  "id": 540030,
+  "nome": "Treasure Rune",
+  "tipo": "Runa",
+  "tier": 4,
+  "efeitoPosse": [
+   "Dano recebido -5%",
+   "Dano de Relâmpago +12%"
+  ],
+  "efeitoEquipado": "Aumenta a taxa de drop de monstros normais em 8% e a de chefes em 8%.",
+  "desmanche": "1.500 fragmento de inscrição heroico",
+  "icone": "icon_item_Heroic_Rune_03"
+ },
+ {
+  "id": 540040,
+  "nome": "Assault Rune",
+  "tipo": "Runa",
+  "tier": 4,
+  "efeitoPosse": [
+   "Resistência a Atordoamento +5",
+   "Defesa +10%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, o ataque PvP aumenta em 41%, a velocidade de ataque em 11% e o dano PvP em 20%.",
+  "desmanche": "1.500 fragmento de inscrição heroico",
+  "icone": "icon_item_Heroic_Rune_04"
+ },
+ {
+  "id": 540050,
+  "nome": "Slayer Rune",
+  "tipo": "Runa",
+  "tier": 4,
+  "efeitoPosse": [
+   "Velocidade de Movimento +3%",
+   "PV +10%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, o ataque PvE aumenta em 41%, a velocidade de ataque em 11% e o dano PvE em 20%.",
+  "desmanche": "1.500 fragmento de inscrição heroico",
+  "icone": "icon_item_Heroic_Rune_05"
+ },
+ {
+  "id": 550010,
+  "nome": "Protection Rune",
+  "tipo": "Runa",
+  "tier": 5,
+  "efeitoPosse": [
+   "Recuperação natural +9%",
+   "Precisão +18"
+  ],
+  "efeitoEquipado": "Por 20s após o início da batalha, aumenta a Recuperação Natural em 93 e adicionalmente em 23%. Ao ocorrer Recuperação Natural, há 30% de chance de aumentar a Defesa em 37% e reduzir o dano recebido em 18% por 5s. (Acumula até 5 vezes)",
+  "desmanche": "2.000 fragmento de inscrição lendário",
+  "icone": "icon_item_Legendary_Rune_01"
+ },
+ {
+  "id": 550020,
+  "nome": "Indomitable Rune",
+  "tipo": "Runa",
+  "tier": 5,
+  "efeitoPosse": [
+   "Tempo de Recarga da Habilidade -2%",
+   "Evasão +18"
+  ],
+  "efeitoEquipado": "Quando o PV está em 50% ou menos, a resistência a veneno aumenta em 31 e a resistência a dano de veneno em 62%.\nQuando o PV cai para 50% ou menos, fica invencível por 2s. (Uma vez por batalha)",
+  "desmanche": "2.000 fragmento de inscrição lendário",
+  "icone": "icon_item_Legendary_Rune_02"
+ },
+ {
+  "id": 550030,
+  "nome": "Abundance Rune",
+  "tipo": "Runa",
+  "tier": 5,
+  "efeitoPosse": [
+   "Dano +7%",
+   "Dano recebido -7%"
+  ],
+  "efeitoEquipado": "Aumenta a taxa de drop de monstros normais em 12% e a de chefes em 12%.",
+  "desmanche": "2.000 fragmento de inscrição lendário",
+  "icone": "icon_item_Legendary_Rune_03"
+ },
+ {
+  "id": 550040,
+  "nome": "Decisive Battle Rune",
+  "tipo": "Runa",
+  "tier": 5,
+  "efeitoPosse": [
+   "Velocidade de Ataque +5%",
+   "Velocidade de Movimento +5%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, o ataque PvP aumenta em 46%, a velocidade de ataque em 12%, o dano PvP em 23% e o dano crítico em 46%.",
+  "desmanche": "2.000 fragmento de inscrição lendário",
+  "icone": "icon_item_Legendary_Rune_04"
+ },
+ {
+  "id": 550050,
+  "nome": "Executioner Rune",
+  "tipo": "Runa",
+  "tier": 5,
+  "efeitoPosse": [
+   "Acerto crítico +9",
+   "Dano Crítico +18%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, o ataque PvE aumenta em 46%, a velocidade de ataque em 12%, o dano PvE em 23% e o dano crítico em 46%.",
+  "desmanche": "2.000 fragmento de inscrição lendário",
+  "icone": "icon_item_Legendary_Rune_05"
+ },
+ {
+  "id": 560010,
+  "nome": "Immortality Rune",
+  "tipo": "Runa",
+  "tier": 6,
+  "efeitoPosse": [
+   "Dano contra Chefes +8%",
+   "Ataque +13%",
+   "Resistência a relâmpago +8"
+  ],
+  "efeitoEquipado": "Por 20s após o início da batalha, aumenta a Recuperação Natural em 105 e adicionalmente em 26%. Ao ocorrer Recuperação Natural, há 30% de chance de aumentar a Defesa em 42% e reduzir o dano recebido em 21% por 5s. (Acumula até 5 vezes)\nAo ocorrer Recuperação Natural, há 10% de chance de reduzir o Ataque do alvo em 42% por 3s. (Não acumula)",
+  "desmanche": "2.500 fragmento de inscrição mítico",
+  "icone": "icon_item_Mythic_Rune_01"
+ },
+ {
+  "id": 560020,
+  "nome": "Undying Rune",
+  "tipo": "Runa",
+  "tier": 6,
+  "efeitoPosse": [
+   "Dano recebido -6%",
+   "Recuperação natural +8%",
+   "Precisão +16"
+  ],
+  "efeitoEquipado": "Quando o PV está em 50% ou menos, a resistência a veneno aumenta em 32 e a resistência a dano de veneno em 65%.\nQuando o PV cai para 50% ou menos, fica invencível por 2s. (Uma vez por batalha)\nQuando a invencibilidade termina, o dano recebido diminui em 26% por 5s.",
+  "desmanche": "2.500 fragmento de inscrição mítico",
+  "icone": "icon_item_Mythic_Rune_02"
+ },
+ {
+  "id": 560030,
+  "nome": "Golden Rune",
+  "tipo": "Runa",
+  "tier": 6,
+  "efeitoPosse": [
+   "Dano +6%",
+   "Resistência a Atordoamento +6",
+   "Resistência a veneno +8"
+  ],
+  "efeitoEquipado": "A chance de saque de monstros normais aumenta em 17% e a de chefes em 17%.",
+  "desmanche": "2.500 fragmento de inscrição mítico",
+  "icone": "icon_item_Mythic_Rune_03"
+ },
+ {
+  "id": 560040,
+  "nome": "Overlord Rune",
+  "tipo": "Runa",
+  "tier": 6,
+  "efeitoPosse": [
+   "Dano Crítico +16%",
+   "Tempo de Recarga da Habilidade -2%",
+   "Defesa +13%"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, o ataque PvP aumenta em 52%, a velocidade de ataque em 14%, o dano PvP em 26%, a taxa crítica em 26 e o dano crítico em 52%.",
+  "desmanche": "2.500 fragmento de inscrição mítico",
+  "icone": "icon_item_Mythic_Rune_04"
+ },
+ {
+  "id": 560050,
+  "nome": "Annihilation Rune",
+  "tipo": "Runa",
+  "tier": 6,
+  "efeitoPosse": [
+   "Acerto crítico +8",
+   "PV +13%",
+   "Resistência a fogo +8"
+  ],
+  "efeitoEquipado": "A cada 15s, por 7s, o ataque PvE aumenta em 52%, a velocidade de ataque em 14%, o dano PvE em 26%, a taxa crítica em 26 e o dano crítico em 52%.",
+  "desmanche": "2.500 fragmento de inscrição mítico",
+  "icone": "icon_item_Mythic_Rune_05"
+ },
+ {
+  "id": 610010,
+  "nome": "Gatinho",
+  "tipo": "Pet",
+  "tier": 1,
+  "efeitoPosse": [
+   "Ataque +4%"
+  ],
+  "efeitoEquipado": "Após o início da batalha, aumenta o ataque em 10% por 10s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "P_BabyCat"
+ },
+ {
+  "id": 610020,
+  "nome": "Tori Bebê",
+  "tipo": "Pet",
+  "tier": 1,
+  "efeitoPosse": [
+   "Defesa +4%"
+  ],
+  "efeitoEquipado": "Após derrotar um inimigo, aumenta a velocidade de movimento em 3% por 3s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "P_ChouChou"
+ },
+ {
+  "id": 610030,
+  "nome": "Passarinho",
+  "tipo": "Pet",
+  "tier": 1,
+  "efeitoPosse": [
+   "PV +4%"
+  ],
+  "efeitoEquipado": "Após o início da batalha, reduz o dano recebido em 5% por 10s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "P_Poyo02"
+ },
+ {
+  "id": 610040,
+  "nome": "Coelhinho",
+  "tipo": "Pet",
+  "tier": 1,
+  "efeitoPosse": [
+   "Velocidade de Ataque +1%"
+  ],
+  "efeitoEquipado": "A cada 10 s, reduz a defesa do inimigo em 10% por 5 s.",
+  "desmanche": "10.000 Ouro",
+  "icone": "P_Rabini"
+ },
+ {
+  "id": 610050,
+  "nome": "Baby Lesser",
+  "tipo": "Pet",
+  "tier": 1,
+  "efeitoPosse": [
+   "PV +4%"
+  ],
+  "efeitoEquipado": "A EXP de monstros normais aumenta em 25.",
+  "desmanche": "10.000 Ouro",
+  "icone": "P_Ratty02"
+ },
+ {
+  "id": 620010,
+  "nome": "Scout Bird",
+  "tipo": "Pet",
+  "tier": 2,
+  "efeitoPosse": [
+   "Dano de Relâmpago +7%"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o acerto de relâmpago aumenta em 18 por 10 s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "P_Poyo01"
+ },
+ {
+  "id": 620020,
+  "nome": "Battle Bird",
+  "tipo": "Pet",
+  "tier": 2,
+  "efeitoPosse": [
+   "Dano de Veneno +7%"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o acerto de envenenamento aumenta em 18 por 10 s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "P_Sparrow"
+ },
+ {
+  "id": 620030,
+  "nome": "Gray Wolf",
+  "tipo": "Pet",
+  "tier": 2,
+  "efeitoPosse": [
+   "Dano de Fogo +7%"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o acerto de fogo aumenta em 18 por 10 s.",
+  "desmanche": "30.000 Ouro",
+  "icone": "P_GrayWolf"
+ },
+ {
+  "id": 620040,
+  "nome": "Soldier Penguin",
+  "tipo": "Pet",
+  "tier": 2,
+  "efeitoPosse": [
+   "Ataque +6%"
+  ],
+  "efeitoEquipado": "A cada 10 s, causa 200% de dano de explosão.",
+  "desmanche": "30.000 Ouro",
+  "icone": "P_Ari02"
+ },
+ {
+  "id": 620050,
+  "nome": "Knight Rabbit",
+  "tipo": "Pet",
+  "tier": 2,
+  "efeitoPosse": [
+   "Defesa +6%"
+  ],
+  "efeitoEquipado": "A EXP de chefes aumenta em 750.",
+  "desmanche": "30.000 Ouro",
+  "icone": "P_RabiRata"
+ },
+ {
+  "id": 630010,
+  "nome": "Warrior Bird",
+  "tipo": "Pet",
+  "tier": 3,
+  "efeitoPosse": [
+   "Resistência a Choque 7"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o acerto de relâmpago aumenta em 18 e o dano de relâmpago em 37% por 10 s.",
+  "desmanche": "1.000 fragmento de essência de pet raro",
+  "icone": "P_Poyo"
+ },
+ {
+  "id": 630020,
+  "nome": "Imp",
+  "tipo": "Pet",
+  "tier": 3,
+  "efeitoPosse": [
+   "Resistência a Veneno 7"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o acerto de envenenamento aumenta em 18 e o dano de veneno em 37% por 10 s.",
+  "desmanche": "1.000 fragmento de essência de pet raro",
+  "icone": "P_DarkImp02"
+ },
+ {
+  "id": 630030,
+  "nome": "White Tiger",
+  "tipo": "Pet",
+  "tier": 3,
+  "efeitoPosse": [
+   "Resistência a Queimadura 7"
+  ],
+  "efeitoEquipado": "Após o início da batalha, o acerto de fogo aumenta em 18 e o dano de fogo em 37% por 10 s.",
+  "desmanche": "1.000 fragmento de essência de pet raro",
+  "icone": "P_Kruger"
+ },
+ {
+  "id": 630040,
+  "nome": "Battle Boar",
+  "tipo": "Pet",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano +6%"
+  ],
+  "efeitoEquipado": "A cada 10 s, causa 250% de dano de explosão e reduz a defesa do alvo em 30% por 5 s.",
+  "desmanche": "1.000 fragmento de essência de pet raro",
+  "icone": "P_BoarForch"
+ },
+ {
+  "id": 630050,
+  "nome": "Noble Cat",
+  "tipo": "Pet",
+  "tier": 3,
+  "efeitoPosse": [
+   "Dano recebido -6%"
+  ],
+  "efeitoEquipado": "Aumenta a EXP de monstros normais em 75.\nAumenta a EXP de chefes em 750.",
+  "desmanche": "1.000 fragmento de essência de pet raro",
+  "icone": "P_Panos"
+ },
+ {
+  "id": 640010,
+  "nome": "Tigris",
+  "tipo": "Pet",
+  "tier": 4,
+  "efeitoPosse": [
+   "Acerto crítico +6",
+   "Dano Crítico +12%"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de relâmpago aumenta 20 e o dano de relâmpago aumenta 41%. Ao ativar o relâmpago, o ataque aumenta 33% por 5s. (não acumulável)",
+  "desmanche": "1.500 fragmento de essência de pet heroico",
+  "icone": "P_Tagris"
+ },
+ {
+  "id": 640020,
+  "nome": "Dark Acolyte",
+  "tipo": "Pet",
+  "tier": 4,
+  "efeitoPosse": [
+   "Velocidade de Ataque +3%",
+   "Precisão +12"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de envenenamento aumenta 20 e o dano de veneno aumenta 41%. Ao ativar o veneno, a velocidade de ataque aumenta 11% por 5s. (não acumulável)",
+  "desmanche": "1.500 fragmento de essência de pet heroico",
+  "icone": "P_Karbeliever"
+ },
+ {
+  "id": 640030,
+  "nome": "Pterosaur",
+  "tipo": "Pet",
+  "tier": 4,
+  "efeitoPosse": [
+   "Velocidade de Movimento +3%",
+   "Evasão +12"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de fogo aumenta 20 e o dano de fogo aumenta 41%. Ao ativar a fogo, o acerto crítico aumenta 20 por 5s. (não acumulável)",
+  "desmanche": "1.500 fragmento de essência de pet heroico",
+  "icone": "P_LagoSya"
+ },
+ {
+  "id": 640040,
+  "nome": "Sterako",
+  "tipo": "Pet",
+  "tier": 4,
+  "efeitoPosse": [
+   "Ataque +10%",
+   "Ataque +250"
+  ],
+  "efeitoEquipado": "A cada 10s, causa 300% de dano de explosão e reduz a defesa do alvo em 33%, o ataque em 33%.",
+  "desmanche": "1.500 fragmento de essência de pet heroico",
+  "icone": "P_Bajan"
+ },
+ {
+  "id": 640050,
+  "nome": "Thief Cat",
+  "tipo": "Pet",
+  "tier": 4,
+  "efeitoPosse": [
+   "PV +10%",
+   "PV +2500"
+  ],
+  "efeitoEquipado": "Você ganha 125 EXP a mais ao derrotar monstros normais.\nVocê ganha 1250 EXP a mais ao derrotar chefes.",
+  "desmanche": "1.500 fragmento de essência de pet heroico",
+  "icone": "P_CatTheKid"
+ },
+ {
+  "id": 650010,
+  "nome": "Griffin",
+  "tipo": "Pet",
+  "tier": 5,
+  "efeitoPosse": [
+   "Dano +7%",
+   "Precisão +18"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de relâmpago aumenta 23 e o dano de relâmpago aumenta 46%. Ao ativar o relâmpago, o ataque aumenta 37% e a defesa 37% por 5s. (não acumulável)",
+  "desmanche": "2.000 fragmento de essência de pet lendário",
+  "icone": "P_Griffen"
+ },
+ {
+  "id": 650020,
+  "nome": "Jester",
+  "tipo": "Pet",
+  "tier": 5,
+  "efeitoPosse": [
+   "Acerto crítico +9",
+   "Ataque +15%"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de envenenamento aumenta 23 e o dano de veneno aumenta 46%. Ao ativar o veneno, a velocidade de ataque aumenta 12% e a velocidade de movimento 12% por 5s. (não acumulável)",
+  "desmanche": "2.000 fragmento de essência de pet lendário",
+  "icone": "P_Jestier"
+ },
+ {
+  "id": 650030,
+  "nome": "Mekantos",
+  "tipo": "Pet",
+  "tier": 5,
+  "efeitoPosse": [
+   "Velocidade de Ataque +5%",
+   "Velocidade de Movimento +5%"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de fogo aumenta 23 e o dano de fogo aumenta 46%. Ao ativar a fogo, o acerto crítico aumenta 23 e o dano crítico 46% por 5s. (não acumulável)",
+  "desmanche": "2.000 fragmento de essência de pet lendário",
+  "icone": "P_Megantes"
+ },
+ {
+  "id": 650040,
+  "nome": "Kairon",
+  "tipo": "Pet",
+  "tier": 5,
+  "efeitoPosse": [
+   "Dano contra Chefes +9%",
+   "Dano Crítico +18%"
+  ],
+  "efeitoEquipado": "A cada 10s, causa 350% de dano de explosão e reduz a defesa do alvo em 37%, o ataque em 37% e a velocidade de ataque em 18%.",
+  "desmanche": "2.000 fragmento de essência de pet lendário",
+  "icone": "P_Karon"
+ },
+ {
+  "id": 650050,
+  "nome": "Lesser King",
+  "tipo": "Pet",
+  "tier": 5,
+  "efeitoPosse": [
+   "Defesa +15%",
+   "PV +15%"
+  ],
+  "efeitoEquipado": "Você ganha 125 EXP a mais ao derrotar monstros normais, com um aumento adicional de 12%.\nVocê ganha 1250 EXP a mais ao derrotar chefes.",
+  "desmanche": "2.000 fragmento de essência de pet lendário",
+  "icone": "P_Ratty"
+ },
+ {
+  "id": 660010,
+  "nome": "Archangel Cat",
+  "tipo": "Pet",
+  "tier": 6,
+  "efeitoPosse": [
+   "Tempo de Recarga da Habilidade -2%",
+   "Dano recebido -6%",
+   "Resistência a Dano de Relâmpago +16%"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de relâmpago aumenta 26 e o dano de relâmpago aumenta 52%. Ao ativar o relâmpago, o ataque aumenta 42% e a defesa 42% por 5s. (não acumulável) Ao ativar o relâmpago, há 5% de chance de reduzir o tempo de recarga de todas as habilidades em 2%s.",
+  "desmanche": "2.500 fragmento de essência de pet mítico",
+  "icone": "P_Lenon"
+ },
+ {
+  "id": 660020,
+  "nome": "Demon See-through",
+  "tipo": "Pet",
+  "tier": 6,
+  "efeitoPosse": [
+   "Recuperação natural +8%",
+   "Evasão +16",
+   "Resistência a Dano de Fogo +16%"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de envenenamento aumenta 26 e o dano de veneno aumenta 52%. Ao ativar o veneno, a velocidade de ataque aumenta 14% e a velocidade de movimento 14% por 5s. (não acumulável) Ao ativar o veneno, há 5% de chance de reduzir o tempo de recarga de todas as habilidades em 2%s.",
+  "desmanche": "2.500 fragmento de essência de pet mítico",
+  "icone": "P_Ciana"
+ },
+ {
+  "id": 660030,
+  "nome": "Guardian of Flame",
+  "tipo": "Pet",
+  "tier": 6,
+  "efeitoPosse": [
+   "Velocidade de Ataque +4%",
+   "Precisão +16",
+   "Resistência a Dano de Veneno +16%"
+  ],
+  "efeitoEquipado": "Por 10s após o início da batalha, o acerto de fogo aumenta 26 e o dano de fogo aumenta 52%. Ao ativar a fogo, o acerto crítico aumenta 26 e o dano crítico 52% por 5s. (não acumulável) Ao ativar a fogo, há 5% de chance de reduzir o tempo de recarga de todas as habilidades em 2%s.",
+  "desmanche": "2.500 fragmento de essência de pet mítico",
+  "icone": "P_SarantMatura"
+ },
+ {
+  "id": 660040,
+  "nome": "Barbarian",
+  "tipo": "Pet",
+  "tier": 6,
+  "efeitoPosse": [
+   "Ataque +13%",
+   "Acerto crítico +8",
+   "Dano Crítico +16%"
+  ],
+  "efeitoEquipado": "A cada 10s, causa 400% de dano de explosão e reduz a defesa do alvo em 52%, o ataque em 52% e a velocidade de ataque em 26%.",
+  "desmanche": "2.500 fragmento de essência de pet mítico",
+  "icone": "P_TucanBarbarianA"
+ },
+ {
+  "id": 660050,
+  "nome": "Mermaid Queen",
+  "tipo": "Pet",
+  "tier": 6,
+  "efeitoPosse": [
+   "Defesa +13%",
+   "PV +13%",
+   "Recuperação natural +33"
+  ],
+  "efeitoEquipado": "Você ganha 130 EXP a mais ao derrotar monstros normais, com um aumento adicional de 13%.\nVocê ganha 1300 EXP a mais ao derrotar chefes, com um aumento adicional de 13%.",
+  "desmanche": "2.500 fragmento de essência de pet mítico",
+  "icone": "P_Isabella"
+ }
+]

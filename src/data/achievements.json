@@ -1,0 +1,330 @@
+[
+ {
+  "nome": "Não sou mais novato",
+  "descricao": "Alcançar o nível de usuário 10"
+ },
+ {
+  "nome": "Já estou fazendo meu nome?",
+  "descricao": "Alcançar o nível de usuário 40"
+ },
+ {
+  "nome": "Nível é habilidade",
+  "descricao": "Alcançar o nível de usuário 70"
+ },
+ {
+  "nome": "A imponência dos três dígitos",
+  "descricao": "Alcançar o nível de usuário 100"
+ },
+ {
+  "nome": "Os bolsos estão pesados",
+  "descricao": "Obter 1000000 moedas de ouro no total"
+ },
+ {
+  "nome": "Quanto mais ouro, melhor",
+  "descricao": "Obter 10000000 moedas de ouro no total"
+ },
+ {
+  "nome": "A classe dos ricos",
+  "descricao": "Obter 100000000 moedas de ouro no total"
+ },
+ {
+  "nome": "O cofre está gritando",
+  "descricao": "Obter 500000000 moedas de ouro no total"
+ },
+ {
+  "nome": "Ruínas são só um passeio",
+  "descricao": "Concluir Ruínas Antigas no Normal"
+ },
+ {
+  "nome": "Até no desespero existe um caminho",
+  "descricao": "Concluir Ruínas Antigas no Desespero"
+ },
+ {
+  "nome": "Investigação das ruínas concluída!",
+  "descricao": "Concluir Ruínas Antigas: Apocalipse 1-1"
+ },
+ {
+  "nome": "Apocalipse? Só estou passando",
+  "descricao": "Concluir Floresta Tropical: Apocalipse 2-1"
+ },
+ {
+  "nome": "Fuga da prisão!",
+  "descricao": "Concluir Prisão Subterrânea: Apocalipse 3-1"
+ },
+ {
+  "nome": "Até o castelo de gelo derreteu",
+  "descricao": "Concluir Castelo de Gelo: Apocalipse 4-1"
+ },
+ {
+  "nome": "Corrida pelas ruínas",
+  "descricao": "Concluir Ruínas Antigas: Apocalipse 1-1 em menos de 3 minutos"
+ },
+ {
+  "nome": "Speedrun na selva",
+  "descricao": "Concluir Floresta Tropical: Apocalipse 2-1 em menos de 3 minutos"
+ },
+ {
+  "nome": "Fuga rápida",
+  "descricao": "Concluir Prisão Subterrânea: Apocalipse 3-1 em menos de 3 minutos"
+ },
+ {
+  "nome": "Terminar antes de congelar",
+  "descricao": "Concluir Castelo de Gelo: Apocalipse 4-1 em menos de 3 minutos"
+ },
+ {
+  "nome": "Que tal este?",
+  "descricao": "Trocar de personagem 1 vez"
+ },
+ {
+  "nome": "Rosto novo, força de verdade",
+  "descricao": "Obter pelo menos 1 personagem Tier 4"
+ },
+ {
+  "nome": "Protagonista confirmado",
+  "descricao": "Obter pelo menos 1 personagem Tier 5"
+ },
+ {
+  "nome": "A lenda veio pessoalmente",
+  "descricao": "Obter pelo menos 1 personagem Tier 6"
+ },
+ {
+  "nome": "Um golpe de outro nível",
+  "descricao": "Aprenda uma habilidade de Nv. 35 uma vez"
+ },
+ {
+  "nome": "Habilidades também têm categoria",
+  "descricao": "Aprenda uma habilidade de Nv. 65 uma vez"
+ },
+ {
+  "nome": "Isso não é habilidade, é desastre",
+  "descricao": "Aprenda uma habilidade de Nv. 95 uma vez"
+ },
+ {
+  "nome": "Que tal voar?",
+  "descricao": "Obter pelo menos 1 asas Tier 4"
+ },
+ {
+  "nome": "O céu ficou bem mais perto",
+  "descricao": "Obter pelo menos 1 asas Tier 5"
+ },
+ {
+  "nome": "Até o céu abre caminho",
+  "descricao": "Obter pelo menos 1 asas Tier 6"
+ },
+ {
+  "nome": "Pequeno, mas poderoso",
+  "descricao": "Obter pelo menos 1 pet Tier 4"
+ },
+ {
+  "nome": "Fofura e força são proporcionais",
+  "descricao": "Obter pelo menos 1 pet Tier 5"
+ },
+ {
+  "nome": "Onde conseguiu esse pet?",
+  "descricao": "Obter pelo menos 1 pet Tier 6"
+ },
+ {
+  "nome": "A partida já é diferente",
+  "descricao": "Obter pelo menos 1 máquina mágica Tier 4"
+ },
+ {
+  "nome": "Limite de potência? Não existe",
+  "descricao": "Obter pelo menos 1 máquina mágica Tier 5"
+ },
+ {
+  "nome": "Virando o campo de batalha",
+  "descricao": "Obter pelo menos 1 máquina mágica Tier 6"
+ },
+ {
+  "nome": "Uma linha gravada no destino",
+  "descricao": "Obter pelo menos 1 runa Tier 4"
+ },
+ {
+  "nome": "A runa reconheceu meu poder",
+  "descricao": "Obter pelo menos 1 runa Tier 5"
+ },
+ {
+  "nome": "Gravando as leis do mundo",
+  "descricao": "Obter pelo menos 1 runa Tier 6"
+ },
+ {
+  "nome": "Equipamento também é habilidade",
+  "descricao": "Obter pelo menos 1 equipamento Tier 4"
+ },
+ {
+  "nome": "Luxo brilha no campo de batalha",
+  "descricao": "Obter pelo menos 1 equipamento Tier 5"
+ },
+ {
+  "nome": "Esse equipamento está balanceado?",
+  "descricao": "Obter pelo menos 1 equipamento Tier 6"
+ },
+ {
+  "nome": "Pequeno, mas de grande impacto",
+  "descricao": "Obter pelo menos 1 acessório Tier 4"
+ },
+ {
+  "nome": "Estilo e desempenho",
+  "descricao": "Obter pelo menos 1 acessório Tier 5"
+ },
+ {
+  "nome": "Colecionador de obras-primas",
+  "descricao": "Obter pelo menos 1 acessório Tier 6"
+ },
+ {
+  "nome": "Quando vi, já eram dez",
+  "descricao": "Compre itens de relíquia 10 vezes"
+ },
+ {
+  "nome": "Colecionar também é habilidade",
+  "descricao": "Compre itens de relíquia 100 vezes"
+ },
+ {
+  "nome": "Lutar só com relíquias?",
+  "descricao": "Compre itens de relíquia 200 vezes"
+ },
+ {
+  "nome": "Vamos aquecer um pouco?",
+  "descricao": "Realizar qualquer treinamento 10 vezes"
+ },
+ {
+  "nome": "100 flexões concluídas!",
+  "descricao": "Realizar qualquer treinamento 100 vezes"
+ },
+ {
+  "nome": "Mente sã em corpo são!",
+  "descricao": "Realizar qualquer treinamento 200 vezes"
+ },
+ {
+  "nome": "Mil é só aquecimento",
+  "descricao": "Derrotar 1000 monstros"
+ },
+ {
+  "nome": "Os monstros fogem primeiro",
+  "descricao": "Derrotar 10000 monstros"
+ },
+ {
+  "nome": "Já virei o predador natural",
+  "descricao": "Derrotar 100000 monstros"
+ },
+ {
+  "nome": "Os monstros vão lembrar de você",
+  "descricao": "Derrotar 1000000 monstros"
+ },
+ {
+  "nome": "Primeiro sintetize, pense depois",
+  "descricao": "Realizar 10 sínteses"
+ },
+ {
+  "nome": "Síntese tem que dar gosto",
+  "descricao": "Realizar 1000 sínteses"
+ },
+ {
+  "nome": "As mãos do mestre não param",
+  "descricao": "Realizar 5000 sínteses"
+ },
+ {
+  "nome": "Até que ficou bom, hein?",
+  "descricao": "Criar pelo menos 1 item Tier 4 por síntese"
+ },
+ {
+  "nome": "Uma obra-prima da síntese",
+  "descricao": "Criar pelo menos 1 item Tier 5 por síntese"
+ },
+ {
+  "nome": "Isso não é síntese, é milagre",
+  "descricao": "Criar pelo menos 1 item Tier 6 por síntese"
+ },
+ {
+  "nome": "Não serve? Desmonte!",
+  "descricao": "Desmontar 10 vezes"
+ },
+ {
+  "nome": "Quebrar também é técnica",
+  "descricao": "Desmontar 1000 vezes"
+ },
+ {
+  "nome": "Desmontagem completa",
+  "descricao": "Desmontar 5000 vezes"
+ },
+ {
+  "nome": "Baús foram feitos para abrir",
+  "descricao": "Abra qualquer recompensa de ranking do campo de batalha 10 vezes"
+ },
+ {
+  "nome": "Será o prêmio grande?",
+  "descricao": "Abra qualquer recompensa de ranking do campo de batalha 100 vezes"
+ },
+ {
+  "nome": "Abrir baús nunca para",
+  "descricao": "Abra qualquer recompensa de ranking do campo de batalha 1.000 vezes"
+ },
+ {
+  "nome": "A primeira vitória é sempre emocionante",
+  "descricao": "Conseguir 1 vitória na Arena"
+ },
+ {
+  "nome": "A tranquilidade de cem vitórias",
+  "descricao": "Conseguir 100 vitórias na Arena"
+ },
+ {
+  "nome": "A Arena parece minha casa",
+  "descricao": "Conseguir 1000 vitórias na Arena"
+ },
+ {
+  "nome": "Chefe Mundial, o irmão chegou",
+  "descricao": "Participar do Chefe Mundial 1 vez"
+ },
+ {
+  "nome": "Uma provinha de raid",
+  "descricao": "Participar de uma raid 1 vez"
+ },
+ {
+  "nome": "Comércio também é aventura",
+  "descricao": "Usar o mercado 1 vez"
+ },
+ {
+  "nome": "Primeiro, um aquecimento",
+  "descricao": "Participar do campo de treinamento 1 vez"
+ },
+ {
+  "nome": "Nada mal!",
+  "descricao": "Obter o rank SSS no campo de treinamento"
+ },
+ {
+  "nome": "Já está pegando o jeito!",
+  "descricao": "Obter o rank SR no campo de treinamento"
+ },
+ {
+  "nome": "O campo de treinamento parece pequeno",
+  "descricao": "Obter o rank UR no campo de treinamento"
+ },
+ {
+  "nome": "Ainda mais forte?",
+  "descricao": "Obter o rank LR no campo de treinamento"
+ },
+ {
+  "nome": "Começando de leve",
+  "descricao": "Participar do desbloqueio de habilidades 1 vez"
+ },
+ {
+  "nome": "Sabe que isso é só o começo, né?",
+  "descricao": "Obter o rank SSS no desbloqueio de habilidades"
+ },
+ {
+  "nome": "O que é SR?",
+  "descricao": "Obter o rank SR no desbloqueio de habilidades"
+ },
+ {
+  "nome": "O topo está logo ali",
+  "descricao": "Obter o rank UR no desbloqueio de habilidades"
+ },
+ {
+  "nome": "Quanto você gastou aqui?",
+  "descricao": "Obter o rank LR no desbloqueio de habilidades"
+ },
+ {
+  "nome": "Recebam o novato",
+  "descricao": "Entrar em uma aliança"
+ }
+]

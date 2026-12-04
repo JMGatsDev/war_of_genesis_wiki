@@ -1,0 +1,57 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import emblems from '../data/emblems.json';
+
+const tier = (r: { grau: number }) => `tier-${Math.min(r.grau, 6)}`;
+const pecas = emblems.pecas.map((p) => ({ ...p, grauNome: emblems.graus[p.grau - 1], pecaNome: ['Ⅰ', 'Ⅱ', 'Ⅲ', 'Ⅳ', 'Ⅴ', 'Ⅵ'][p.peca - 1] }));
+const opcoes = emblems.opcoes;
+---
+<Base title="Emblemas">
+  <h1>Emblemas</h1>
+  <p class="lead">
+    Cada emblema tem uma peça (Ⅰ a Ⅵ, que define o atributo principal), um grau (de Desgastado a Grande) e um conjunto.
+    O conjunto não muda os atributos da peça: ele só conta para o bônus de conjunto. Melhorar até +16 libera até 5 opções aleatórias
+    (uma a cada 3 níveis).
+  </p>
+
+  <section class="panel">
+    <h2>Bônus de conjunto</h2>
+    <dl class="stats">
+      {emblems.conjuntos.map((c) => (<><dt>{c.nome} ({c.pecas} peças)</dt><dd>{c.bonus.join(' · ')}</dd></>))}
+    </dl>
+  </section>
+
+  <h2>Peças</h2>
+  <DataTable
+    rows={pecas}
+    noun="peças"
+    searchKeys={['nome', 'base', 'maximo']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: tier },
+      { key: 'pecaNome', label: 'Peça' },
+      { key: 'grauNome', label: 'Grau', class: tier },
+      { key: 'base', label: '+0' },
+      { key: 'maximo', label: '+16' },
+      { key: 'chances', label: 'Chance de melhorar (+1 → +16)' },
+      { key: 'custo', label: 'Custo até +16' },
+    ]}
+    filters={[
+      { key: 'pecaNome', label: 'Peça', type: 'select' },
+      { key: 'grauNome', label: 'Grau', type: 'select' },
+    ]}
+  />
+
+  <h2>Opções aleatórias por grau</h2>
+  <p class="hint">Faixa que cada opção pode sortear, de acordo com o grau do emblema.</p>
+  <div class="table-scroll">
+    <table>
+      <thead><tr><th>Opção</th>{emblems.graus.map((g) => <th>{g}</th>)}</tr></thead>
+      <tbody>
+        {opcoes.map((o) => (
+          <tr><td>{o.opcao}</td>{emblems.graus.map((_, i) => <td>{(o as Record<string, string>)[`g${i + 1}`] ?? '-'}</td>)}</tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</Base>

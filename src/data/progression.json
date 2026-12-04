@@ -1,0 +1,1306 @@
+{
+ "levels": [
+  {
+   "level": 1,
+   "exp": 252,
+   "expAcumulada": 0,
+   "recompensa": ""
+  },
+  {
+   "level": 2,
+   "exp": 578,
+   "expAcumulada": 252,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 3,
+   "exp": 1218,
+   "expAcumulada": 830,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 4,
+   "exp": 2178,
+   "expAcumulada": 2048,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 5,
+   "exp": 3678,
+   "expAcumulada": 4226,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 6,
+   "exp": 5658,
+   "expAcumulada": 7904,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 7,
+   "exp": 8394,
+   "expAcumulada": 13562,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 8,
+   "exp": 12138,
+   "expAcumulada": 21956,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 9,
+   "exp": 17178,
+   "expAcumulada": 34094,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 10,
+   "exp": 21678,
+   "expAcumulada": 51272,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 11,
+   "exp": 36748,
+   "expAcumulada": 72950,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 12,
+   "exp": 52504,
+   "expAcumulada": 109698,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 13,
+   "exp": 68960,
+   "expAcumulada": 162202,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 14,
+   "exp": 86132,
+   "expAcumulada": 231162,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 15,
+   "exp": 104360,
+   "expAcumulada": 317294,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 16,
+   "exp": 123674,
+   "expAcumulada": 421654,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 17,
+   "exp": 144104,
+   "expAcumulada": 545328,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 18,
+   "exp": 168464,
+   "expAcumulada": 689432,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 19,
+   "exp": 197615,
+   "expAcumulada": 857896,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 20,
+   "exp": 238271,
+   "expAcumulada": 1055511,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 21,
+   "exp": 341011,
+   "expAcumulada": 1293782,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 22,
+   "exp": 490511,
+   "expAcumulada": 1634793,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 23,
+   "exp": 707838,
+   "expAcumulada": 2125304,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 24,
+   "exp": 1014975,
+   "expAcumulada": 2833142,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 25,
+   "exp": 1448325,
+   "expAcumulada": 3848117,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 26,
+   "exp": 2032115,
+   "expAcumulada": 5296442,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 27,
+   "exp": 2791491,
+   "expAcumulada": 7328557,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 28,
+   "exp": 3752518,
+   "expAcumulada": 10120048,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 29,
+   "exp": 4942177,
+   "expAcumulada": 13872566,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 30,
+   "exp": 6388369,
+   "expAcumulada": 18814743,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 31,
+   "exp": 8975804,
+   "expAcumulada": 25203112,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 32,
+   "exp": 12030940,
+   "expAcumulada": 34178916,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 33,
+   "exp": 15632473,
+   "expAcumulada": 46209856,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 34,
+   "exp": 19861637,
+   "expAcumulada": 61842329,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 35,
+   "exp": 24802205,
+   "expAcumulada": 81703966,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 36,
+   "exp": 30540486,
+   "expAcumulada": 106506171,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 37,
+   "exp": 37165328,
+   "expAcumulada": 137046657,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 38,
+   "exp": 44768117,
+   "expAcumulada": 174211985,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 39,
+   "exp": 53442777,
+   "expAcumulada": 218980102,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 40,
+   "exp": 63285771,
+   "expAcumulada": 272422879,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 41,
+   "exp": 78872993,
+   "expAcumulada": 335708650,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 42,
+   "exp": 96374889,
+   "expAcumulada": 414581643,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 43,
+   "exp": 115936252,
+   "expAcumulada": 510956532,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 44,
+   "exp": 137705329,
+   "expAcumulada": 626892784,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 45,
+   "exp": 161833825,
+   "expAcumulada": 764598113,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 46,
+   "exp": 188476899,
+   "expAcumulada": 926431938,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 47,
+   "exp": 217793167,
+   "expAcumulada": 1114908837,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 48,
+   "exp": 249944702,
+   "expAcumulada": 1332702004,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 49,
+   "exp": 285267563,
+   "expAcumulada": 1582646706,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 50,
+   "exp": 324106451,
+   "expAcumulada": 1867914269,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 51,
+   "exp": 381667156,
+   "expAcumulada": 2192020720,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 52,
+   "exp": 444921657,
+   "expAcumulada": 2573687876,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 53,
+   "exp": 514367879,
+   "expAcumulada": 3018609533,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 54,
+   "exp": 590515222,
+   "expAcumulada": 3532977412,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 55,
+   "exp": 673884561,
+   "expAcumulada": 4123492634,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 56,
+   "exp": 765008246,
+   "expAcumulada": 4797377195,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 57,
+   "exp": 864430102,
+   "expAcumulada": 5562385441,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 58,
+   "exp": 972705430,
+   "expAcumulada": 6426815543,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 59,
+   "exp": 1090681954,
+   "expAcumulada": 7399520973,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 60,
+   "exp": 1219226524,
+   "expAcumulada": 8490202927,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 61,
+   "exp": 1402318546,
+   "expAcumulada": 9709429451,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 62,
+   "exp": 1601555554,
+   "expAcumulada": 11111747997,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 63,
+   "exp": 1818143398,
+   "expAcumulada": 12713303551,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 64,
+   "exp": 2053312678,
+   "expAcumulada": 14531446949,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 65,
+   "exp": 2308318744,
+   "expAcumulada": 16584759627,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 66,
+   "exp": 2584441696,
+   "expAcumulada": 18893078371,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 67,
+   "exp": 2882986384,
+   "expAcumulada": 21477520067,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 68,
+   "exp": 3205282408,
+   "expAcumulada": 24360506451,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 69,
+   "exp": 3553485118,
+   "expAcumulada": 27565788859,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 70,
+   "exp": 3929794414,
+   "expAcumulada": 31119273977,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 71,
+   "exp": 4448803278,
+   "expAcumulada": 35049068391,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 72,
+   "exp": 5009425048,
+   "expAcumulada": 39497871669,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 73,
+   "exp": 5614631630,
+   "expAcumulada": 44507296717,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 74,
+   "exp": 6267451223,
+   "expAcumulada": 50121928347,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 75,
+   "exp": 6970968323,
+   "expAcumulada": 56389379570,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 76,
+   "exp": 7728323719,
+   "expAcumulada": 63360347893,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 77,
+   "exp": 8542714496,
+   "expAcumulada": 71088671612,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 78,
+   "exp": 9417394035,
+   "expAcumulada": 79631386108,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 79,
+   "exp": 10358436660,
+   "expAcumulada": 89048780143,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 80,
+   "exp": 11372314092,
+   "expAcumulada": 99407216803,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 81,
+   "exp": 12739286431,
+   "expAcumulada": 110779530895,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 82,
+   "exp": 14213864997,
+   "expAcumulada": 123518817326,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 83,
+   "exp": 15804594750,
+   "expAcumulada": 137732682323,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 84,
+   "exp": 17520175450,
+   "expAcumulada": 153537277073,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 85,
+   "exp": 19369461658,
+   "expAcumulada": 171057452523,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 86,
+   "exp": 21361462733,
+   "expAcumulada": 190426914181,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 87,
+   "exp": 23505342835,
+   "expAcumulada": 211788376914,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 88,
+   "exp": 25810420924,
+   "expAcumulada": 235293719749,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 89,
+   "exp": 28295087240,
+   "expAcumulada": 261104140673,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 90,
+   "exp": 30976576184,
+   "expAcumulada": 289399227913,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 91,
+   "exp": 34534008826,
+   "expAcumulada": 320375804097,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 92,
+   "exp": 38376430046,
+   "expAcumulada": 354909812923,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 93,
+   "exp": 42526111245,
+   "expAcumulada": 393286242969,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 94,
+   "exp": 47034028422,
+   "expAcumulada": 435812354214,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 95,
+   "exp": 51999625578,
+   "expAcumulada": 482846382636,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 96,
+   "exp": 57572068712,
+   "expAcumulada": 534846008214,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 97,
+   "exp": 63444511846,
+   "expAcumulada": 592418076926,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 98,
+   "exp": 69616954980,
+   "expAcumulada": 655862588772,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 99,
+   "exp": 76089398114,
+   "expAcumulada": 725479543752,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 100,
+   "exp": 82861841248,
+   "expAcumulada": 801568941866,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 101,
+   "exp": 89934284382,
+   "expAcumulada": 884430783114,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 102,
+   "exp": 97306727516,
+   "expAcumulada": 974365067496,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 103,
+   "exp": 104979170650,
+   "expAcumulada": 1071671795012,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 104,
+   "exp": 112951613784,
+   "expAcumulada": 1176650965662,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 105,
+   "exp": 121224056918,
+   "expAcumulada": 1289602579446,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 106,
+   "exp": 129796500052,
+   "expAcumulada": 1410826636364,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 107,
+   "exp": 138668943186,
+   "expAcumulada": 1540623136416,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 108,
+   "exp": 147841386320,
+   "expAcumulada": 1679292079602,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 109,
+   "exp": 157313829454,
+   "expAcumulada": 1827133465922,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 110,
+   "exp": 167086272588,
+   "expAcumulada": 1984447295376,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 111,
+   "exp": 177158715722,
+   "expAcumulada": 2151533567964,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 112,
+   "exp": 187531158856,
+   "expAcumulada": 2328692283686,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 113,
+   "exp": 198203601990,
+   "expAcumulada": 2516223442542,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 114,
+   "exp": 209176045124,
+   "expAcumulada": 2714427044532,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 115,
+   "exp": 220448488258,
+   "expAcumulada": 2923603089656,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 116,
+   "exp": 232020931392,
+   "expAcumulada": 3144051577914,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 117,
+   "exp": 243893374526,
+   "expAcumulada": 3376072509306,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 118,
+   "exp": 256065817660,
+   "expAcumulada": 3619965883832,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 119,
+   "exp": 268538260794,
+   "expAcumulada": 3876031701492,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 120,
+   "exp": 281310703928,
+   "expAcumulada": 4144569962286,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 121,
+   "exp": 294383147062,
+   "expAcumulada": 4425880666214,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 122,
+   "exp": 307755590196,
+   "expAcumulada": 4720263813276,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 123,
+   "exp": 321428033330,
+   "expAcumulada": 5028019403472,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 124,
+   "exp": 335400476464,
+   "expAcumulada": 5349447436802,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 125,
+   "exp": 349672919598,
+   "expAcumulada": 5684847913266,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 126,
+   "exp": 364245362732,
+   "expAcumulada": 6034520832864,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 127,
+   "exp": 379117805866,
+   "expAcumulada": 6398766195596,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 128,
+   "exp": 394290249000,
+   "expAcumulada": 6777884001462,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 129,
+   "exp": 409762692134,
+   "expAcumulada": 7172174250462,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 130,
+   "exp": 425535135268,
+   "expAcumulada": 7581936942596,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 131,
+   "exp": 441607578402,
+   "expAcumulada": 8007472077864,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 132,
+   "exp": 457980021536,
+   "expAcumulada": 8449079656266,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 133,
+   "exp": 474652464670,
+   "expAcumulada": 8907059677802,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 134,
+   "exp": 491624907804,
+   "expAcumulada": 9381712142472,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 135,
+   "exp": 508897350938,
+   "expAcumulada": 9873337050276,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 136,
+   "exp": 526469794072,
+   "expAcumulada": 10382234401214,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 137,
+   "exp": 544342237206,
+   "expAcumulada": 10908704195286,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 138,
+   "exp": 562514680340,
+   "expAcumulada": 11453046432492,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 139,
+   "exp": 580987123474,
+   "expAcumulada": 12015561112832,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 140,
+   "exp": 599759566608,
+   "expAcumulada": 12596548236306,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 141,
+   "exp": 618832009742,
+   "expAcumulada": 13196307802914,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 142,
+   "exp": 638204452876,
+   "expAcumulada": 13815139812656,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 143,
+   "exp": 657876896010,
+   "expAcumulada": 14453344265532,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 144,
+   "exp": 677849339144,
+   "expAcumulada": 15111221161542,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 145,
+   "exp": 698121782278,
+   "expAcumulada": 15789070500686,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 146,
+   "exp": 718694225412,
+   "expAcumulada": 16487192282964,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 147,
+   "exp": 739566668546,
+   "expAcumulada": 17205886508376,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 148,
+   "exp": 760739111680,
+   "expAcumulada": 17945453176922,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 149,
+   "exp": 782211554814,
+   "expAcumulada": 18706192288602,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 150,
+   "exp": 803983997948,
+   "expAcumulada": 19488403843416,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 151,
+   "exp": 826056441082,
+   "expAcumulada": 20292387841364,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 152,
+   "exp": 848428884216,
+   "expAcumulada": 21118444282446,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 153,
+   "exp": 871101327350,
+   "expAcumulada": 21966873166662,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 154,
+   "exp": 894073770484,
+   "expAcumulada": 22837974494012,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 155,
+   "exp": 917346213618,
+   "expAcumulada": 23732048264496,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 156,
+   "exp": 940918656752,
+   "expAcumulada": 24649394478114,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 157,
+   "exp": 964791099886,
+   "expAcumulada": 25590313134866,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 158,
+   "exp": 988963543020,
+   "expAcumulada": 26555104234752,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 159,
+   "exp": 1013435986154,
+   "expAcumulada": 27544067777772,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 160,
+   "exp": 1038208429288,
+   "expAcumulada": 28557503763926,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 161,
+   "exp": 1063280872422,
+   "expAcumulada": 29595712193214,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 162,
+   "exp": 1088653315556,
+   "expAcumulada": 30658993065636,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 163,
+   "exp": 1114325758690,
+   "expAcumulada": 31747646381192,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 164,
+   "exp": 1140298201824,
+   "expAcumulada": 32861972139882,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 165,
+   "exp": 1166570644958,
+   "expAcumulada": 34002270341706,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 166,
+   "exp": 1193143088092,
+   "expAcumulada": 35168840986664,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 167,
+   "exp": 1220015531226,
+   "expAcumulada": 36361984074756,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 168,
+   "exp": 1247187974360,
+   "expAcumulada": 37581999605982,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 169,
+   "exp": 1274660417494,
+   "expAcumulada": 38829187580342,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 170,
+   "exp": 1302432860628,
+   "expAcumulada": 40103847997836,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 171,
+   "exp": 1330505303762,
+   "expAcumulada": 41406280858464,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 172,
+   "exp": 1358877746896,
+   "expAcumulada": 42736786162226,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 173,
+   "exp": 1387550190030,
+   "expAcumulada": 44095663909122,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 174,
+   "exp": 1416522633164,
+   "expAcumulada": 45483214099152,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 175,
+   "exp": 1445795076298,
+   "expAcumulada": 46899736732316,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 176,
+   "exp": 1475367519432,
+   "expAcumulada": 48345531808614,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 177,
+   "exp": 1505239962566,
+   "expAcumulada": 49820899328046,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 178,
+   "exp": 1535412405700,
+   "expAcumulada": 51326139290612,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 179,
+   "exp": 1565884848834,
+   "expAcumulada": 52861551696312,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 180,
+   "exp": 1596657291968,
+   "expAcumulada": 54427436545146,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 181,
+   "exp": 1627729735102,
+   "expAcumulada": 56024093837114,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 182,
+   "exp": 1659102178236,
+   "expAcumulada": 57651823572216,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 183,
+   "exp": 1690774621370,
+   "expAcumulada": 59310925750452,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 184,
+   "exp": 1722747064504,
+   "expAcumulada": 61001700371822,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 185,
+   "exp": 1755019507638,
+   "expAcumulada": 62724447436326,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 186,
+   "exp": 1787591950772,
+   "expAcumulada": 64479466943964,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 187,
+   "exp": 1820464393906,
+   "expAcumulada": 66267058894736,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 188,
+   "exp": 1853636837040,
+   "expAcumulada": 68087523288642,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 189,
+   "exp": 1887109280174,
+   "expAcumulada": 69941160125682,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 190,
+   "exp": 1920881723308,
+   "expAcumulada": 71828269405856,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 191,
+   "exp": 1954954166442,
+   "expAcumulada": 73749151129164,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 192,
+   "exp": 1989326609576,
+   "expAcumulada": 75704105295606,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 193,
+   "exp": 2023999052710,
+   "expAcumulada": 77693431905182,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 194,
+   "exp": 2058971495844,
+   "expAcumulada": 79717430957892,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 195,
+   "exp": 2094243938978,
+   "expAcumulada": 81776402453736,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 196,
+   "exp": 2129816382112,
+   "expAcumulada": 83870646392714,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 197,
+   "exp": 2165688825246,
+   "expAcumulada": 86000462774826,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 198,
+   "exp": 2201861268380,
+   "expAcumulada": 88166151600072,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 199,
+   "exp": 2238333711514,
+   "expAcumulada": 90368012868452,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  },
+  {
+   "level": 200,
+   "exp": 0,
+   "expAcumulada": 92606346579966,
+   "recompensa": "Pontos de Habilidade de Cavaleiro ×1, Pontos de Habilidade de Patrulheiro ×1, Pontos de Habilidade de Mago ×1"
+  }
+ ],
+ "desbloqueios": [
+  {
+   "nome": "Treinamento",
+   "condicao": "Level 3",
+   "ordem": 100003
+  },
+  {
+   "nome": "Altar",
+   "condicao": "Level 7",
+   "ordem": 100007
+  },
+  {
+   "nome": "Aliança",
+   "condicao": "Level 11",
+   "ordem": 100011
+  },
+  {
+   "nome": "Chat",
+   "condicao": "Level 11",
+   "ordem": 100011
+  },
+  {
+   "nome": "Relíquia",
+   "condicao": "Level 12",
+   "ordem": 100012
+  },
+  {
+   "nome": "Nível de equipamento",
+   "condicao": "Level 13",
+   "ordem": 100013
+  },
+  {
+   "nome": "Síntese Automática",
+   "condicao": "Level 17",
+   "ordem": 100017
+  },
+  {
+   "nome": "Visual",
+   "condicao": "Level 20",
+   "ordem": 100020
+  },
+  {
+   "nome": "Loja de Caixas de Visual Esplêndidas",
+   "condicao": "Level 20",
+   "ordem": 100020
+  },
+  {
+   "nome": "Pet",
+   "condicao": "Limpar Normal 4-10",
+   "ordem": 311410
+  },
+  {
+   "nome": "Chefe mundial",
+   "condicao": "Limpar Normal 4-10",
+   "ordem": 311410
+  },
+  {
+   "nome": "Asas",
+   "condicao": "Limpar Normal 4-10",
+   "ordem": 311410
+  },
+  {
+   "nome": "Raid",
+   "condicao": "Limpar Normal 4-10",
+   "ordem": 311410
+  },
+  {
+   "nome": "Arena",
+   "condicao": "Limpar Difícil 4-10",
+   "ordem": 312410
+  },
+  {
+   "nome": "Runa",
+   "condicao": "Limpar Difícil 4-10",
+   "ordem": 312410
+  },
+  {
+   "nome": "Torre das Provações",
+   "condicao": "Limpar Difícil 4-10",
+   "ordem": 312410
+  },
+  {
+   "nome": "Emblema",
+   "condicao": "Limpar Difícil 4-10",
+   "ordem": 312410
+  },
+  {
+   "nome": "Desbloqueio de habilidades",
+   "condicao": "Condição 4: 10000",
+   "ordem": 410000
+  },
+  {
+   "nome": "Campo de treinamento",
+   "condicao": "Condição 4: 20000",
+   "ordem": 420000
+  },
+  {
+   "nome": "Arma de cerco",
+   "condicao": "Condição 4: 30000",
+   "ordem": 430000
+  }
+ ]
+}

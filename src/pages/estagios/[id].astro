@@ -1,0 +1,89 @@
+---
+import Base from '../../layouts/Base.astro';
+import stages from '../../data/stages.json';
+import monsters from '../../data/monsters.json';
+import pools from '../../data/droppools.json';
+
+export function getStaticPaths() {
+  return stages.map((s, i) => ({ params: { id: String(s.id) }, props: { i } }));
+}
+
+const { i } = Astro.props;
+const s = stages[i];
+const prev = stages[i - 1];
+const next = stages[i + 1];
+const nf = new Intl.NumberFormat('pt-BR');
+const byId = new Map(monsters.map((m) => [m.id, m]));
+const mobs = s.monstros.map((id) => byId.get(id)).filter((m) => m !== undefined);
+const poolOf = (id: number) => (pools as Record<string, { nome: string; itens: { nome: string; qtd: string; chance: string; chanceClasse?: string }[] }>)[id];
+
+const resumo: [string, string | number][] = [
+  ['Ouro ao limpar', nf.format(s.ouro)],
+  ['EXP ao limpar', nf.format(s.exp)],
+  ['Ouro do chefe', `+${nf.format(s.ouroChefe)}`],
+  ['EXP do chefe', `+${nf.format(s.expChefe)}`],
+  ['Abates para chamar o chefe', s.abatesChefe],
+];
+const dropSections = [
+  { titulo: 'Drops dos monstros comuns', rolls: s.drops },
+  { titulo: 'Drops do chefe', rolls: s.dropsChefe },
+];
+---
+<Base title={s.estagio}>
+  <p><a href="/estagios">← Estágios</a></p>
+  <h1>{s.estagio} · {s.local}</h1>
+  <p class="lead">{s.area} · Chefe: {s.chefe}</p>
+
+  <div class="detail-grid">
+    <section class="panel">
+      <h2>Recompensas</h2>
+      <dl class="stats">
+        {resumo.map(([k, v]) => (<><dt>{k}</dt><dd>{v}</dd></>))}
+      </dl>
+    </section>
+    <section class="panel">
+      <h2>Monstros</h2>
+      <ul class="skill-list">
+        {mobs.map((m) => (
+          <li>
+            <strong class={m.tipo === 'Chefe' ? 'tier-5' : ''}>{m.nome}</strong> <small>· {m.tipo}</small>
+            <p>ATK {nf.format(m.ataque)} · DEF {nf.format(m.defesa)} · HP {nf.format(m.hp)} · Precisão {m.precisao} · Esquiva {m.esquiva}</p>
+          </li>
+        ))}
+      </ul>
+    </section>
+  </div>
+
+  {dropSections.map(({ titulo, rolls }) => (
+    <section class="panel">
+      <h2>{titulo}</h2>
+      <p class="hint">
+        Cada rolagem é independente: primeiro testa a chance, depois sorteia um grupo (tier) e então um item dentro dele.
+        "Por rolagem" já multiplica as duas primeiras chances. Abra um grupo para ver os itens.
+      </p>
+      {rolls.map((r, n) => (
+        <>
+          <h3>Rolagem {n + 1}: {r.chance}</h3>
+          {r.pools.map((p) => {
+            const pool = poolOf(p.id);
+            return (
+              <details class="drop-pool">
+                <summary><strong>{p.nome}</strong> · no grupo {p.chance} · por rolagem {p.porRolagem}</summary>
+                <ul>
+                  {pool?.itens.map((it) => (
+                    <li>{it.nome}{it.qtd !== '1' && ` ×${it.qtd}`} · {it.chance}{it.chanceClasse && ` · ${it.chanceClasse}`}</li>
+                  ))}
+                </ul>
+              </details>
+            );
+          })}
+        </>
+      ))}
+    </section>
+  ))}
+
+  <nav class="pager" aria-label="Outros estágios">
+    {prev ? <a href={`/estagios/${prev.id}`}>← {prev.estagio}</a> : <span />}
+    {next ? <a href={`/estagios/${next.id}`}>{next.estagio} →</a> : <span />}
+  </nav>
+</Base>

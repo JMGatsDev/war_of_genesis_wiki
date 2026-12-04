@@ -1,0 +1,35 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import progression from '../data/progression.json';
+
+const nf = new Intl.NumberFormat('pt-BR');
+const rows = progression.levels.map((l) => ({ ...l, expFmt: nf.format(l.exp), accFmt: nf.format(l.expAcumulada) }));
+---
+<Base title="Progressão">
+  <h1>Progressão</h1>
+  <p class="lead">
+    EXP para subir de level e o que cada conteúdo do jogo pede para ser liberado.
+    Todo level dá 1 ponto de habilidade para cada classe.
+  </p>
+
+  <section class="panel">
+    <h2>Desbloqueio de conteúdos</h2>
+    <dl class="stats">
+      {progression.desbloqueios.map((d) => (<><dt>{d.nome}</dt><dd>{d.condicao}</dd></>))}
+    </dl>
+  </section>
+
+  <h2>EXP por level</h2>
+  <DataTable
+    rows={rows}
+    noun="levels"
+    searchKeys={['level']}
+    columns={[
+      { key: 'level', label: 'Level' },
+      { key: 'expFmt', label: 'EXP para o próximo' },
+      { key: 'accFmt', label: 'EXP total até aqui' },
+    ]}
+    filters={[]}
+  />
+</Base>

@@ -1,0 +1,44 @@
+---
+import '../styles/global.css';
+import { nav } from '../nav';
+
+const { title } = Astro.props;
+const path = Astro.url.pathname.replace(/\/$/, '') || '/';
+---
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title} · War of Genesis Wiki</title>
+  </head>
+  <body>
+    <aside class="sidebar">
+      <a href="/" class="logo">War of Genesis<span>Wiki</span></a>
+      <nav aria-label="Menu principal">
+        {nav.filter((g) => g.items.length).map((g) => (
+          <div class="nav-group">
+            <p class="nav-title">{g.group}</p>
+            {g.items.map((i) => (
+              <a href={i.href} aria-current={i.href === path ? 'page' : undefined}>{i.label}</a>
+            ))}
+          </div>
+        ))}
+      </nav>
+    </aside>
+
+    <div class="content">
+      <header class="topbar">
+        <form action="/busca" role="search">
+          <input type="search" name="q" placeholder="Buscar na wiki..." aria-label="Buscar na wiki" />
+        </form>
+      </header>
+      <main>
+        <slot />
+      </main>
+      <footer>
+        Wiki de fã, não oficial. War of Genesis: Idle Loot, nomes, dados e arte pertencem à Newnormal Soft.
+      </footer>
+    </div>
+  </body>
+</html>

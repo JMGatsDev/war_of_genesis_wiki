@@ -1,0 +1,33 @@
+---
+import Base from '../layouts/Base.astro';
+import boxes from '../data/boxes.json';
+---
+<Base title="Caixas e ovos">
+  <h1>Caixas e ovos</h1>
+  <p class="lead">
+    O que sai de cada caixa, ovo e cristal. Ao abrir, o jogo sorteia um grupo (pela chance do grupo) e depois um item dentro dele.
+    Clique na caixa para ver os grupos.
+  </p>
+  <input type="search" id="box-q" class="box-search" placeholder="Buscar caixa ou item..." aria-label="Buscar caixa ou item" />
+  {boxes.map((b) => (
+    <details class="panel box" data-search={(b.nome + ' ' + b.pools.flatMap((p) => p.itens.map((i) => i.nome)).join(' ')).toLowerCase()}>
+      <summary><strong class={`tier-${b.tier}`}>{b.nome}</strong> <small>· {b.pools.length} grupo(s)</small></summary>
+      {b.pools.map((p, n) => (
+        <div class="drop-pool">
+          <h3>Grupo {n + 1}: {p.chance}</h3>
+          <ul>{p.itens.map((i) => <li>{i.nome}{i.qtd !== '1' && ` ×${i.qtd}`} · {i.chance}</li>)}</ul>
+        </div>
+      ))}
+    </details>
+  ))}
+</Base>
+<script>
+  const q = document.getElementById('box-q') as HTMLInputElement;
+  const apply = () => {
+    const v = q.value.toLowerCase().trim();
+    document.querySelectorAll<HTMLElement>('details.box').forEach((d) => (d.hidden = !!v && !d.dataset.search!.includes(v)));
+  };
+  q.value = new URLSearchParams(location.search).get('q') ?? '';
+  q.addEventListener('input', apply);
+  apply();
+</script>

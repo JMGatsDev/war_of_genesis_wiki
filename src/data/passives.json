@@ -1,0 +1,476 @@
+[
+ {
+  "id": 11000,
+  "nome": "Força",
+  "nivelMax": 50,
+  "nivel1": "Ataque +2%",
+  "maximo": "Ataque +100%",
+  "requisito": [],
+  "custoTotal": "1.969.547.300 Ouro",
+  "icone": "passive_forceseal"
+ },
+ {
+  "id": 12000,
+  "nome": "Fortitude",
+  "nivelMax": 50,
+  "nivel1": "Defesa +2%",
+  "maximo": "Defesa +100%",
+  "requisito": [],
+  "custoTotal": "1.969.547.300 Ouro",
+  "icone": "passive_advanceddefense"
+ },
+ {
+  "id": 13000,
+  "nome": "Vitalidade",
+  "nivelMax": 50,
+  "nivel1": "PV +2%",
+  "maximo": "PV +100%",
+  "requisito": [],
+  "custoTotal": "1.969.547.300 Ouro",
+  "icone": "passive_alluringtempo"
+ },
+ {
+  "id": 14000,
+  "nome": "Rapidez",
+  "nivelMax": 25,
+  "nivel1": "Velocidade de Ataque +1%",
+  "maximo": "Velocidade de Ataque +25%",
+  "requisito": [
+   "Força nv. 3"
+  ],
+  "custoTotal": "1.785.724.100 Ouro",
+  "icone": "passive_bladeshroud"
+ },
+ {
+  "id": 15000,
+  "nome": "Corrida",
+  "nivelMax": 10,
+  "nivel1": "Velocidade de Movimento +1%",
+  "maximo": "Velocidade de Movimento +10%",
+  "requisito": [
+   "Força nv. 3"
+  ],
+  "custoTotal": "262.673.500 Ouro",
+  "icone": "passive_reckonedstep"
+ },
+ {
+  "id": 16000,
+  "nome": "Precisão",
+  "nivelMax": 50,
+  "nivel1": "Acerto crítico +1",
+  "maximo": "Acerto crítico +50",
+  "requisito": [
+   "Fortitude nv. 3"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "passive_spiritsurgeblade"
+ },
+ {
+  "id": 17000,
+  "nome": "Golpe fatal",
+  "nivelMax": 50,
+  "nivel1": "Dano Crítico +2%",
+  "maximo": "Dano Crítico +100%",
+  "requisito": [
+   "Fortitude nv. 3"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "passive_thundersurge"
+ },
+ {
+  "id": 18000,
+  "nome": "Foco",
+  "nivelMax": 50,
+  "nivel1": "Precisão +2",
+  "maximo": "Precisão +100",
+  "requisito": [
+   "Vitalidade nv. 3"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "passive_quickaim"
+ },
+ {
+  "id": 19000,
+  "nome": "Agilidade",
+  "nivelMax": 50,
+  "nivel1": "Evasão +2",
+  "maximo": "Evasão +100",
+  "requisito": [
+   "Vitalidade nv. 3"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "passive_quickness"
+ },
+ {
+  "id": 26000,
+  "nome": "Subjugação",
+  "nivelMax": 50,
+  "nivel1": "Poder de ataque PvE +2.5%",
+  "maximo": "Poder de ataque PvE +125%",
+  "requisito": [
+   "Agilidade nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_roar"
+ },
+ {
+  "id": 27000,
+  "nome": "Defesa de Expedição",
+  "nivelMax": 50,
+  "nivel1": "Defesa PvE +2.5%",
+  "maximo": "Defesa PvE +125%",
+  "requisito": [
+   "Agilidade nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_reinforcement"
+ },
+ {
+  "id": 28000,
+  "nome": "Caça a gigantes",
+  "nivelMax": 50,
+  "nivel1": "Dano contra Chefes +1.5%",
+  "maximo": "Dano contra Chefes +75%",
+  "requisito": [
+   "Precisão nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_summonsalamander"
+ },
+ {
+  "id": 29000,
+  "nome": "Amplificação",
+  "nivelMax": 50,
+  "nivel1": "Dano +1%",
+  "maximo": "Dano +50%",
+  "requisito": [
+   "Precisão nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_SkillCriticalDamage_001"
+ },
+ {
+  "id": 30000,
+  "nome": "Proteção",
+  "nivelMax": 50,
+  "nivel1": "Dano recebido -1%",
+  "maximo": "Dano recebido -50%",
+  "requisito": [
+   "Precisão nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_SkillCriticalDamageResistance_001"
+ },
+ {
+  "id": 31000,
+  "nome": "Duelo",
+  "nivelMax": 50,
+  "nivel1": "Poder de ataque PvP +2.5%",
+  "maximo": "Poder de ataque PvP +125%",
+  "requisito": [
+   "Golpe fatal nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_ComboDamage_001"
+ },
+ {
+  "id": 32000,
+  "nome": "Defesa de Combate",
+  "nivelMax": 50,
+  "nivel1": "Defesa PvP +2.5%",
+  "maximo": "Defesa PvP +125%",
+  "requisito": [
+   "Golpe fatal nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_ComboDamageResistance_001"
+ },
+ {
+  "id": 33000,
+  "nome": "Defesa Crítica",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Dano Crítico +2%",
+  "maximo": "Resistência a Dano Crítico +100%",
+  "requisito": [
+   "Golpe fatal nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_sunlight"
+ },
+ {
+  "id": 34000,
+  "nome": "Isolamento",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Dano de Relâmpago +1.5%",
+  "maximo": "Resistência a Dano de Relâmpago +75%",
+  "requisito": [
+   "Defesa de Expedição nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_ShockDamageResistance_001"
+ },
+ {
+  "id": 35000,
+  "nome": "Resistência Térmica",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Dano de Fogo +1.5%",
+  "maximo": "Resistência a Dano de Fogo +75%",
+  "requisito": [
+   "Defesa de Expedição nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_BurnDamageResistance_001"
+ },
+ {
+  "id": 36000,
+  "nome": "Antídoto",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Dano de Veneno +1.5%",
+  "maximo": "Resistência a Dano de Veneno +75%",
+  "requisito": [
+   "Defesa de Expedição nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_PoisonDamageResistance_001"
+ },
+ {
+  "id": 37000,
+  "nome": "Pele de Ferro",
+  "nivelMax": 50,
+  "nivel1": "Resistência Crítica +1",
+  "maximo": "Resistência Crítica +50",
+  "requisito": [
+   "Caça a gigantes nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "icon_stat_CriticalDamageResistance_001"
+ },
+ {
+  "id": 38000,
+  "nome": "Indomável",
+  "nivelMax": 10,
+  "nivel1": "Resistência a Atordoamento +2",
+  "maximo": "Resistência a Atordoamento +20",
+  "requisito": [
+   "Caça a gigantes nv. 5"
+  ],
+  "custoTotal": "262.673.500 Ouro",
+  "icone": "active_secondwind"
+ },
+ {
+  "id": 39000,
+  "nome": "Proteção contra Raios",
+  "nivelMax": 50,
+  "nivel1": "Resistência a relâmpago +1",
+  "maximo": "Resistência a relâmpago +50",
+  "requisito": [
+   "Amplificação nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_lightningblade"
+ },
+ {
+  "id": 40000,
+  "nome": "Resistência ao Fogo",
+  "nivelMax": 50,
+  "nivel1": "Resistência a fogo +1",
+  "maximo": "Resistência a fogo +50",
+  "requisito": [
+   "Amplificação nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_teleportestet"
+ },
+ {
+  "id": 41000,
+  "nome": "Imunidade",
+  "nivelMax": 50,
+  "nivel1": "Resistência a veneno +1",
+  "maximo": "Resistência a veneno +50",
+  "requisito": [
+   "Amplificação nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_roarofbrave"
+ },
+ {
+  "id": 42000,
+  "nome": "Aceleração de Recarga",
+  "nivelMax": 20,
+  "nivel1": "Tempo de Recarga da Habilidade -0.5%",
+  "maximo": "Tempo de Recarga da Habilidade -10%",
+  "requisito": [
+   "Pele de Ferro nv. 5"
+  ],
+  "custoTotal": "3.452.202.000 Ouro",
+  "icone": "active_teleportreturn"
+ },
+ {
+  "id": 43000,
+  "nome": "Perfuração",
+  "nivelMax": 50,
+  "nivel1": "Ignorar bloqueio 2",
+  "maximo": "Ignorar bloqueio 100",
+  "requisito": [
+   "Pele de Ferro nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_Strike"
+ },
+ {
+  "id": 63000,
+  "nome": "Defesa contra Choque",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Choque 1",
+  "maximo": "Resistência a Choque 50",
+  "requisito": [
+   "Proteção contra Raios nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_silverslash"
+ },
+ {
+  "id": 64000,
+  "nome": "Defesa contra Queimadura",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Queimadura 1",
+  "maximo": "Resistência a Queimadura 50",
+  "requisito": [
+   "Resistência ao Fogo nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_sunfissureslash_03"
+ },
+ {
+  "id": 65000,
+  "nome": "Defesa contra Veneno",
+  "nivelMax": 50,
+  "nivel1": "Resistência a Veneno 1",
+  "maximo": "Resistência a Veneno 50",
+  "requisito": [
+   "Imunidade nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_spray_poison"
+ },
+ {
+  "id": 44000,
+  "nome": "Regeneração",
+  "nivelMax": 50,
+  "nivel1": "Recuperação natural +1%",
+  "maximo": "Recuperação natural +50%",
+  "requisito": [
+   "Pele de Ferro nv. 5"
+  ],
+  "custoTotal": "1.969.548.300 Ouro",
+  "icone": "active_widecure"
+ },
+ {
+  "id": 49000,
+  "nome": "Expansão de Inventário",
+  "nivelMax": 100,
+  "nivel1": "Espaços de Inventário +1",
+  "maximo": "Espaços de Inventário +100",
+  "requisito": [
+   "Força nv. 2"
+  ],
+  "custoTotal": "16.018.933.800 Ouro",
+  "icone": "passive_informationsecurity"
+ },
+ {
+  "id": 50000,
+  "nome": "Expansão de Armazém",
+  "nivelMax": 4,
+  "nivel1": "Páginas de Armazém +1",
+  "maximo": "Páginas de Armazém +4",
+  "requisito": [
+   "Rapidez nv. 2"
+  ],
+  "custoTotal": "49.100.000 Ouro",
+  "icone": "passive_maintenance"
+ },
+ {
+  "id": 54000,
+  "nome": "Expansão do Cofre",
+  "nivelMax": 50,
+  "nivel1": "Aumento do Limite de Armazenamento de Ouro +20000000",
+  "maximo": "Aumento do Limite de Armazenamento de Ouro +1000000000",
+  "requisito": [
+   "Foco nv. 3"
+  ],
+  "custoTotal": "5.019.643.200 Ouro",
+  "icone": "passive_illgottengains"
+ },
+ {
+  "id": 57000,
+  "nome": "Redução do Tempo de Caça",
+  "nivelMax": 10,
+  "nivel1": "Abates Necessários para Invocar Chefe -1",
+  "maximo": "Abates Necessários para Invocar Chefe -10",
+  "requisito": [
+   "Expansão do Cofre nv. 3"
+  ],
+  "custoTotal": "1.356.828.500 Ouro",
+  "icone": "passive_curseofabyss"
+ },
+ {
+  "id": 58000,
+  "nome": "Reciclagem de Equipamento",
+  "nivelMax": 20,
+  "nivel1": "Moeda de desmontagem de equipamento +1%",
+  "maximo": "Moeda de desmontagem de equipamento +20%",
+  "requisito": [
+   "Foco nv. 3"
+  ],
+  "custoTotal": "1.706.722.500 Ouro",
+  "icone": "passive_wintersword"
+ },
+ {
+  "id": 59000,
+  "nome": "Reciclagem de Acessórios",
+  "nivelMax": 20,
+  "nivel1": "Moeda de desmontagem de acessórios +1%",
+  "maximo": "Moeda de desmontagem de acessórios +20%",
+  "requisito": [
+   "Foco nv. 3"
+  ],
+  "custoTotal": "1.706.722.500 Ouro",
+  "icone": "passive_windpetal"
+ },
+ {
+  "id": 60000,
+  "nome": "Reciclagem de Asas",
+  "nivelMax": 20,
+  "nivel1": "Moeda de desmontagem de asas +1%",
+  "maximo": "Moeda de desmontagem de asas +20%",
+  "requisito": [
+   "Foco nv. 3"
+  ],
+  "custoTotal": "1.706.722.500 Ouro",
+  "icone": "Pet_ChirpyWings"
+ },
+ {
+  "id": 61000,
+  "nome": "Reciclagem de Runas",
+  "nivelMax": 20,
+  "nivel1": "Moeda de desmontagem de runas +1%",
+  "maximo": "Moeda de desmontagem de runas +20%",
+  "requisito": [
+   "Foco nv. 3"
+  ],
+  "custoTotal": "1.706.722.500 Ouro",
+  "icone": "passive_void_overload"
+ },
+ {
+  "id": 62000,
+  "nome": "Reciclagem de Bilhetes de Invocação de Pet",
+  "nivelMax": 20,
+  "nivel1": "Moeda de desmontagem de pets +1%",
+  "maximo": "Moeda de desmontagem de pets +20%",
+  "requisito": [
+   "Foco nv. 3"
+  ],
+  "custoTotal": "1.706.722.500 Ouro",
+  "icone": "Per_ImpTrick"
+ }
+]

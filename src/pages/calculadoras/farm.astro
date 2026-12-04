@@ -1,0 +1,119 @@
+---
+import Base from '../../layouts/Base.astro';
+import stages from '../../data/stages.json';
+import pools from '../../data/droppools.json';
+import { pct } from '../../calc';
+import { classes } from '../../content.config';
+
+type Rolls = { pools: { id: number; porRolagem: string }[] }[];
+const rolls = (r: Rolls) => r.map((x) => x.pools.map((p) => [p.id, pct(p.porRolagem)]));
+// Só o necessário vai para o navegador (stages.json inteiro tem ~4 MB).
+const data = {
+  pools,
+  stages: stages.map((s) => ({
+    id: s.id, nome: s.estagio, abates: s.abatesChefe, ouro: s.ouro + s.ouroChefe, exp: s.exp + s.expChefe,
+    normal: rolls(s.drops), chefe: rolls(s.dropsChefe),
+  })),
+};
+const items = [...new Set(Object.values(pools).flatMap((p) => p.itens.map((i) => i.nome)))].sort((a, b) => a.localeCompare(b, 'pt-BR'));
+---
+<Base title="Calculadora de farm">
+  <p><a href="/calculadoras">← Calculadoras</a></p>
+  <h1>Calculadora de farm</h1>
+  <p class="lead">
+    Chance de um item cair num estágio e quanto tempo leva, em média, para conseguir.
+    Uma <strong>volta</strong> é limpar o estágio uma vez: os abates até o chefe aparecer e o chefe.
+  </p>
+
+  <form id="calc" class="filters level-picker calc-form" data-calc={JSON.stringify(data)}>
+    <label>Item
+      <input name="item" list="items" value="Elmo gasto" autocomplete="off" />
+      <datalist id="items">{items.map((n) => <option value={n} />)}</datalist>
+    </label>
+    <label>Sua classe
+      <select name="classe">{classes.map((c) => <option>{c}</option>)}</select>
+    </label>
+    <label>Estágio
+      <select name="estagio">{stages.map((s) => <option value={s.id}>{s.estagio} · {s.local}</option>)}</select>
+    </label>
+    <label>Minutos por volta <input name="minutos" type="number" min="0" step="0.1" value="1" /></label>
+    <label>Horas de farm <input name="horas" type="number" min="0" step="0.5" value="1" /></label>
+  </form>
+
+  <div class="detail-grid">
+    <section class="panel" aria-live="polite">
+      <h2>Neste estágio</h2>
+      <dl class="stats" id="out"></dl>
+      <p class="hint">
+        Usa as chances da página do estágio: chance da rolagem × chance do grupo × chance do item (a da sua classe, quando o item tem uma).
+        Não conta o intervalo de drop de 5 s do estágio: se você mata mais rápido que isso, o resultado real pode ser menor.
+      </p>
+    </section>
+    <section class="panel">
+      <h2>Onde o item mais cai</h2>
+      <p class="hint">Média por volta. Estágios mais difíceis costumam levar mais tempo por volta.</p>
+      <ol id="best" class="skill-list"></ol>
+    </section>
+  </div>
+</Base>
+
+<script>
+  import { atLeastOne, perKill, type Pools, type Roll } from '../../calc';
+
+  type Stage = { id: number; nome: string; abates: number; ouro: number; exp: number; normal: Roll[]; chefe: Roll[] };
+  const form = document.querySelector<HTMLFormElement>('#calc')!;
+  const out = document.querySelector('#out')!;
+  const best = document.querySelector('#best')!;
+  const { pools, stages } = JSON.parse(form.dataset.calc!) as { pools: Pools; stages: Stage[] };
+  const nf = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 });
+  const sig = new Intl.NumberFormat('pt-BR', { maximumSignificantDigits: 3 });
+  const pf = (p: number) => `${(p * 100).toLocaleString('pt-BR', { maximumSignificantDigits: 4 })}%`;
+  const val = (n: string) => (form.elements.namedItem(n) as HTMLInputElement).value;
+  const tempo = (min: number) => {
+    if (!isFinite(min)) return '-';
+    const d = Math.floor(min / 1440), h = Math.floor((min % 1440) / 60), m = Math.round(min % 60);
+    return [d && `${d} d`, h && `${h} h`, `${m} min`].filter(Boolean).join(' ');
+  };
+  const perVolta = (s: Stage, item: string, classe: string) => {
+    const n = perKill(pools, s.normal, item, classe);
+    const c = perKill(pools, s.chefe, item, classe);
+    return { n, c, media: s.abates * n.media + c.media, chance: 1 - (1 - n.chance) ** s.abates * (1 - c.chance) };
+  };
+  const pair = (k: string, v: string) => {
+    const dt = document.createElement('dt'); dt.textContent = k;
+    const dd = document.createElement('dd'); dd.textContent = v;
+    return [dt, dd];
+  };
+
+  function update() {
+    const item = val('item').trim();
+    const classe = val('classe');
+    const s = stages.find((x) => x.id === Number(val('estagio')))!;
+    const min = Number(val('minutos')) || 0;
+    const voltasH = min > 0 ? (Number(val('horas')) * 60) / min : 0;
+    const v = perVolta(s, item, classe);
+    const rows: [string, string][] = v.media === 0
+      ? [['Este item não cai neste estágio', '-']]
+      : [
+          ['Chance por abate comum', pf(v.n.chance)],
+          ['Chance por chefe', pf(v.c.chance)],
+          ['Chance em uma volta', pf(v.chance)],
+          ['Média por volta', sig.format(v.media)],
+          ['Voltas em média para 1', nf.format(1 / v.media)],
+          ['Tempo médio para 1', min > 0 ? tempo(min / v.media) : 'informe os minutos'],
+          [`Chance de pelo menos 1 em ${val('horas')} h`, min > 0 ? pf(atLeastOne(v.chance, voltasH)) : '-'],
+        ];
+    if (min > 0) rows.push(['Ouro por hora', nf.format((s.ouro * 60) / min)], ['EXP por hora', nf.format((s.exp * 60) / min)]);
+    out.replaceChildren(...rows.flatMap(([k, x]) => pair(k, x)));
+
+    const top = stages.map((x) => ({ x, m: perVolta(x, item, classe).media })).filter((t) => t.m > 0).sort((a, b) => b.m - a.m).slice(0, 8);
+    best.replaceChildren(...(top.length ? top.map(({ x, m }) => {
+      const li = document.createElement('li');
+      const a = document.createElement('a'); a.href = `/estagios/${x.id}`; a.textContent = x.nome;
+      li.append(a, ` · ${sig.format(m)} por volta${m < 1 ? ` · 1 a cada ${nf.format(1 / m)} voltas` : ""}`);
+      return li;
+    }) : [Object.assign(document.createElement('li'), { textContent: 'Nenhum estágio dropa esse item (confira o nome).' })]));
+  }
+  form.addEventListener('input', update);
+  update();
+</script>

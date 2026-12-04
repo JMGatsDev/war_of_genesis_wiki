@@ -1,0 +1,46 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import monsters from '../data/monsters.json';
+
+const nf = new Intl.NumberFormat('pt-BR');
+const rows = monsters.map((m) => ({
+  ...m,
+  ataqueFmt: nf.format(m.ataque),
+  defesaFmt: nf.format(m.defesa),
+  hpFmt: nf.format(m.hp),
+}));
+const boss = (r: { tipo: string }) => (r.tipo === 'Normal' ? '' : 'tier-5');
+---
+<Base title="Monstros">
+  <h1>Monstros</h1>
+  <p class="lead">
+    Atributos de cada monstro por estágio (dificuldade, área e número do estágio, ex.: Normal 1-1).
+    Monstros fora dos estágios (chefe mundial, raid, senhores elementais) aparecem por nível.
+    Monstros comuns não têm nome no jogo: mostramos o nome do modelo.
+  </p>
+  <DataTable
+    rows={rows}
+    noun="monstros"
+    searchKeys={['nome', 'estagio', 'local']}
+    columns={[
+      { key: 'nome', label: 'Nome', class: boss },
+      { key: 'tipo', label: 'Tipo' },
+      { key: 'estagio', label: 'Estágio' },
+      { key: 'local', label: 'Local' },
+      { key: 'ataqueFmt', label: 'Ataque' },
+      { key: 'defesaFmt', label: 'Defesa' },
+      { key: 'hpFmt', label: 'HP' },
+      { key: 'precisao', label: 'Precisão' },
+      { key: 'esquiva', label: 'Esquiva' },
+      { key: 'critico', label: 'Crítico' },
+      { key: 'danoCritico', label: 'Dano crít.' },
+      { key: 'resistencias', label: 'Resistências e extras' },
+    ]}
+    filters={[
+      { key: 'tipo', label: 'Tipo', type: 'select' },
+      { key: 'dificuldade', label: 'Dificuldade', type: 'select' },
+      { key: 'area', label: 'Área', type: 'select' },
+    ]}
+  />
+</Base>

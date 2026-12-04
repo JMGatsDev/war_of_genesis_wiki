@@ -1,0 +1,72 @@
+---
+import Base from '../layouts/Base.astro';
+import equips from '../data/equip.json';
+import heroes from '../data/heroes.json';
+import skills from '../data/skills.json';
+import passives from '../data/passives.json';
+import items from '../data/items.json';
+import companions from '../data/companions.json';
+import monsters from '../data/monsters.json';
+import stages from '../data/stages.json';
+import relics from '../data/relics.json';
+import machina from '../data/machina.json';
+import emblems from '../data/emblems.json';
+import boxes from '../data/boxes.json';
+import achievements from '../data/achievements.json';
+
+// Índice da busca geral: um resultado por nome em cada seção. Seção nova: acrescentar aqui.
+const index = [
+  ...skills.map((s) => ({ nome: s.nome, secao: `Skill · ${s.classe}`, href: `/skills?q=${encodeURIComponent(s.nome)}` })),
+  ...items.map((i) => ({ nome: i.nome, secao: `Item · ${i.categoria}`, href: `/itens?q=${encodeURIComponent(i.nome)}` })),
+  ...companions.map((c) => ({ nome: c.nome, secao: c.tipo, href: `/companheiros?q=${encodeURIComponent(c.nome)}` })),
+  ...[...new Map(monsters.filter((m) => m.tipo !== 'Normal').map((m) => [m.nome, m])).values()].map((m) => ({ nome: m.nome, secao: m.tipo, href: `/monstros?q=${encodeURIComponent(m.nome)}` })),
+  ...stages.map((s) => ({ nome: `${s.estagio} · ${s.local}`, secao: "Estágio", href: `/estagios/${s.id}` })),
+  ...relics.map((r) => ({ nome: r.nome, secao: 'Relíquia', href: `/reliquias?q=${encodeURIComponent(r.nome)}` })),
+  ...machina.map((m) => ({ nome: m.nome, secao: 'Machina', href: `/machina?q=${encodeURIComponent(m.nome)}` })),
+  ...emblems.conjuntos.map((c) => ({ nome: c.nome, secao: 'Emblema', href: '/emblemas' })),
+  ...emblems.pecas.map((p) => ({ nome: p.nome, secao: 'Emblema', href: `/emblemas?q=${encodeURIComponent(p.nome)}` })),
+  ...boxes.map((b) => ({ nome: b.nome, secao: 'Caixa', href: `/caixas?q=${encodeURIComponent(b.nome)}` })),
+  ...achievements.map((a) => ({ nome: a.nome, secao: 'Conquista', href: `/conquistas?q=${encodeURIComponent(a.nome)}` })),
+  ...passives.map((p) => ({ nome: p.nome, secao: 'Passivas', href: `/passivas?q=${encodeURIComponent(p.nome)}` })),
+  ...heroes.map((h) => ({ nome: h.nome, secao: 'Personagens', href: `/personagens/${h.id}` })),
+  ...[...new Set(equips.map((e) => e.nome))].map((nome) => ({
+    nome,
+    secao: 'Equipamentos',
+    href: `/equipamentos?q=${encodeURIComponent(nome)}`,
+  })),
+];
+---
+<Base title="Busca">
+  <h1>Busca</h1>
+  <div class="filters">
+    <input type="search" id="q" placeholder="Digite um nome..." aria-label="Buscar na wiki" />
+  </div>
+  <p class="count" id="count" aria-live="polite"></p>
+  <ul id="results">
+    {index.map((r) => (
+      <li data-nome={r.nome.toLowerCase()} hidden>
+        <a href={r.href}>{r.nome}</a> <small>· {r.secao}</small>
+      </li>
+    ))}
+  </ul>
+</Base>
+
+<script>
+  const input = document.getElementById('q') as HTMLInputElement;
+  const items = [...document.querySelectorAll<HTMLLIElement>('#results li')];
+  const count = document.getElementById('count')!;
+  input.value = new URLSearchParams(location.search).get('q') ?? '';
+
+  const apply = () => {
+    const q = input.value.toLowerCase().trim();
+    let shown = 0;
+    for (const li of items) {
+      li.hidden = !q || !li.dataset.nome!.includes(q);
+      if (!li.hidden) shown++;
+    }
+    count.textContent = q ? `${shown} resultado(s)` : 'Digite para buscar.';
+  };
+  input.addEventListener('input', apply);
+  apply();
+  input.focus();
+</script>

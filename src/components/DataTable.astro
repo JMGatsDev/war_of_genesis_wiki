@@ -1,0 +1,120 @@
+---
+import Icon from './Icon.astro';
+// Tabela genérica com busca e filtros. Cada página de seção só diz: dados, colunas e filtros.
+// A tabela inteira vai no HTML; o script só esconde linhas (bom até alguns milhares de linhas).
+type Row = Record<string, any>;
+
+export interface Column {
+  key: string;
+  label: string;
+  /** classe CSS da célula, ex.: cor por tier */
+  class?: (row: Row) => string;
+  /** transforma a célula em link, ex.: página do personagem */
+  href?: (row: Row) => string;
+  /** nome do ícone do jogo mostrado antes do texto (public/icons) */
+  icon?: (row: Row) => string | undefined;
+}
+
+export interface Filter {
+  key: string;
+  label: string;
+  /** 'select' = igual ao valor escolhido; 'max' = campo numérico <= valor digitado */
+  type: 'select' | 'max';
+  /** valor que sempre passa no filtro, ex.: classe "Todas" */
+  alwaysMatch?: string;
+  /** rótulo de cada opção (padrão: o próprio valor) */
+  optionLabel?: (value: any) => string;
+}
+
+interface Props {
+  rows: Row[];
+  columns: Column[];
+  filters?: Filter[];
+  /** campos usados na busca de texto */
+  searchKeys: string[];
+  /** nome no plural para o contador, ex.: "equipamentos" */
+  noun: string;
+}
+
+const { rows, columns, filters = [], searchKeys, noun } = Astro.props;
+
+const text = (v: any) => (Array.isArray(v) ? v.join(' ') : String(v ?? ''));
+const options = (f: Filter) =>
+  [...new Set(rows.map((r) => r[f.key]))]
+    .filter((v) => v !== f.alwaysMatch)
+    .sort((a, b) => (typeof a === 'number' ? a - b : 0));
+---
+<div class="datatable" data-noun={noun}>
+  <div class="filters">
+    <input type="search" data-search placeholder="Buscar..." aria-label="Buscar" />
+    {filters.map((f) =>
+      f.type === 'select' ? (
+        <select data-filter={f.key} data-always={f.alwaysMatch} aria-label={f.label}>
+          <option value="">{f.label}: todos</option>
+          {options(f).map((v) => <option value={v}>{f.optionLabel ? f.optionLabel(v) : v}</option>)}
+        </select>
+      ) : (
+        <input type="number" min="0" data-filter={f.key} data-max placeholder={f.label} aria-label={f.label} class="num" />
+      )
+    )}
+  </div>
+
+  <p class="count" data-count aria-live="polite"></p>
+
+  <div class="table-scroll">
+    <table>
+      <thead>
+        <tr>{columns.map((c) => <th scope="col">{c.label}</th>)}</tr>
+      </thead>
+      <tbody>
+        {rows.map((r) => (
+          <tr
+            data-search={searchKeys.map((k) => text(r[k])).join(' ').toLowerCase()}
+            {...Object.fromEntries(filters.map((f) => [`data-f-${f.key}`, r[f.key]]))}
+          >
+            {columns.map((c) => {
+              const v = r[c.key];
+              const text = Array.isArray(v) ? <ul>{v.map((x) => <li>{x}</li>)}</ul> : v;
+              const content = c.icon ? <span class="with-icon"><Icon name={c.icon(r)} size={28} />{text}</span> : text;
+              return <td class={c.class?.(r)}>{c.href ? <a href={c.href(r)} class="cell-link">{content}</a> : content}</td>;
+            })}
+          </tr>
+        ))}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+<script>
+  for (const root of document.querySelectorAll<HTMLElement>('.datatable')) {
+    const rows = [...root.querySelectorAll<HTMLTableRowElement>('tbody tr')];
+    const search = root.querySelector<HTMLInputElement>('[data-search]')!;
+    const filters = [...root.querySelectorAll<HTMLInputElement | HTMLSelectElement>('[data-filter]')];
+    const count = root.querySelector('[data-count]')!;
+    const noun = root.dataset.noun;
+
+    // ?q= na URL preenche a busca (vem da busca do cabeçalho)
+    search.value = new URLSearchParams(location.search).get('q') ?? '';
+
+    const apply = () => {
+      const q = search.value.toLowerCase().trim();
+      const active = filters.filter((f) => f.value !== '');
+      let shown = 0;
+      for (const r of rows) {
+        const ok =
+          (!q || r.dataset.search!.includes(q)) &&
+          active.every((f) => {
+            const v = r.getAttribute(`data-f-${f.dataset.filter}`);
+            if ('max' in f.dataset) return Number(v) <= Number(f.value);
+            return v === f.value || (f.dataset.always !== undefined && v === f.dataset.always);
+          });
+        r.hidden = !ok;
+        if (ok) shown++;
+      }
+      count.textContent = `${shown} de ${rows.length} ${noun}`;
+    };
+
+    [search, ...filters].forEach((el) => el.addEventListener('input', apply));
+    apply();
+  }
+</script>

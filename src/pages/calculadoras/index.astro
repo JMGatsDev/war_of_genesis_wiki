@@ -1,0 +1,21 @@
+---
+import Base from '../../layouts/Base.astro';
+
+const calcs = [
+  { href: '/calculadoras/level', label: 'Level', description: 'EXP que falta, voltas e tempo para chegar a um level farmando um estágio.' },
+  { href: '/calculadoras/farm', label: 'Farm', description: 'Chance de um item cair, tempo médio para conseguir e onde ele mais cai.' },
+  { href: '/calculadoras/skills', label: 'Pontos de skill', description: 'Total de pontos com pré-requisitos, level mínimo e trecho pronto para uma build.' },
+];
+---
+<Base title="Calculadoras">
+  <h1>Calculadoras</h1>
+  <p class="lead">
+    Contas feitas só com os dados do jogo (EXP, chances de drop, pré-requisitos). O tempo depende de você:
+    meça no jogo quanto leva uma volta no estágio. Dano e poder de combate ficam de fora porque a fórmula não está nos dados.
+  </p>
+  <div class="cards">
+    {calcs.map((c) => (
+      <a class="card" href={c.href}><span>{c.label}</span><p>{c.description}</p></a>
+    ))}
+  </div>
+</Base>

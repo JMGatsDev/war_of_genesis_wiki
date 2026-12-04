@@ -1,0 +1,2102 @@
+[
+ {
+  "id": 8101010,
+  "nome": "Moon Cleave",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 1,
+  "recarga": "20s",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Causa 250% de dano.",
+  "nivelMax": "Causa 700% de dano.",
+  "icone": "active_beheadmoon_07"
+ },
+ {
+  "id": 8102010,
+  "nome": "Formation Flame",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 5,
+  "recarga": "26s",
+  "niveis": 10,
+  "requisito": [
+   "Moon Cleave"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Moon Cleave",
+    "nivel": 1
+   }
+  ],
+  "nivel1": "Causa 190% de dano e reduz o ataque do alvo em 6% e a velocidade de ataque em 3% por 10s.",
+  "nivelMax": "Causa 550% de dano e reduz o ataque do alvo em 60% e a velocidade de ataque em 30% por 10s.",
+  "icone": "active_allyprotection"
+ },
+ {
+  "id": 8103010,
+  "nome": "Divine Spear",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 25,
+  "recarga": "24s",
+  "niveis": 10,
+  "requisito": [
+   "Formation Flame"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Formation Flame",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 210% de dano e reduz o acerto crítico do alvo em 3 e o dano crítico em 7% por 10s.",
+  "nivelMax": "Causa 600% de dano e reduz o acerto crítico do alvo em 37 e o dano crítico em 75% por 10s.",
+  "icone": "active_godkillingspear"
+ },
+ {
+  "id": 8104010,
+  "nome": "Moon Slash",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 35,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [
+   "Divine Spear"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Divine Spear",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Causa 270% de dano e atordoa o alvo por 1s (100).",
+  "nivelMax": "Causa 750% de dano e atordoa o alvo por 2.8s (100).",
+  "icone": "active_beheadmoon_11"
+ },
+ {
+  "id": 8105010,
+  "nome": "Shield Charge",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 55,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [
+   "Moon Slash"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Moon Slash",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Causa 250% de dano e reduz o dano recebido em 6% por 10s.",
+  "nivelMax": "Causa 700% de dano e reduz o dano recebido em 60% por 10s.",
+  "icone": "active_bulwarkassault"
+ },
+ {
+  "id": 8106010,
+  "nome": "Earth Smash",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 75,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Shield Charge"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Shield Charge",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Causa 280% de dano em uma área ampla e reduz a defesa do alvo em 12%.",
+  "nivelMax": "Causa 800% de dano em uma área ampla e reduz a defesa do alvo em 120%.",
+  "icone": "active_abydoscircle"
+ },
+ {
+  "id": 8107010,
+  "nome": "Boiling Blood",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 85,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Earth Smash"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Earth Smash",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Consome 10% de HP e aumenta o ataque em 8% por 10s.",
+  "nivelMax": "Consome 1% de HP e aumenta o ataque em 80% por 10s.",
+  "icone": "active_boilingblood"
+ },
+ {
+  "id": 8108010,
+  "nome": "High-Speed Flurry",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 1,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Causa 220% de dano e aumenta a defesa em 12% por 10s.",
+  "nivelMax": "Causa 630% de dano e aumenta a defesa em 120% por 10s.",
+  "icone": "active_prolongedpainslash_02"
+ },
+ {
+  "id": 8109010,
+  "nome": "Barricade",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 15,
+  "recarga": "24s",
+  "niveis": 10,
+  "requisito": [
+   "High-Speed Flurry"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "High-Speed Flurry",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Causa 210% de dano e aumenta o bloqueio em 12 por 10s.",
+  "nivelMax": "Causa 600% de dano e aumenta o bloqueio em 120 por 10s.",
+  "icone": "active_thornsbarricade"
+ },
+ {
+  "id": 8110010,
+  "nome": "Godslayer Spear",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 35,
+  "recarga": "22s",
+  "niveis": 10,
+  "requisito": [
+   "Barricade"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Barricade",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 230% de dano e aumenta o acerto de relâmpago em 3 e o dano de relâmpago em 7% por 10s.",
+  "nivelMax": "Causa 650% de dano e aumenta o acerto de relâmpago em 37 e o dano de relâmpago em 75% por 10s.",
+  "icone": "active_godkillingspear_02"
+ },
+ {
+  "id": 8111010,
+  "nome": "Titan's Fist",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 45,
+  "recarga": "20s",
+  "niveis": 10,
+  "requisito": [
+   "Godslayer Spear"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Godslayer Spear",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Causa 220% de dano e aumenta o dano causado a chefes em 7% por 10s.",
+  "nivelMax": "Causa 630% de dano e aumenta o dano causado a chefes em 75% por 10s.",
+  "icone": "active_groundbreaking"
+ },
+ {
+  "id": 8112010,
+  "nome": "Time Reversal",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 65,
+  "recarga": "28s",
+  "niveis": 10,
+  "requisito": [
+   "Titan's Fist"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Titan's Fist",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 180% de dano e reduz o tempo de recarga de todas as suas habilidades em 1%s.",
+  "nivelMax": "Causa 500% de dano e reduz o tempo de recarga de todas as suas habilidades em 2%s.",
+  "icone": "active_awakening"
+ },
+ {
+  "id": 8113010,
+  "nome": "Vanguard",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 75,
+  "recarga": "32s",
+  "niveis": 10,
+  "requisito": [
+   "Time Reversal"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Time Reversal",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Causa 270% de dano e cria um escudo equivalente a ? do seu HP máx. por 3s.",
+  "nivelMax": "Causa 750% de dano e cria um escudo equivalente a ? do seu HP máx. por 5s.",
+  "icone": "active_summonguardspirit"
+ },
+ {
+  "id": 8114010,
+  "nome": "Lightning Armor",
+  "classe": "Cavaleiro",
+  "tipo": "Ativa",
+  "desbloqueio": 95,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Vanguard"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Vanguard",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Causa 250% de dano aos inimigos próximos. Por 20s, ao ativar Relâmpago, o dano recebido é reduzido em 1% por 5s. (máx. 5 acúmulos)",
+  "nivelMax": "Causa 700% de dano aos inimigos próximos. Por 20s, ao ativar Relâmpago, o dano recebido é reduzido em 15% por 5s. (máx. 5 acúmulos)",
+  "icone": "active_airfissurestrike"
+ },
+ {
+  "id": 8115010,
+  "nome": "Fighting Spirit",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Ao usar uma habilidade, há 10% de chance de aumentar o ataque em 16% por 5s.",
+  "nivelMax": "Ao usar uma habilidade, há 10% de chance de aumentar o ataque em 168% por 5s.",
+  "icone": "active_hedonicgrab"
+ },
+ {
+  "id": 8116010,
+  "nome": "Thunderbolt",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 45,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Vitality"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Vitality",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "A cada 10s, aumenta o dano de relâmpago em 21% por 5s.",
+  "nivelMax": "A cada 10s, aumenta o dano de relâmpago em 210% por 5s.",
+  "icone": "active_monopolydestruction_04"
+ },
+ {
+  "id": 8117010,
+  "nome": "Vitality",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 25,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Fighting Spirit"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Fighting Spirit",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "A cada 20s, presta primeiros socorros e recupera 1% de HP.",
+  "nivelMax": "A cada 11s, presta primeiros socorros e recupera 1% de HP.",
+  "icone": "Relic_active_SupportPower"
+ },
+ {
+  "id": 8118010,
+  "nome": "Fierce Assault",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 55,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Thunderbolt"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Thunderbolt",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Quando o inimigo está atordoado, aumenta o ataque em 16%. (não acumulável)",
+  "nivelMax": "Quando o inimigo está atordoado, aumenta o ataque em 168%. (não acumulável)",
+  "icone": "active_deadlyscotch"
+ },
+ {
+  "id": 8119010,
+  "nome": "Lightning Boost",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 75,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Fierce Assault"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Fierce Assault",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Ao causar dano de relâmpago, aumenta o ataque em 16% por 2s. (não acumulável)",
+  "nivelMax": "Ao causar dano de relâmpago, aumenta o ataque em 168% por 2s. (não acumulável)",
+  "icone": "active_massivelightning"
+ },
+ {
+  "id": 8120010,
+  "nome": "Pursuit",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Lightning Boost"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Lightning Boost",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Após derrotar um inimigo, aumenta a velocidade de movimento em 5% por 5s. (não acumulável)",
+  "nivelMax": "Após derrotar um inimigo, aumenta a velocidade de movimento em 50% por 5s. (não acumulável)",
+  "icone": "active_bigstomp"
+ },
+ {
+  "id": 8121010,
+  "nome": "Battle Spirit",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 95,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Pursuit"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Pursuit",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "No início da batalha, aumenta o ataque em 5%, a velocidade de ataque em 2% e a velocidade de movimento em 2% por 10s.",
+  "nivelMax": "No início da batalha, aumenta o ataque em 56%, a velocidade de ataque em 20% e a velocidade de movimento em 20% por 10s.",
+  "icone": "active_trance"
+ },
+ {
+  "id": 8122010,
+  "nome": "Fortitude",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 25,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Endurance"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Endurance",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Após 5 ataques no mesmo alvo, aumenta o bloqueio em 16 por 3s.",
+  "nivelMax": "Após 5 ataques no mesmo alvo, aumenta o bloqueio em 168 por 3s.",
+  "icone": "passive_defensemastery"
+ },
+ {
+  "id": 8123010,
+  "nome": "Endurance",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 15,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Shield of Conviction"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Shield of Conviction",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Enquanto atordoado, aumenta a defesa em 16%.",
+  "nivelMax": "Enquanto atordoado, aumenta a defesa em 168%.",
+  "icone": "active_chargeslam"
+ },
+ {
+  "id": 8124010,
+  "nome": "Shield of Conviction",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "A cada 10s, reduz o dano recebido em 8% por 5s.",
+  "nivelMax": "A cada 10s, reduz o dano recebido em 84% por 5s.",
+  "icone": "active_defensivepoise"
+ },
+ {
+  "id": 8125010,
+  "nome": "Perfect Defense",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 35,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Fortitude"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Fortitude",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Ao bloquear, reduz o dano recebido em 8% por 3s. (não acumulável)",
+  "nivelMax": "Ao bloquear, reduz o dano recebido em 84% por 3s. (não acumulável)",
+  "icone": "active_devotedguardian"
+ },
+ {
+  "id": 8126010,
+  "nome": "Life Drain",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 65,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Perfect Defense"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Perfect Defense",
+    "nivel": 7
+   }
+  ],
+  "nivel1": "Quando o HP cai abaixo de 30%, restaura ? de HP. (Uma vez por batalha)",
+  "nivelMax": "Quando o HP cai abaixo de 30%, restaura ? de HP. (Uma vez por batalha)",
+  "icone": "passive_desertstorm"
+ },
+ {
+  "id": 8127010,
+  "nome": "Survival Instinct",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Life Drain"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Life Drain",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Quando o HP cai abaixo de 50%, aumenta o bloqueio em 16 por 10s.",
+  "nivelMax": "Quando o HP cai abaixo de 50%, aumenta o bloqueio em 168 por 10s.",
+  "icone": "active_overcharge_explosion"
+ },
+ {
+  "id": 8128010,
+  "nome": "Immortality",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 95,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Survival Instinct"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Survival Instinct",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Quando o HP cai para 10% ou menos, torna-se invencível por 1.2s. (1 vez por batalha)",
+  "nivelMax": "Quando o HP cai para 10% ou menos, torna-se invencível por 3s. (1 vez por batalha)",
+  "icone": "passive_absoluteshield"
+ },
+ {
+  "id": 8129010,
+  "nome": "Iron Wall Defense",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Aumenta a defesa em 8%.",
+  "nivelMax": "Aumenta a defesa em 84%.",
+  "icone": "Passive_Skill_03"
+ },
+ {
+  "id": 8130010,
+  "nome": "Tough Body",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 15,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Iron Wall Defense"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Iron Wall Defense",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Aumenta o HP em 8%.",
+  "nivelMax": "Aumenta o HP em 84%.",
+  "icone": "Passive_Skill_04"
+ },
+ {
+  "id": 8131010,
+  "nome": "Deflect",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 35,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Tough Body"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Tough Body",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Aumenta o bloqueio em 8.",
+  "nivelMax": "Aumenta o bloqueio em 84.",
+  "icone": "Pet_GaleVeil"
+ },
+ {
+  "id": 8132010,
+  "nome": "Lethal Lightning",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 45,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Deflect"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Deflect",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Aumenta o acerto de relâmpago em 5.",
+  "nivelMax": "Aumenta o acerto de relâmpago em 52.",
+  "icone": "Passive_Skill_08"
+ },
+ {
+  "id": 8133010,
+  "nome": "Rapidez",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 55,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Lethal Lightning"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Lethal Lightning",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Aumenta a chance de causar Choque em 5.",
+  "nivelMax": "Aumenta a chance de causar Choque em 52.",
+  "icone": "active_dash"
+ },
+ {
+  "id": 8134010,
+  "nome": "Healing Touch",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 65,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Rapidez"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Rapidez",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Aumenta a regeneração natural em 21.",
+  "nivelMax": "Aumenta a regeneração natural em 210.",
+  "icone": "unique_rina"
+ },
+ {
+  "id": 8135010,
+  "nome": "Artisan's Armor",
+  "classe": "Cavaleiro",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Healing Touch"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Healing Touch",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Reduz o dano recebido em 4%.",
+  "nivelMax": "Reduz o dano recebido em 42%.",
+  "icone": "unique_locarno"
+ },
+ {
+  "id": 8201010,
+  "nome": "First Strike",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 1,
+  "recarga": "20s",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Causa 280% de dano.",
+  "nivelMax": "Causa 784% de dano.",
+  "icone": "active_rapidfire"
+ },
+ {
+  "id": 8202010,
+  "nome": "Rapid Fire",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 5,
+  "recarga": "26s",
+  "niveis": 10,
+  "requisito": [
+   "First Strike"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "First Strike",
+    "nivel": 1
+   }
+  ],
+  "nivel1": "Causa 220% de dano e aumenta a evasão em 15 por 10s.",
+  "nivelMax": "Causa 616% de dano e aumenta a evasão em 150 por 10s.",
+  "icone": "active_barrage"
+ },
+ {
+  "id": 8203010,
+  "nome": "Watcher",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 25,
+  "recarga": "24s",
+  "niveis": 10,
+  "requisito": [
+   "Rapid Fire"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Rapid Fire",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 240% de dano e aumenta a resistência a crítico em 7 por 15s.",
+  "nivelMax": "Causa 672% de dano e aumenta a resistência a crítico em 75 por 15s.",
+  "icone": "active_overwatchmode"
+ },
+ {
+  "id": 8204010,
+  "nome": "Double Down",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 35,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [
+   "Watcher"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Watcher",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Causa 300% de dano e aumenta o tempo de recarga de uma habilidade do alvo em 1%s.",
+  "nivelMax": "Causa 840% de dano e aumenta o tempo de recarga de uma habilidade do alvo em 3%s.",
+  "icone": "active_doubledown"
+ },
+ {
+  "id": 8205010,
+  "nome": "Boom Shot",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 55,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [
+   "Double Down"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Double Down",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Causa 280% de dano e detona as flechas, causando 200% de dano adicional.",
+  "nivelMax": "Causa 784% de dano e detona as flechas, causando 380% de dano adicional.",
+  "icone": "active_counterthrust"
+ },
+ {
+  "id": 8206010,
+  "nome": "Full Focus Shot",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 75,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Boom Shot"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Boom Shot",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Causa 320% de dano e recupera 10% de HP.",
+  "nivelMax": "Causa 896% de dano e recupera 20% de HP.",
+  "icone": "active_fullforceshot_02"
+ },
+ {
+  "id": 8207010,
+  "nome": "Hit Mark",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 85,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Full Focus Shot"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Full Focus Shot",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Causa 300% de dano. Por 15s, cada ataque normal aumenta o dano em 1.5% por 5s. (Máx. 5 acúmulos)",
+  "nivelMax": "Causa 840% de dano. Por 15s, cada ataque normal aumenta o dano em 15% por 5s. (Máx. 5 acúmulos)",
+  "icone": "passive_hitthemark"
+ },
+ {
+  "id": 8208010,
+  "nome": "Arrow Rain",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 1,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Causa 250% de dano e aumenta a velocidade de ataque em 4% por 10s.",
+  "nivelMax": "Causa 700% de dano e aumenta a velocidade de ataque em 40% por 10s.",
+  "icone": "active_rainoffire"
+ },
+ {
+  "id": 8209010,
+  "nome": "Stone Arrow",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 15,
+  "recarga": "24s",
+  "niveis": 10,
+  "requisito": [
+   "Arrow Rain"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Arrow Rain",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Causa 240% de dano e aumenta o ataque em 12% por 10s.",
+  "nivelMax": "Causa 672% de dano e aumenta o ataque em 120% por 10s.",
+  "icone": "active_acidthrow"
+ },
+ {
+  "id": 8210010,
+  "nome": "Poisoned",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 35,
+  "recarga": "22s",
+  "niveis": 10,
+  "requisito": [
+   "Stone Arrow"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Stone Arrow",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 260% de dano e aumenta o acerto de envenenamento em 3 e o dano de veneno em 7% por 10s.",
+  "nivelMax": "Causa 728% de dano e aumenta o acerto de envenenamento em 37 e o dano de veneno em 75% por 10s.",
+  "icone": "active_alertposture"
+ },
+ {
+  "id": 8211010,
+  "nome": "Combat Focus",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 45,
+  "recarga": "20s",
+  "niveis": 10,
+  "requisito": [
+   "Poisoned"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Poisoned",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Causa 250% de dano e aumenta o dano causado a chefes em 7% por 10s.",
+  "nivelMax": "Causa 700% de dano e aumenta o dano causado a chefes em 75% por 10s.",
+  "icone": "active_focusdbattle"
+ },
+ {
+  "id": 8212010,
+  "nome": "Snipe",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 65,
+  "recarga": "28s",
+  "niveis": 10,
+  "requisito": [
+   "Combat Focus"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Combat Focus",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 200% de dano e reduz a defesa do alvo em 6% e o bloqueio em 6 por 10s.",
+  "nivelMax": "Causa 560% de dano e reduz a defesa do alvo em 60% e o bloqueio em 60 por 10s.",
+  "icone": "active_exposeofweakness"
+ },
+ {
+  "id": 8213010,
+  "nome": "Fire Jester",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 75,
+  "recarga": "32s",
+  "niveis": 10,
+  "requisito": [
+   "Snipe"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Snipe",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Causa 300% de dano e atordoa o alvo por 1s (100) e aumenta o ataque em 4% e a velocidade de ataque em 2% por 7s.",
+  "nivelMax": "Causa 840% de dano e atordoa o alvo por 2.8s (100) e aumenta o ataque em 40% e a velocidade de ataque em 20% por 7s.",
+  "icone": "active_firejest"
+ },
+ {
+  "id": 8214010,
+  "nome": "Poison Blood",
+  "classe": "Patrulheiro",
+  "tipo": "Ativa",
+  "desbloqueio": 95,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Fire Jester"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Fire Jester",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Causa 280% de dano. Por ?s, cada ataque de Veneno aumenta a evasão em ? por ?s. (máx. 5 acúmulos)",
+  "nivelMax": "Causa 784% de dano. Por 20s, cada ataque de Veneno aumenta a evasão em 37 por 5s. (máx. 5 acúmulos)",
+  "icone": "passive_bloodmoon"
+ },
+ {
+  "id": 8215010,
+  "nome": "Bleed",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "A cada 8s, reduz a cura recebida por todos os inimigos em 16% por 4s.",
+  "nivelMax": "A cada 8s, reduz a cura recebida por todos os inimigos em 168% por 4s.",
+  "icone": "passive_ignite"
+ },
+ {
+  "id": 8216010,
+  "nome": "Counterattack",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 25,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Bleed"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Bleed",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Ao receber um golpe crítico, aumenta a velocidade de ataque em 5% por 5s. (Não acumulável)",
+  "nivelMax": "Ao receber um golpe crítico, aumenta a velocidade de ataque em 50% por 5s. (Não acumulável)",
+  "icone": "active_voidrain"
+ },
+ {
+  "id": 8217010,
+  "nome": "Shadow Step",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 45,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Counterattack"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Counterattack",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Quando o HP fica abaixo de 50%, aumenta a evasão em 21. (não acumulável)",
+  "nivelMax": "Quando o HP fica abaixo de 50%, aumenta a evasão em 210. (não acumulável)",
+  "icone": "passive_agile"
+ },
+ {
+  "id": 8218010,
+  "nome": "Expose Weakness",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 55,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Shadow Step"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Shadow Step",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Quando um inimigo está atordoado, aumenta o acerto crítico em 10.",
+  "nivelMax": "Quando um inimigo está atordoado, aumenta o acerto crítico em 105.",
+  "icone": "passive_arrest"
+ },
+ {
+  "id": 8219010,
+  "nome": "Sharpshooter",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 75,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Expose Weakness"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Expose Weakness",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Quando o HP fica abaixo de 50%, aumenta a velocidade de ataque em 5%. (não acumulável)",
+  "nivelMax": "Quando o HP fica abaixo de 50%, aumenta a velocidade de ataque em 50%. (não acumulável)",
+  "icone": "passive_archery"
+ },
+ {
+  "id": 8220010,
+  "nome": "Take Cover",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Sharpshooter"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Sharpshooter",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Após evadir, aumenta o dano do próximo ataque em 8%.",
+  "nivelMax": "Após evadir, aumenta o dano do próximo ataque em 84%.",
+  "icone": "passive_engage"
+ },
+ {
+  "id": 8221010,
+  "nome": "Limit Break",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 95,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Take Cover"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Take Cover",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Quando o HP cai abaixo de 10%, aumenta a evasão em 363 por 5s, evitando os ataques. (1 vez por batalha)",
+  "nivelMax": "Quando o HP cai abaixo de 10%, aumenta a evasão em 930 por 5s, evitando os ataques. (1 vez por batalha)",
+  "icone": "passive_bravely"
+ },
+ {
+  "id": 8222010,
+  "nome": "Lethal Poison",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 35,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Bloody Battle"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Bloody Battle",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "A cada 10s, aumenta o dano de veneno em 21% por 5s.",
+  "nivelMax": "A cada 10s, aumenta o dano de veneno em 210% por 5s.",
+  "icone": "active_windblowshot"
+ },
+ {
+  "id": 8223010,
+  "nome": "Envenenamento",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 65,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Lethal Poison"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Lethal Poison",
+    "nivel": 7
+   }
+  ],
+  "nivel1": "Ao atacar com veneno, aumenta o ataque em 16% por 2s. (Não acumulável)",
+  "nivelMax": "Ao atacar com veneno, aumenta o ataque em 168% por 2s. (Não acumulável)",
+  "icone": "active_wavespear_03"
+ },
+ {
+  "id": 8224010,
+  "nome": "One More Time!",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Envenenamento"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Envenenamento",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Ao acertar um golpe crítico, aumenta o acerto de envenenamento em 2 por 5s. (máx. 5 acúmulos)",
+  "nivelMax": "Ao acertar um golpe crítico, aumenta o acerto de envenenamento em 26 por 5s. (máx. 5 acúmulos)",
+  "icone": "passive_corresponddrill"
+ },
+ {
+  "id": 8225010,
+  "nome": "Quick Reload",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 15,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Ghost Steps"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Ghost Steps",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "A cada 5 ataques no mesmo alvo, aumenta a velocidade de ataque em 1% por 3s. (máx. 5 acúmulos)",
+  "nivelMax": "A cada 5 ataques no mesmo alvo, aumenta a velocidade de ataque em 10% por 3s. (máx. 5 acúmulos)",
+  "icone": "passive_dexterity"
+ },
+ {
+  "id": 8226010,
+  "nome": "Ghost Steps",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Após o início da batalha, aumenta a velocidade de movimento em 5% por 10s.",
+  "nivelMax": "Após o início da batalha, aumenta a velocidade de movimento em 50% por 10s.",
+  "icone": "Rune_PhantomStep"
+ },
+ {
+  "id": 8227010,
+  "nome": "Poison Arrow",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 95,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "One More Time!"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "One More Time!",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Ao derrotar um inimigo, aumenta o dano de Veneno em 5%. (máx. 5 acúmulos)",
+  "nivelMax": "Ao derrotar um inimigo, aumenta o dano de Veneno em 52%. (máx. 5 acúmulos)",
+  "icone": "unique_sangir"
+ },
+ {
+  "id": 8228010,
+  "nome": "Bloody Battle",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 25,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Quick Reload"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Quick Reload",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Ao esquivar, aumenta o dano causado ao alvo em 2%. (máx. 5 acúmulos)",
+  "nivelMax": "Ao esquivar, aumenta o dano causado ao alvo em 21%. (máx. 5 acúmulos)",
+  "icone": "unique_riona"
+ },
+ {
+  "id": 8229010,
+  "nome": "Quick Step",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Aumenta a evasão em 10.",
+  "nivelMax": "Aumenta a evasão em 105.",
+  "icone": "Passive_Skill_06"
+ },
+ {
+  "id": 8230010,
+  "nome": "Hawk Eye",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 15,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Quick Step"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Quick Step",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Aumenta a precisão em 10.",
+  "nivelMax": "Aumenta a precisão em 105.",
+  "icone": "Passive_Skill_05"
+ },
+ {
+  "id": 8231010,
+  "nome": "Veneno mortal",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 35,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Hawk Eye"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Hawk Eye",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Aumenta o acerto de envenenamento em 5.",
+  "nivelMax": "Aumenta o acerto de envenenamento em 52.",
+  "icone": "Passive_Skill_08"
+ },
+ {
+  "id": 8232010,
+  "nome": "Precision Aim",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 45,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Veneno mortal"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Veneno mortal",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Aumenta a capacidade de envenenamento em 5.",
+  "nivelMax": "Aumenta a capacidade de envenenamento em 52.",
+  "icone": "atactive_duplicitycannon"
+ },
+ {
+  "id": 8233010,
+  "nome": "Long Shot",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 55,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Precision Aim"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Precision Aim",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Aumenta a velocidade de ataque em 3%.",
+  "nivelMax": "Aumenta a velocidade de ataque em 30%.",
+  "icone": "active_archersmark"
+ },
+ {
+  "id": 8234010,
+  "nome": "Special Bullet",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 65,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Long Shot"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Long Shot",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Aumenta o dano de Veneno em 10%.",
+  "nivelMax": "Aumenta o dano de Veneno em 105%.",
+  "icone": "atactive_duplicitycannon"
+ },
+ {
+  "id": 8235010,
+  "nome": "Caça a gigantes",
+  "classe": "Patrulheiro",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Special Bullet"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Special Bullet",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Aumenta o dano causado a chefes em 5%.",
+  "nivelMax": "Aumenta o dano causado a chefes em 52%.",
+  "icone": "passive_battlefieldnightmare"
+ },
+ {
+  "id": 8301010,
+  "nome": "Dark Blast",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 1,
+  "recarga": "20s",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Causa 300% de dano.",
+  "nivelMax": "Causa 860% de dano.",
+  "icone": "active_darkblast"
+ },
+ {
+  "id": 8302010,
+  "nome": "Flame Storm",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 5,
+  "recarga": "26s",
+  "niveis": 10,
+  "requisito": [
+   "Dark Blast"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Dark Blast",
+    "nivel": 1
+   }
+  ],
+  "nivel1": "Causa 240% de dano e reduz a defesa do alvo em 6% e o bloqueio em 6 por 10s.",
+  "nivelMax": "Causa 670% de dano e reduz a defesa do alvo em 60% e o bloqueio em 60 por 10s.",
+  "icone": "active_flamestorm"
+ },
+ {
+  "id": 8303010,
+  "nome": "Arcane Burst",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 25,
+  "recarga": "24s",
+  "niveis": 10,
+  "requisito": [
+   "Flame Storm"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Flame Storm",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 260% de dano e aumenta o ataque em 12% por 10s.",
+  "nivelMax": "Causa 730% de dano e aumenta o ataque em 120% por 10s.",
+  "icone": "active_indiscriminationshot"
+ },
+ {
+  "id": 8304010,
+  "nome": "Titan Seal",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 35,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [
+   "Arcane Burst"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Arcane Burst",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Causa 330% de dano e aumenta o dano causado a chefes em 7% por 10s.",
+  "nivelMax": "Causa 920% de dano e aumenta o dano causado a chefes em 75% por 10s.",
+  "icone": "active_deathrise"
+ },
+ {
+  "id": 8305010,
+  "nome": "Roar",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 55,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [
+   "Titan Seal"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Titan Seal",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Causa 300% de dano e reduz a defesa do alvo em 12% por 7s.",
+  "nivelMax": "Causa 860% de dano e reduz a defesa do alvo em 120% por 7s.",
+  "icone": "active_roarofthreatening"
+ },
+ {
+  "id": 8306010,
+  "nome": "Mind Control",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 75,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Roar"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Roar",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Causa 350% de dano aos inimigos em uma área ampla e aplica Atordoamento de 100.",
+  "nivelMax": "Causa 980% de dano aos inimigos em uma área ampla e aplica Atordoamento de 100.",
+  "icone": "active_mindcontrol"
+ },
+ {
+  "id": 8307010,
+  "nome": "Divine Judgment",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 85,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Mind Control"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Mind Control",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Causa 330% de dano e, por 10s, ataques normais que acertam têm 5% de chance de aplicar Punição Divina. Punição Divina: causa dano adicional igual a 4% do HP atual do alvo.",
+  "nivelMax": "Causa 920% de dano e, por 10s, ataques normais que acertam têm 5% de chance de aplicar Punição Divina. Punição Divina: causa dano adicional igual a 8.5% do HP atual do alvo.",
+  "icone": "active_monopolydestruction_14"
+ },
+ {
+  "id": 8308010,
+  "nome": "Holy Blow",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 1,
+  "recarga": "25s",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Causa 270% de dano e aumenta o acerto crítico em 7 por 10s.",
+  "nivelMax": "Causa 770% de dano e aumenta o acerto crítico em 75 por 10s.",
+  "icone": "active_holyblow"
+ },
+ {
+  "id": 8309010,
+  "nome": "Fireball",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 15,
+  "recarga": "24s",
+  "niveis": 10,
+  "requisito": [
+   "Holy Blow"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Holy Blow",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Causa 260% de dano e aumenta o dano crítico em 15% por 10s.",
+  "nivelMax": "Causa 730% de dano e aumenta o dano crítico em 150% por 10s.",
+  "icone": "active_firearrow"
+ },
+ {
+  "id": 8310010,
+  "nome": "Lava Swamp",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 35,
+  "recarga": "22s",
+  "niveis": 10,
+  "requisito": [
+   "Fireball"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Fireball",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 280% de dano e aumenta o acerto de fogo em 3 e o dano de fogo em 7% por 10s.",
+  "nivelMax": "Causa 800% de dano e aumenta o acerto de fogo em 37 e o dano de fogo em 75% por 10s.",
+  "icone": "active_lavaflip"
+ },
+ {
+  "id": 8311010,
+  "nome": "Mental Breakdown",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 45,
+  "recarga": "20s",
+  "niveis": 10,
+  "requisito": [
+   "Lava Swamp"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Lava Swamp",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Causa 270% de dano e reduz a velocidade de ataque do alvo em 3% e a velocidade de movimento em 3% por 10s.",
+  "nivelMax": "Causa 770% de dano e reduz a velocidade de ataque do alvo em 37% e a velocidade de movimento em 37% por 10s.",
+  "icone": "active_mindshatter"
+ },
+ {
+  "id": 8312010,
+  "nome": "Meteor Summon",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 65,
+  "recarga": "28s",
+  "niveis": 10,
+  "requisito": [
+   "Mental Breakdown"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Mental Breakdown",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Causa 220% de dano aos inimigos em uma área ampla. Por 10s, ao ocorrer um acerto crítico, o dano crítico aumenta em 3% por 5s. (máx. 5 acúmulos)",
+  "nivelMax": "Causa 610% de dano aos inimigos em uma área ampla. Por 10s, ao ocorrer um acerto crítico, o dano crítico aumenta em 37% por 5s. (máx. 5 acúmulos)",
+  "icone": "Machina_active_JudgementofLa"
+ },
+ {
+  "id": 8313010,
+  "nome": "Omnipotence",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 75,
+  "recarga": "32s",
+  "niveis": 10,
+  "requisito": [
+   "Meteor Summon"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Meteor Summon",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Causa 330% de dano e aumenta o dano de todos os ataques em 6% por 5s.",
+  "nivelMax": "Causa 920% de dano e aumenta o dano de todos os ataques em 60% por 5s.",
+  "icone": "active_powerup"
+ },
+ {
+  "id": 8314010,
+  "nome": "Breath of Fire",
+  "classe": "Mago",
+  "tipo": "Ativa",
+  "desbloqueio": 95,
+  "recarga": "30s",
+  "niveis": 10,
+  "requisito": [
+   "Omnipotence"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Omnipotence",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Causa 300% de dano. Por 20s, cada vez que Fogo ocorre, a chance de crítico aumenta em 1 por 5s. (máx. 5 acúmulos)",
+  "nivelMax": "Causa 860% de dano. Por 20s, cada vez que Fogo ocorre, a chance de crítico aumenta em 18 por 5s. (máx. 5 acúmulos)",
+  "icone": "fire_breathe"
+ },
+ {
+  "id": 8315010,
+  "nome": "Prayer",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Recupera 1% PV a cada 20 s.",
+  "nivelMax": "Recupera 1% PV a cada 11 s.",
+  "icone": "passive_pray"
+ },
+ {
+  "id": 8316010,
+  "nome": "Brand",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 25,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Prayer"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Prayer",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "A cada 8 s, reduz a resistência crítica do alvo em -10 por 4 s.",
+  "nivelMax": "A cada 8 s, reduz a resistência crítica do alvo em -105 por 4 s.",
+  "icone": "passive_popintohead"
+ },
+ {
+  "id": 8317010,
+  "nome": "Mana Drain",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 45,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Brand"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Brand",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Recupera ? PV ao ser atordoado.",
+  "nivelMax": "Recupera ? PV ao ser atordoado.",
+  "icone": "passive_noblepower"
+ },
+ {
+  "id": 8318010,
+  "nome": "Breath of Life",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 55,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Mana Drain"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Mana Drain",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Quando o PV cai abaixo de 10%, recupera 10% PV. (1 vez por batalha)",
+  "nivelMax": "Quando o PV cai abaixo de 10%, recupera 20% PV. (1 vez por batalha)",
+  "icone": "subactive_deepbreath"
+ },
+ {
+  "id": 8319010,
+  "nome": "Mana Circulation",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 75,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Breath of Life"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Breath of Life",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Ao usar uma habilidade, há 10% de chance de causar 200% de dano de explosão.",
+  "nivelMax": "Ao usar uma habilidade, há 10% de chance de causar 380% de dano de explosão.",
+  "icone": "passive_pathofhermit"
+ },
+ {
+  "id": 8320010,
+  "nome": "Spell Chain",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Mana Circulation"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Mana Circulation",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Ao usar uma habilidade, há 10% de chance de reduzir a recarga de todas as habilidades em 1% s.",
+  "nivelMax": "Ao usar uma habilidade, há 10% de chance de reduzir a recarga de todas as habilidades em 2.8% s.",
+  "icone": "passive_overdrive"
+ },
+ {
+  "id": 8321010,
+  "nome": "Heat Amplification",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 95,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Spell Chain"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Spell Chain",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Ao usar uma habilidade, há 3% de chance de redefinir sua recarga.",
+  "nivelMax": "Ao usar uma habilidade, há 12% de chance de redefinir sua recarga.",
+  "icone": "passive_riteofflame"
+ },
+ {
+  "id": 8322010,
+  "nome": "Inferno",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 35,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Barrier Break"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Barrier Break",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "A cada 10 s, o dano de fogo aumenta em 21% por 5 s.",
+  "nivelMax": "A cada 10 s, o dano de fogo aumenta em 210% por 5 s.",
+  "icone": "passive_fatality"
+ },
+ {
+  "id": 8323010,
+  "nome": "Mana Pierce",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 15,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Chain Casting"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Chain Casting",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Quando um inimigo bloqueia, ignorar bloqueio aumenta em 16 por 5s. (Não acumulável)",
+  "nivelMax": "Quando um inimigo bloqueia, ignorar bloqueio aumenta em 168 por 5s. (Não acumulável)",
+  "icone": "passive_masterofsword"
+ },
+ {
+  "id": 8324010,
+  "nome": "Chain Casting",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "A cada 5 ataques no mesmo alvo, o dano aumenta em 2% por 3 s. (Máx. 5 acúmulos)",
+  "nivelMax": "A cada 5 ataques no mesmo alvo, o dano aumenta em 21% por 3 s. (Máx. 5 acúmulos)",
+  "icone": "passive_mananesting"
+ },
+ {
+  "id": 8325010,
+  "nome": "Barrier Break",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 25,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Mana Pierce"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Mana Pierce",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Por 20 s após o início da batalha, o dano contra inimigos com escudo aumenta em 8%.",
+  "nivelMax": "Por 20 s após o início da batalha, o dano contra inimigos com escudo aumenta em 84%.",
+  "icone": "passive_lightprotection"
+ },
+ {
+  "id": 8326010,
+  "nome": "Execution",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 65,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Inferno"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Inferno",
+    "nivel": 7
+   }
+  ],
+  "nivel1": "Quando o inimigo está atordoado, o dano causado aumenta em 8%. (Não acumulável)",
+  "nivelMax": "Quando o inimigo está atordoado, o dano causado aumenta em 84%. (Não acumulável)",
+  "icone": "Treasure_BrokenStrike"
+ },
+ {
+  "id": 8327010,
+  "nome": "Willpower",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Execution"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Execution",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Quando o PV cai abaixo de 50%, a chance crítica aumenta em 5 e o dano crítico em 10% por 10 s. (1 vez por batalha)",
+  "nivelMax": "Quando o PV cai abaixo de 50%, a chance crítica aumenta em 52 e o dano crítico em 105% por 10 s. (1 vez por batalha)",
+  "icone": "passive_redeem"
+ },
+ {
+  "id": 8328010,
+  "nome": "Ressurreição",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 95,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Willpower"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Willpower",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Ao morrer, revive com 12% PV. (1 vez por batalha)",
+  "nivelMax": "Ao morrer, revive com 30% PV. (1 vez por batalha)",
+  "icone": "passive_innerlight"
+ },
+ {
+  "id": 8329010,
+  "nome": "Master's Staff",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 5,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [],
+  "requisitoNivel": [],
+  "nivel1": "Aumenta o ataque em 8%.",
+  "nivelMax": "Aumenta o ataque em 84%.",
+  "icone": "weapon_staff"
+ },
+ {
+  "id": 8330010,
+  "nome": "Battle Experience",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 15,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Master's Staff"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Master's Staff",
+    "nivel": 2
+   }
+  ],
+  "nivel1": "Aumenta a chance de acerto crítico em 5.",
+  "nivelMax": "Aumenta a chance de acerto crítico em 52.",
+  "icone": "Passive_Skill_01"
+ },
+ {
+  "id": 8331010,
+  "nome": "Sharp Strike",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 35,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Battle Experience"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Battle Experience",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Aumenta o dano crítico em 10%.",
+  "nivelMax": "Aumenta o dano crítico em 105%.",
+  "icone": "Passive_Skill_02"
+ },
+ {
+  "id": 8332010,
+  "nome": "Ignition",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 45,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Sharp Strike"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Sharp Strike",
+    "nivel": 3
+   }
+  ],
+  "nivel1": "Aumenta o acerto de Fogo em 5.",
+  "nivelMax": "Aumenta o acerto de Fogo em 52.",
+  "icone": "Passive_Skill_08"
+ },
+ {
+  "id": 8333010,
+  "nome": "Mana Amplification",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 55,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Ignition"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Ignition",
+    "nivel": 6
+   }
+  ],
+  "nivel1": "Aumenta a eficácia de Queimadura em 5.",
+  "nivelMax": "Aumenta a eficácia de Queimadura em 52.",
+  "icone": "passive_grit"
+ },
+ {
+  "id": 8334010,
+  "nome": "Skill Tome",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 65,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Mana Amplification"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Mana Amplification",
+    "nivel": 5
+   }
+  ],
+  "nivel1": "Reduz o tempo de recarga das habilidades em 1%.",
+  "nivelMax": "Reduz o tempo de recarga das habilidades em 10%.",
+  "icone": "unique_vishnu"
+ },
+ {
+  "id": 8335010,
+  "nome": "Convergência Elemental",
+  "classe": "Mago",
+  "tipo": "Passiva",
+  "desbloqueio": 85,
+  "recarga": "-",
+  "niveis": 10,
+  "requisito": [
+   "Skill Tome"
+  ],
+  "requisitoNivel": [
+   {
+    "nome": "Skill Tome",
+    "nivel": 4
+   }
+  ],
+  "nivel1": "Aumenta o dano em 4%.",
+  "nivelMax": "Aumenta o dano em 42%.",
+  "icone": "unique_nina"
+ }
+]

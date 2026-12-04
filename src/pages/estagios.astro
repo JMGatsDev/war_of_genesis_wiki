@@ -1,0 +1,41 @@
+---
+import Base from '../layouts/Base.astro';
+import DataTable from '../components/DataTable.astro';
+import stages from '../data/stages.json';
+
+const nf = new Intl.NumberFormat('pt-BR');
+const rows = stages.map(({ drops, dropsChefe, monstros, ...s }) => ({
+  ...s,
+  ouroFmt: nf.format(s.ouro),
+  expFmt: nf.format(s.exp),
+  ouroChefeFmt: nf.format(s.ouroChefe),
+  expChefeFmt: nf.format(s.expChefe),
+}));
+---
+<Base title="Estágios e drops">
+  <h1>Estágios e drops</h1>
+  <p class="lead">
+    400 estágios: 4 áreas × 10 dificuldades × 10 estágios. Ouro e EXP são por estágio limpo, e o chefe dá mais um bônus.
+    "Chance de drop" é a chance de cada monstro comum soltar algo; abra o estágio para ver o que pode cair.
+  </p>
+  <DataTable
+    rows={rows}
+    noun="estágios"
+    searchKeys={['estagio', 'local', 'chefe']}
+    columns={[
+      { key: 'estagio', label: 'Estágio', href: (r) => `/estagios/${r.id}` },
+      { key: 'local', label: 'Local' },
+      { key: 'chefe', label: 'Chefe' },
+      { key: 'ouroFmt', label: 'Ouro' },
+      { key: 'expFmt', label: 'EXP' },
+      { key: 'ouroChefeFmt', label: 'Ouro do chefe' },
+      { key: 'expChefeFmt', label: 'EXP do chefe' },
+      { key: 'abatesChefe', label: 'Abates p/ chefe' },
+      { key: 'chanceDrop', label: 'Chance de drop' },
+    ]}
+    filters={[
+      { key: 'dificuldade', label: 'Dificuldade', type: 'select' },
+      { key: 'area', label: 'Área', type: 'select' },
+    ]}
+  />
+</Base>

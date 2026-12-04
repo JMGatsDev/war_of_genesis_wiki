@@ -1,0 +1,84 @@
+---
+import Base from '../../layouts/Base.astro';
+import stages from '../../data/stages.json';
+import progression from '../../data/progression.json';
+
+// Só o necessário vai para o navegador (stages.json inteiro tem ~4 MB).
+const data = {
+  acumulada: progression.levels.map((l) => l.expAcumulada),
+  stages: stages.map((s) => ({ id: s.id, exp: s.exp + s.expChefe, abates: s.abatesChefe })),
+};
+---
+<Base title="Calculadora de level">
+  <p><a href="/calculadoras">← Calculadoras</a></p>
+  <h1>Calculadora de level</h1>
+  <p class="lead">
+    Quanto falta para chegar a um level e quanto tempo isso leva farmando um estágio.
+    Uma <strong>volta</strong> é limpar o estágio uma vez: os abates até o chefe aparecer e o chefe.
+  </p>
+
+  <form id="calc" class="filters level-picker calc-form" data-calc={JSON.stringify(data)}>
+    <label>Level atual <input name="atual" type="number" min="1" max="199" value="1" /></label>
+    <label>EXP já feita no level <input name="expAtual" type="number" min="0" value="0" /></label>
+    <label>Level desejado <input name="alvo" type="number" min="2" max="200" value="10" /></label>
+    <label>Estágio onde farma
+      <select name="estagio">
+        {stages.map((s) => <option value={s.id}>{s.estagio} · {s.local}</option>)}
+      </select>
+    </label>
+    <label>Bônus de EXP (%) <input name="bonus" type="number" min="0" value="0" /></label>
+    <label>Minutos por volta <input name="minutos" type="number" min="0" step="0.1" value="1" /></label>
+  </form>
+
+  <section class="panel" aria-live="polite">
+    <h2>Resultado</h2>
+    <dl class="stats" id="out"></dl>
+    <p class="hint">
+      A EXP por volta é a EXP do estágio mais a do chefe, como mostra a página de cada estágio, com o seu bônus somado.
+      Meça no jogo quanto tempo leva uma volta: é o número que mais muda o resultado.
+    </p>
+  </section>
+</Base>
+
+<script>
+  import { expToLevel } from '../../calc';
+  import { pointsAt } from '../../builds';
+
+  const form = document.querySelector<HTMLFormElement>('#calc')!;
+  const out = document.querySelector('#out')!;
+  const { acumulada, stages } = JSON.parse(form.dataset.calc!) as {
+    acumulada: number[];
+    stages: { id: number; exp: number; abates: number }[];
+  };
+  const nf = new Intl.NumberFormat('pt-BR', { maximumFractionDigits: 1 });
+  const num = (n: string) => Number((form.elements.namedItem(n) as HTMLInputElement).value) || 0;
+  const tempo = (min: number) => {
+    if (!isFinite(min)) return '-';
+    const d = Math.floor(min / 1440), h = Math.floor((min % 1440) / 60), m = Math.round(min % 60);
+    return [d && `${d} d`, h && `${h} h`, `${m} min`].filter(Boolean).join(' ');
+  };
+
+  function update() {
+    const atual = Math.min(Math.max(num('atual'), 1), acumulada.length);
+    const alvo = Math.min(Math.max(num('alvo'), atual), acumulada.length);
+    const stage = stages.find((s) => s.id === num('estagio'))!;
+    const falta = expToLevel(acumulada, atual, num('expAtual'), alvo);
+    const porVolta = stage.exp * (1 + num('bonus') / 100);
+    const voltas = Math.ceil(falta / porVolta);
+    const rows: [string, string][] = [
+      ['EXP que falta', nf.format(falta)],
+      ['EXP por volta', nf.format(porVolta)],
+      ['Voltas', nf.format(voltas)],
+      ['Abates (contando chefes)', nf.format(voltas * (stage.abates + 1))],
+      ['Tempo estimado', num('minutos') > 0 ? tempo(voltas * num('minutos')) : 'informe os minutos por volta'],
+      ['Pontos de skill ganhos', `+${pointsAt(alvo) - pointsAt(atual)} por classe`],
+    ];
+    out.replaceChildren(...rows.flatMap(([k, v]) => {
+      const dt = document.createElement('dt'); dt.textContent = k;
+      const dd = document.createElement('dd'); dd.textContent = v;
+      return [dt, dd];
+    }));
+  }
+  form.addEventListener('input', update);
+  update();
+</script>

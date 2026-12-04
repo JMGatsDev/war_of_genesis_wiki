@@ -1,0 +1,74 @@
+---
+// Uma build escrita (src/content/builds): skills em ordem, asa, runa, pet e conjuntos de emblemas, ligados aos dados do jogo.
+import { render, type CollectionEntry } from 'astro:content';
+import skills from '../data/skills.json';
+import companions from '../data/companions.json';
+import emblems from '../data/emblems.json';
+import { pointsAt, skillPoints } from '../builds';
+import Icon from './Icon.astro';
+
+interface Props { entry: CollectionEntry<'builds'> }
+const { entry } = Astro.props;
+const build = entry.data;
+const { Content } = await render(entry);
+
+const buildSkills = build.skills.map((b) => ({ ...skills.find((s) => s.nome === b.nome && s.classe === build.classe)!, pontos: b.pontos }));
+const { extra, total } = skillPoints(build.classe, build.skills);
+const levelEnd = build.levelMax ?? 200;
+const comps = [build.asa, build.runa, build.pet].filter(Boolean).map((n) => companions.find((c) => c.nome === n)!);
+const sets = build.emblemas.map((n) => emblems.conjuntos.find((c) => c.nome === n)!);
+const tier = (r: { tier: number }) => `tier-${r.tier}`;
+---
+<section class="panel">
+  <h2>
+    Build {build.foco ? `para ${build.foco.toLowerCase()}` : 'recomendada'}
+    {build.exemplo && <span class="badge">exemplo</span>}
+    {build.rascunho && <span class="badge">rascunho</span>}
+  </h2>
+  <p class="hint">Faixa da build: level {build.levelMin}{build.levelMax ? `–${build.levelMax}` : '+'}. {build.resumo}</p>
+  <div class="detail-grid">
+    <div>
+      {buildSkills.length > 0 && (
+        <>
+          <h3>Skills (ordem de prioridade)</h3>
+          <ol class="skill-list">
+            {buildSkills.map((s) => (
+              <li>
+                <span class="with-icon"><Icon name={s.icone} size={36} /><strong>{s.nome}</strong></span> <span class="points">{s.pontos} {s.pontos === 1 ? 'ponto' : 'pontos'}</span>
+                <small> · {s.tipo} · libera no level {s.desbloqueio}</small>
+                <p>{s.pontos >= s.niveis ? `Nível ${s.niveis}: ${s.nivelMax}` : `Nível 1: ${s.nivel1} (nível ${s.niveis}: ${s.nivelMax})`}</p>
+                {s.requisitoNivel.length > 0 && <p class="hint">Pede: {s.requisitoNivel.map((r) => `${r.nome} nível ${r.nivel}`).join(', ')}</p>}
+              </li>
+            ))}
+          </ol>
+          {extra.size > 0 && (
+            <p class="hint">Pré-requisitos que também levam pontos: {[...extra].map(([n, p]) => `${n} ${p}`).join(', ')}.</p>
+          )}
+          <p class="hint">
+            <strong>Total: {total} pontos.</strong> Você tem {pointsAt(build.levelMin)} no level {build.levelMin}
+            {build.levelMax && ` e ${pointsAt(levelEnd)} no level ${levelEnd}`}. Até completar, siga a ordem da lista.
+          </p>
+        </>
+      )}
+    </div>
+    <div>
+      {comps.length > 0 && (
+        <>
+          <h3>Asa, runa e pet</h3>
+          <ul class="skill-list">
+            {comps.map((c) => <li><span class="with-icon"><Icon name={c.icone} size={36} /><strong class={tier(c)}>{c.nome}</strong></span> <small>· {c.tipo} · Tier {c.tier}</small><p>{c.efeitoEquipado}</p></li>)}
+          </ul>
+        </>
+      )}
+      {sets.length > 0 && (
+        <>
+          <h3>Conjuntos de emblemas</h3>
+          <ul class="skill-list">
+            {sets.map((c) => <li><strong>{c.nome}</strong> <small>· {c.pecas} peças</small><p>{c.bonus.join(' · ')}</p></li>)}
+          </ul>
+        </>
+      )}
+    </div>
+  </div>
+  <div class="build-text"><Content /></div>
+</section>
